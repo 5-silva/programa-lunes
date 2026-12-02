@@ -1,6 +1,6 @@
 # Nutrición y movimiento dentro del método Lunes
 
-Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-11-23
+Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-23) · Entregable 7 de `00-empieza-aqui/encargo.md`
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula).** Todo lo de este archivo es **PROPUESTA**. Ningún plan, porción, menú ni receta se entrega a una persona hasta que lo valide la nutrióloga con cédula; ninguna rutina ni meta de movimiento, hasta que la valide el médico. Si la persona ya tiene nutrióloga o médico, **su indicación manda** y Lunes se adapta.
 
@@ -11,7 +11,7 @@ Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` 
 - Propongo un **plan base** con 4 tiempos de comida al estilo mexicano, metas de proteína, fibra y líquidos que salen de consensos de expertos (todas marcadas como valor a validar por nutrióloga), y **tres tamaños de plan** que asigna la nutrióloga (opción recomendada para la decisión abierta 1).
 - Incluye 7 días de menús mexicanos (casa, fonda, tacos, mercado, domingo familiar), cada uno con versión para "día de poca hambre o náusea", y 10 recetas propias.
 - Movimiento: tamizaje primero, pasos que suben +300 al cumplir 5 de 7 días, caminata que **llega** a 40 min (no arranca ahí), y una rutina de fuerza en casa en 3 niveles con garrafones, botellas y silla.
-- Necesito que decidas 9 cosas (sección I). Las más urgentes: nombre del sistema, qué tan personal es el plan y los minutos de caminata.
+- Necesito que decidas 9 cosas (sección I, I-1 a I-9; I-1b, cómo se ven las piezas, va con I-1). Las más urgentes: nombre del sistema, qué tan personal es el plan y los minutos de caminata.
 
 ## Índice
 
@@ -264,14 +264,14 @@ Propuesta de **8 microlecciones + 1 repaso** (3–5 tarjetas cada una, una idea 
 | # | Semana | Microlección | Idea única | Acción fuera de la app |
 |---|---|---|---|---|
 | P4-1 | S02 | La proteína va primero | Con GLP-1 el reto es comer suficiente proteína. | En tu siguiente comida, empieza por la proteína. |
-| P4-2 | S02–S03 | Tu plato chico | Días de poca hambre: se encoge el plato, no la proteína (B.7, F.5, F.6). | Arma un plato chico y mándame foto. |
-| P4-3 | S05 | Tu plato tiene 4 piezas | Proteína, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dime qué piezas ves. |
+| P4-2 | S02–S03 | Tu plato chico | Días de poca hambre: se encoge el plato, no la proteína (B.7, F.5, F.6). | Arma un plato chico y mándanos foto. |
+| P4-3 | S05 | Tu plato tiene 4 piezas | Proteína, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dinos qué piezas ves. |
 | P4-4 | S05 | Fresco: el que llena | Mucha agua y fibra, poca energía por bocado. | Agrega un Fresco a una comida de hoy. |
 | P4-5 | S05 | Rendidor: la tortilla sí va | Energía de la mesa mexicana; frijol y lenteja también traen proteína. | Cuenta tus tortillas de hoy, sin cambiar nada. |
 | P4-6 | S05 | Concentrado: un toque basta | Mucha energía en poco bocado; algunos son nutritivos. | Mide con tu pulgar el aceite o el aguacate de una comida. |
 | P4-7 | S05 | Lo que se toma no llena | Bebidas con calorías. | Cambia una bebida con calorías por agua o una sin calorías, si quieres. |
 | P4-8 | S05 | Desarma tu taco | Platillos combinados. | Desarma tu platillo favorito en las 4 piezas. |
-| P4-R | S11 | Repaso: tu Plato de 4 hoy | Qué piezas ya arma sin pensar y cuál le cuesta. | Desarma tu comida del día y dime qué pieza pusiste primero (teach-back). |
+| P4-R | S11 | Repaso: tu Plato de 4 hoy | Qué piezas ya arma sin pensar y cuál le cuesta. | Desarma tu comida del día y dinos qué pieza pusiste primero (teach-back). |
 
 **Ejemplo de tarjetas (P4-1, S02):**
 
@@ -281,7 +281,7 @@ Propuesta de **8 microlecciones + 1 repaso** (3–5 tarjetas cada una, una idea 
 >
 > 3/4 · El truco es el orden: **la proteína va primero**. Si te llenas a la mitad del plato, ya comiste lo más importante.
 >
-> 4/4 · Hoy, en tu comida, empieza por la proteína. Mañana te pregunto cómo te fue.
+> 4/4 · Hoy, en tu comida, empieza por la proteína. Mañana te preguntamos cómo te fue.
 
 **Quiz que no castiga (P4-3, S05):**
 
@@ -348,7 +348,7 @@ Seguimiento simple: **"¿Hubo proteína en esta comida? sí / no"** (registro m�
 
 1. **Entrada:** cuestionario de hábitos (horarios, qué come hoy, quién cocina, presupuesto, comida fuera), tamizaje de conducta alimentaria y de inseguridad alimentaria [NU01 · opinión (consenso)]; el tamizaje y la ruta están en `06-seguridad-clinica.md`.
 2. **Valoración de la nutrióloga** (en línea o asíncrona con los datos de entrada): asigna tamaño de plan y ajustes. Si la persona ya tiene nutrióloga, se le pide su plan y Lunes lo traduce a Plato de 4.
-3. **S02–S03:** "la proteína va primero", comer con poca hambre (plato chico, regla de las 4 horas) y mini registro "qué comí → cómo me cayó" (F.8).
+3. **S02–S03:** "la proteína va primero", comer con poca hambre (plato chico, regla de las 4 horas) y tu registro "qué comí → cómo me cayó" (F.8).
 4. **S05:** Plato de 4 completo + práctica de 3 días de registro detallado de macros y kcal (G.4), que la nutrióloga revisa.
 5. **S11:** repaso del Plato de 4 (P4-R).
 6. **Ajustes:** por síntomas, por pérdida de peso muy rápida o comer muy poco [NU02 · opinión (consenso)] (criterios y tiempos de aviso de `06-seguridad-clinica.md` §4 y §8.1; ver F.1), por cambios que indique el médico.
@@ -617,7 +617,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 | **Reflujo o agruras** | Porciones chicas; no acostarse después de comer; cena temprano y ligera; menos grasa, picante, cítricos, café y gas si le molestan. | **Dolor u opresión en el pecho → urgencias o 911** (no se asume que es reflujo). Agruras frecuentes o dificultad para tragar → **médico pronto**. El reflujo aumenta un poco con GLP-1 (+4 por 1,000). | [NU16 · opinión (revisión, débil)], [ME41 · ensayo (metaanálisis)] |
 | **Eructos y gases** (tema frecuente en el grupo de pacientes de México) | Comer despacio y con boca cerrada; evitar bebidas con gas y popote; registrar si ciertos alimentos (frijol, col, brócoli, cebolla cruda) se lo provocan y probar porciones chicas. | Si se acompañan de dolor fuerte o vómito → médico. | [NU02 · opinión (consenso)]; experiencia del grupo (05-pacientes-mexico, solo tema) |
 | **Dolor abdominal fuerte** | — | **Siempre a médico**; intenso y persistente, o hacia la espalda → **urgencias**. | Tabla 4.10; [NU35 · ensayo (metaanálisis)], [NU36 · ensayo] |
-| **Mareo o cansancio** | Revisar si comió y tomó suficiente; no entrenar fuerte ese día. | Desmayo, confusión → médico/urgencias. Con insulina o sulfonilureas: protocolo de hipoglucemia (06). | [NU02 · opinión (consenso)], [EJ28 · opinión (consenso)] |
+| **Mareo o cansancio** | Revisar si comió y tomó suficiente; no entrenar fuerte ese día. | Desmayo → **urgencias o 911** (`06` §3); confusión → **urgencias**; mareo fuerte sin desmayo → médico el mismo día. Con insulina o sulfonilureas: protocolo de hipoglucemia (06). | [NU02 · opinión (consenso)], [EJ28 · opinión (consenso)] |
 
 ### F.2 Fibra: la tensión entre "más fibra" y "cena ligera"
 
@@ -670,11 +670,11 @@ Orden de opciones cuando la comida sólida no entra:
 Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un cambio** en el tratamiento:
 
 - Esos días los síntomas digestivos pueden aumentar. Conviene evitar comida grasosa, frita o muy condimentada, sobre todo en esa etapa [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
-- **Plan "semana de cambio"** (propuesta): plato chico y comida sencilla por 2–3 días; proteína suave (receta 7, 10, 4); sin alcohol ni bebidas con gas; líquidos en sorbos; cena temprano; usar el mini registro (F.8) con más atención; la meta de pasos se **congela** (no sube ni baja) y la fuerza se hace en nivel suave o se pospone si hay vómito o diarrea.
+- **Plan "semana de cambio"** (propuesta): plato chico y comida sencilla por 2–3 días; proteína suave (receta 7, 10, 4); sin alcohol ni bebidas con gas; líquidos en sorbos; cena temprano; usar el registro "qué comí → cómo me cayó" (F.8) con más atención; la meta de pasos se **congela** (no sube ni baja) y la fuerza se hace en nivel suave o se pospone si hay vómito o diarrea.
 - Si los síntomas no permiten comer o beber → médico (06). Si hay dudas sobre el cambio indicado → "prepara tu pregunta para tu consulta" (guion del coach, `05-acompanamiento-humano.md`).
 - Nunca se sugiere pedir, adelantar, retrasar ni saltar un cambio.
 
-### F.8 Mini registro "qué comí → cómo me cayó"
+### F.8 Tu registro "qué comí → cómo me cayó" (registro detallado de molestias)
 
 **Para qué:** Carlo pide "reporte de síntomas con las comidas" y que la persona pueda "reconocer qué tipo de alimentación le cae bien a su cuerpo". El registro es corto y sirve para **descubrir patrones**, no para vigilar.
 
@@ -716,7 +716,7 @@ Este archivo **no** define el protocolo; lo hace `07-trabajo/06-seguridad-clinic
 | Comer menos de 2 veces al día varios días o casi no comer proteína | Nutrióloga (coach el mismo día; nutrióloga ≤24 h si hay riesgo alto, ≤72 h hábiles en lo demás; 06 §4 y §8.1) |
 | Debilidad, mareo o bajar de peso muy rápido | Médico (06 §4) |
 | No evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito | **Urgencias** [RG11 · regulatorio] |
-| Dolor u opresión en el pecho, falta de aire que no se quita al parar | **Urgencias o 911** |
+| Dolor u opresión en el pecho, o falta de aire, en reposo o con poco esfuerzo, o que empieza con el ejercicio y no se quita al parar | **Urgencias o 911** (`06` §3) |
 | No poder comprar comida suficiente | Coach + recurso social (s/d: no hay directorio de apoyos en el repo) |
 | Sudor, temblor, confusión con insulina o sulfonilureas | Protocolo de hipoglucemia y médico |
 
@@ -742,7 +742,7 @@ Fuente de las señales: tabla 4.10 y 1.5 de `03-evidencia/investigacion-pubmed-g
 | 5 | **Lleno** | Pesado | Con GLP-1 se llega aquí más rápido. |
 | 6 | **De más** | Incómodo, náusea, agruras | Señal para servir menos la próxima vez. |
 
-**Ojo, esto no es hambre:** si te da mareo, temblor o sudor frío, come o toma algo ya. Si pasa seguido, es fuerte o no se quita → avisa a tu coach y a tu médico (`06-seguridad-clinica.md`). Si usas insulina o sulfonilureas, sigue tu plan para bajas de azúcar.
+**Ojo, esto no es hambre:** si te da mareo, temblor o sudor frío, come o toma algo ya. Si pasa seguido, es fuerte o no se quita → avisa a tu coach y a tu médico (`06-seguridad-clinica.md`). Si usas insulina o sulfonilureas, sigue tu plan para bajas de azúcar; si no tienes ese plan, no mejoras o te sientes {confundida|confundido}, llama al 911 (`06` §3).
 
 **Hambre física vs hambre emocional (para enseñar):**
 
@@ -837,7 +837,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 - **Cómo:** plato chico, despacio, sentado, parar en "a gusto", líquidos entre comidas, no acostarse después, ropa floja [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 - **Cuándo:** desayuno siempre; no más de 4 horas sin algo con proteína; fibra de día; cena temprano y ligera; más cuidado en los días de cambio indicado por el médico (F.7).
 - **Cómo se enseña:** microlección "Comer con calma" + tarjeta resumen "Qué, cómo y cuándo" que la persona puede guardar.
-- **Cómo se practica:** mini registro F.8 (4 días completos en S02; en S03, solo cuando haya molestia; después, a demanda) y un experimento semanal.
+- **Cómo se practica:** registro "qué comí → cómo me cayó" (F.8; 4 días completos en S02; en S03, solo cuando haya molestia; después, a demanda) y un experimento semanal.
 - **Prueba de dominio:** la persona explica qué ajuste le funcionó con su propio síntoma ("si como frijoles de noche me inflamo; ahora los como a mediodía").
 
 ---
@@ -881,7 +881,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 ### H.3 Progresión de pasos
 
-> Regla de +300 al cumplir. **No es una decisión de Carlo:** es el ejemplo de `00-empieza-aqui/encargo.md` y el ajuste de Noom de `lo-determinante.md` §5.7. Es compatible con la evidencia pero **no está probada como regla** → [encargo.md · opinión (ejemplo del encargo)] [lo-determinante §5.7 · opinión]; [investigación PubMed §2.2 · opinión]. Debe coincidir con `04-motor-de-habitos.md`.
+> Regla de +300 al cumplir. **No es una decisión de Carlo:** es el ejemplo de `00-empieza-aqui/encargo.md` y el ajuste de Noom de `lo-determinante.md` §5.7. Es compatible con la evidencia pero **no está probada como regla** → [encargo.md · opinión (ejemplo del encargo)] [lo-determinante §5.7 · opinión]; [investigación PubMed §2.2 · opinión]. Coincide con `04-motor-de-habitos.md` v2 §4.1 (R-PAS-1 a R-PAS-10), verificado el 2026-12-02.
 
 1. **Línea base (S00–S01):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada**: **7 días en S01, más los días que haya de S00**. Línea base = promedio diario de esos días.
 2. **Primera meta (desde S02, como acción chica):** línea base **+300 pasos/día** de promedio. La lección de caminata llega en S04.
@@ -1052,7 +1052,7 @@ La guía mexicana pide prescribir actividad según las características y **pref
 | Artrosis de rodilla o cadera | Ejercicio de fuerza recomendado; reduce dolor; tai chi y equilibrio ayudan | — | [EJ31 · ensayo (guía)], [EJ32 · ensayo (metaanálisis)] |
 | Adultos mayores u obesidad sarcopénica | Prioridad a fuerza y equilibrio; proteína suficiente | Valorar la función (fuerza de prensión) | [EJ34 · opinión (consenso)], [EJ24 · ensayo] |
 | Calor | Hidratarse; evitar horas de más calor y sol directo | — | [EJ28 · opinión (consenso)] |
-| **Propio del GLP-1** | Hidratación extra; no ejercicio intenso justo después de comer si hay náusea; con vómito o diarrea, no entrenar fuerte ese día; comer algo con proteína antes si se lleva muchas horas sin comer | Mareo o desmayo → médico | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)]; inferencia de consensos, no ensayo |
+| **Propio del GLP-1** | Hidratación extra; no ejercicio intenso justo después de comer si hay náusea; con vómito o diarrea, no entrenar fuerte ese día; comer algo con proteína antes si se lleva muchas horas sin comer | Mareo fuerte → médico el mismo día; **desmayo → urgencias o 911** (`06` §3) y ruta M3 hasta el visto bueno de su médico (`04` R-FUE-8b) | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)]; inferencia de consensos, no ensayo |
 | **Pérdida de peso rápida** | Priorizar fuerza y proteína; no "compensar" comiendo menos por haber hecho ejercicio | Si hay debilidad o mareo → médico y nutrióloga | [EJ23 · ensayo (metaanálisis)], [NU01 · opinión (consenso)] |
 
 ---
