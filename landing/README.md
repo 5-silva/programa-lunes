@@ -50,6 +50,14 @@ Las escenas fijas usan `position: sticky`; el alto de cada escena es `100svh + p
 - La ortografía del boceto se normalizó (acentos: están, Núcleo, ACTÚAN, utilidad, medicamentos, Sesiones, cómo, CONTINÚA, QUÉ; "ganas acceso a los recursos"; "Tamizaje (" → "Tamizaje"). En la versión final se pulió además la puntuación y se quitó la nota interna "(los minutos están por definir)". Todo está detallado, texto por texto, en `auditoria.md`. Si algún cambio no se quiere, revertirlo en `index.html`.
 - Textos de salud: `06-reglas-y-limites/limites.md` reserva la palabra "terapia" a psicología con cédula. La página 5 del boceto dice "las herramientas de la terapia cognitivo conductual"; se dejó textual porque nombra la fuente de las herramientas, no una oferta de terapia. Validar con Carlo.
 
+## Vista previa pública (para feedback)
+
+Publicada el 2026-12-02 en GitHub Pages, desde el repo público `5-silva/lunes-landing` (cuenta personal de Diego; solo contiene los archivos del sitio, sin README ni auditoría):
+
+<https://5-silva.github.io/lunes-landing/>
+
+Para volver a publicar tras un cambio: copiar `index.html`, `styles.css`, `main.js` y `assets/` a una copia local de ese repo (más un archivo vacío `.nojekyll`), hacer commit y `git push origin main`. Pages reconstruye solo en 1-2 minutos. Cuando exista dominio propio, publicar con una de las opciones de abajo y retirar este repo de vista previa.
+
 ## Publicar
 
 Es una carpeta estática: cualquier hosting sirve.
