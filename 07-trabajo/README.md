@@ -29,13 +29,22 @@ Aquí está el diseño completo del programa conductual de Lunes, según `../00-
 
 - `preguntas-y-decisiones.md`: registro vivo de errores y huecos que se encontraron en las fuentes (rutas rotas, cifras sin fuente, contradicciones).
 - `00-guia-del-equipo.md`: cómo trabajaron los agentes, cómo se cita la evidencia y la lista de control del revisor.
+- `00-comprension.md` (segunda corrida): alcance, criterio de terminado, orden de fuentes, conflictos resueltos y dudas abiertas.
+- `decisiones-de-ejecucion.md` (segunda corrida): decisiones que el orquestador tomó para poder seguir, con la forma de revertirlas.
+- `revisiones/`: protocolo del revisor y un reporte por entregable revisado.
+- `herramientas/auditoria-citas.py`: comprueba que cada `[ID · tipo]` exista en el repo y cuenta términos a vigilar.
+- `../AVANCES.md`: registro corto de avances para Carlo.
 
 ## Cómo se hizo
+
+**Primera versión (23–25 nov 2026):**
 
 - Un agente **orquestador** repartió el trabajo y fijó los criterios comunes.
 - Varios agentes **constructores** escribieron cada entregable.
 - Un agente **revisor** revisó cada entregable contra las reglas: dosis, marcas, kilos, citas verificadas en el índice, rutas a una persona, nada copiado de Noom ni de Macklin y español de México. Lo que encontró se corrigió antes de entregarlo.
 - Al final hubo dos pasos de **coherencia** para que todos los archivos usen los mismos nombres, reglas y calendario.
+
+**Segunda corrida (desde el 1-dic-2026):** un orquestador distinto leyó todo el repositorio, trajo la primera versión a `main` como borrador y la está revisando de forma independiente, entregable por entregable, con el protocolo de `revisiones/00-protocolo-de-revision.md`. Cada revisión deja un reporte y cada corrección un commit en español.
 
 ## Convenciones
 
