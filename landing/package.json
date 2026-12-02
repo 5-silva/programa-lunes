@@ -1,0 +1,14 @@
+{
+  "name": "lunes-landing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Landing de Lunes: sitio estático sin dependencias (HTML, CSS y JS).",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

@@ -25,6 +25,7 @@ Este repositorio re煤ne lo determinante de la investigaci贸n de Lunes (octubre鈥
 | `05-pacientes-mexico/` | Dudas y dificultades reales de pacientes mexicanos con GLP-1 (423 publicaciones, sin datos identificables). |
 | `06-reglas-y-limites/` | L铆mites cl铆nicos, legales, de marca y de privacidad. |
 | `07-trabajo-de-fable/` | Donde se guardan los entregables. |
+| `landing/` | Landing page est谩tica (HTML, CSS y JS sin dependencias). C贸mo correrla y publicarla: `landing/README.md`. |
 
 ## Qu茅 qued贸 fuera a prop贸sito
 
