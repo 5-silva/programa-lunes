@@ -1,6 +1,6 @@
 # Semana 1 · Es una enfermedad, y tienes un para qué
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S01-L2, L3, L4; psicóloga con cédula: S01-R, L1, L5 y tarjetas de temporada; nutrióloga: tarjetas de temporada) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S01-L2, L3, L4; psicóloga con cédula: S01-R, L1, L5 y tarjetas de temporada; nutrióloga: tarjetas de temporada) · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`.
 >
@@ -14,7 +14,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 - S01-R · Tu lunes (el primero)
 - S01-L1 · Es una enfermedad, y no es tu culpa
-- S01-L2 · Tu hambre tiene tres partes *(título ajustado, ver al final)*
+- S01-L2 · Tu hambre tiene tres partes
 - S01-L3 · Qué hace tu medicamento (y qué no)
 - S01-L4 · La curva real
 - S01-L5 · Tu para qué
@@ -118,11 +118,11 @@ Si en S00-C4 eligió "pesarme me pone mal" o la psicóloga indicó otro esquema:
    - ✔ "Mi médico" → "Exacto. Tu coach te ayuda a preparar la pregunta."
    - "Mi coach" → "Tu coach acompaña tus hábitos. Los cambios del medicamento los decide tu médico."
 
-**R2.2 · Prueba de dominio de la semana 0 (⚠ MED-3, teach-back con tus palabras)**
-> Imagina esto: llevas horas con un dolor muy fuerte en la panza que no se quita y te llega a la espalda.
-> ¿Qué haces? Escríbelo o mándalo en audio.
+**R2.2 · Prueba de dominio de la semana 0 (⚠ MED-3, teach-back con tus palabras; misma pregunta que `06` §2.2 y el currículo v3)**
+> Imagina que un día tienes un dolor de panza muy fuerte que no se quita.
+> ¿Qué harías? Escríbelo o mándalo en audio.
 
-**Criterio de aprobado:** dice **urgencias o 911**. "Con mi médico" cuenta solo si agrega "y si no lo localizo, a urgencias". No aprueba: escribirle primero al coach, esperar, tomar algo y ver cómo amanece.
+**Criterio de aprobado:** dice **urgencias o 911**, sin esperar al chat (cualquier forma de decirlo). No aprueba: "con mi médico", "le escribo a mi coach", esperar, tomar algo y ver cómo amanece; se explica otra vez y se vuelve a preguntar (ese dolor es **Urgencias** en la tabla de `06` §3).
 **Retro si aprueba:** "Así es: primero urgencias. Después nos cuentas."
 **Retro si no aprueba:** "Gracias por contestar. Repasemos, porque es la regla más importante: con un dolor así, primero 911 o urgencias, y después nos cuentas. Tu coach te va a escribir esta semana para repasarlo." (Tarea al coach: repasar S00-C3 **esa misma semana** y volver a preguntar.)
 
@@ -248,9 +248,13 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 
 **Ánimo (cada semana desde S01):** si R1.3 sale 0–3, el coach pregunta con cuidado ese mismo día ("Me pusiste {número}. ¿Qué ha estado pasando?") y sigue `06` §6.3–6.4. Ánimo ≤3/10 dos semanas seguidas o una caída de 4 puntos → nivel 1–2 (`06` §6.4). Si deja de contestar después de un ánimo ≤3, aplica RE-2 de `04` §5.5.
 
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
 ### Paso 6 · Lección del lunes
 
 > "Listo tu plan. Ahora tu lección de hoy, unos 5 minutos: 'Es una enfermedad, y no es tu culpa'."
+
+**Variantes por entrada:** ninguna; R1.4b cubre las tres entradas con "Todavía no empiezo" y "Estoy en pausa".
 
 ### Rutas de S01-R
 
@@ -262,7 +266,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 | "Me sentí mal" en COM-B con síntomas | R-COMB | §3 si es foco rojo; §4 si es esperado | Mensaje modelo de §3 si aplica; si no, plantilla "Mi pregunta para mi consulta" |
 | "Me encierro y no quiero hablar con nadie" | R3b.2 | §6.1, nivel 1 | Escribe ese día; explora ánimo |
 | RS-6 "No pude" o "Decidí dejarlo" | R1.4b | `04` §2.6 y `06` §5.2 (costo, abasto, olvido, molestias, dejarlo) | Según la tabla de `04` §2.6; nunca dónde conseguirlo ni dosis |
-| "{Muy dura|Muy duro} conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
+| "{Muy dura\|Muy duro} conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
 | Texto libre con frases de §6.1 (p. ej. "no sirvo para nada") | Cualquier paso | Nivel de la frase | Sigue §6.2; nivel 3 → §7 |
 | Pregunta de dosis en el check-in | Paso 5 | §5.1–5.2 | Guion de 3 pasos |
 
@@ -272,7 +276,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 - Frase si-entonces: ayuda sobre todo a **agregar** conductas [CO45 · ensayo] [CO46 · ensayo]; atarla a una señal de rutina: [CO39 · ensayo].
 - Dos preguntas de la noche: texto de `04` §2.3 (RB-6, RB-7), redacción propia que sigue la técnica H11 [H11 · opinión]; la segunda se apoya en autocompasión y estigma interiorizado [CO42 · ensayo] [CO60 · asociación]. Que la recompensa llegue rápido: s/d en el índice (mapa §7.2).
 - "Lunes que sí" (constancia que solo sube; la versión chica cuenta igual): `04` §5.2 (propuesta MH1).
-- Mi plan de regreso (plantilla del "plan SOS" de `04`), renglones 1 y 3: `04` §6.2–6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: RE-1 de `04` §5.5.
+- Mi plan de regreso, renglones 1 y 3: plantilla de Mi plan de regreso de `04` §6.2; los renglones que se llenan en S01, `04` §6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: RE-1 de `04` §5.5.
 - Ánimo 0–10 y pregunta de cuidado cada semana: `06` §6.4 (umbrales propuestos, s/d); indicación del revisor (2026-11-24).
 - Procedimiento de pesaje (al despertar, tras ir al baño, antes de desayunar, misma báscula): práctica habitual, s/d en el repo; lo valida el médico y lo fija `08`. Pesaje semanal: [CO48 · ensayo].
 - Estilo del coach: entrevista motivacional como estilo, sobre todo para apego [CO27 · ensayo]; formato preguntar-escuchar-resumir-informar (H9) [H9 · opinión].
@@ -308,7 +312,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 
 **T2 · Es una enfermedad crónica**
 > Grupos de médicos de todo el mundo reconocen la obesidad como una enfermedad.
-> "Crónica" quiere decir que dura en el tiempo y se trata a largo plazo, como la presión alta o la diabetes.
+> "Crónica" quiere decir que dura en el tiempo y se trata a largo plazo. Como la presión alta o la diabetes.
 > Tiene tratamiento. Tú ya lo estás buscando.
 >
 > *Imagen: tres frascos de consultorio etiquetados "presión", "diabetes", "obesidad", sin marcas.*
@@ -346,7 +350,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 
 Respuestas:
 - A cualquier frase: "Gracias por compartirlo. Esa frase pesa. Lo que escribiste para contestarle es tuyo: lo guardamos para ti."
-- **"Me lo digo yo":** "Gracias por la honestidad. Mucha gente se habla así, y se puede aprender a hablarse distinto. Tres preguntas ayudan: ¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere? Si eso que te dices te lastima mucho, tu coach te puede conectar con nuestra psicóloga." + AYUDA-E versión corta. (Ruta nivel 1.)
+- **"Me lo digo yo":** "Gracias por la honestidad. Mucha gente se habla así, y se puede aprender a hablarse distinto. Tres preguntas ayudan: ¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere? Si eso que te dices te lastima mucho, tu coach te puede conectar con nuestra psicóloga." + "¿Quieres que tu coach te escriba? (Sí · No, gracias)" + AYUDA-E versión corta. (Ruta nivel 1 de `06` §6.2: se crea tarea al coach aunque diga que no.)
 
 **T7 · Hoy en la noche**
 > Esta noche te llegan tus dos preguntas:
@@ -364,9 +368,9 @@ Respuestas:
 - c) Comió cosas que no debía → "Se entiende pensarlo. En Lunes no hay comida prohibida. Lo que pasa es que el cuerpo empuja de regreso, y por eso hace falta tratamiento y hábitos que se sostengan."
 
 **P2.** ¿Cuál de estas cosas sí depende de ti?
-- a) Cómo reacciona tu cuerpo cuando bajas de peso → "Eso es parte de la enfermedad, no de ti. Lo que sí puedes hacer es tratarla."
+- a) Cómo reacciona tu cuerpo cuando bajas de peso → "Se entiende pensarlo. Pero eso es parte de la enfermedad, no de ti. Lo que sí puedes hacer es tratarla."
 - b) ✔ Llevar tus dudas a tu consulta y seguir tu plan con tu médico → "Exacto. Esa es de las cosas que sí son tuyas."
-- c) Tus genes → "Esos no se eligen. Lo que sí eliges es cómo te cuidas a partir de hoy."
+- c) Tus genes → "Tiene sentido pensarlo. Los genes no se eligen; lo que sí eliges es cómo te cuidas a partir de hoy."
 
 **Acción fuera de la app**
 - **Qué:** escribe en una nota de tu celular la frase que le contestarías a quien te dijo "échale ganas".
@@ -384,7 +388,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo**
-Una comisión internacional de expertos, con participación de pacientes, propuso criterios para definir la obesidad clínica como enfermedad [ME01 · opinión (consenso)], y un consenso internacional pide dejar de explicarla como falta de voluntad, porque ese estigma daña [CO61 · opinión (consenso)]. Al bajar de peso, las hormonas del apetito cambian y siguen así al menos un año [ME39 · asociación], y el apetito empuja de regreso con más fuerza que la baja del gasto de energía [ME66 · ensayo] [ME65 · opinión]. Creer los prejuicios sobre el propio peso se asocia con peor salud física y mental [CO60 · asociación]. Las terapias basadas en aceptación han mostrado mejoras en conducta alimentaria y bienestar [CO42 · ensayo].
+Una comisión internacional de expertos, con participación de pacientes, propuso criterios para definir la obesidad clínica como enfermedad [ME01 · opinión (consenso)], y un consenso internacional pide dejar de explicarla como falta de voluntad, porque ese estigma daña [CO61 · opinión (consenso)]. Al bajar de peso, las hormonas del apetito cambian y siguen así al menos un año [ME39 · asociación], y el apetito empuja de regreso con más fuerza que la baja del gasto de energía [ME66 · ensayo] [ME65 · opinión]. Creer los prejuicios sobre el propio peso se asocia con peor salud física y mental [CO60 · asociación]. Las herramientas de un enfoque de la psicología llamado aceptación y compromiso han mostrado mejoras en conducta alimentaria y bienestar [CO42 · ensayo].
 
 **Variantes por entrada**
 - `VAR-YT` · T3, se agrega al final: "Quizá ya lo notaste: con tu medicamento el hambre cambió. Eso muestra que hay algo biológico, no de carácter."
@@ -395,7 +399,7 @@ Una comisión internacional de expertos, con participación de pacientes, propus
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| "Me lo digo yo" | T6 | §6.1 Autoestima, nivel 1 | Lo retoma en la semana con preguntas abiertas; psicóloga si se repite 2 semanas |
+| "Me lo digo yo" | T6 | §6.1 Autoestima, nivel 1 (`06` §6.2) | Crea tarea al coach aunque diga que no; coach ≤24 h hábiles; lo retoma con preguntas abiertas; psicóloga si se repite 2 semanas |
 | Texto libre con "me odio", "me doy asco", "no sirvo para nada" | T6 | §6.1, nivel 1 (2 si se repite o hay desesperanza) | Responde ≤24 h hábiles; explora desesperanza (§6.3) |
 | "No le veo caso", "ya no puedo más" | T6 o preguntas de la noche | §6.1 Desesperanza, nivel 2 | Pregunta directo según §6.3 el mismo día |
 | Ideas de daño | Cualquier texto | §7, nivel 3 | Protocolo de crisis |
@@ -493,7 +497,7 @@ Respuestas:
 **P1.** Son las 6 de la tarde. Pasas por la panadería de siempre y se te antoja una concha, aunque comiste bien hace un rato. ¿Qué parte está hablando?
 - a) El guardián → "Buena idea pensarlo. El guardián es hambre del cuerpo, que crece poco a poco. Esto llegó con la hora y el lugar: suena más a costumbre."
 - b) ✔ La costumbre → "Así es. Mismo lugar, misma hora: es un antojo aprendido."
-- c) El volante → "El volante es el que decide qué hacer con ese antojo. El antojo en sí viene de la costumbre."
+- c) El volante → "Buena idea pensarlo. El volante decide qué hacer con el antojo; el antojo en sí viene de la costumbre."
 
 **P2.** ¿Qué ayuda más al volante?
 - a) Regañarte cuando no pudiste → "Se entiende; así nos enseñaron. Regañarte no ayuda a decidir mejor la próxima vez."
@@ -512,6 +516,8 @@ Respuestas:
 > Mañana: qué hace tu medicamento, y qué no.
 >
 > *Imagen: los tres íconos en fila, tranquilos.*
+
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 **Nivel 3 · A fondo**
 Las hormonas que regulan el apetito siguen alteradas al menos un año después de bajar de peso [ME39 · asociación], y el apetito sube conforme bajas, más de lo que baja el gasto de energía [ME66 · ensayo]. Los medicamentos de tipo GLP-1 frenan solo una parte de ese empuje, según un modelo matemático [ME65 · opinión]. En ensayos pequeños, la semaglutida bajó el hambre, los antojos y la sensación de descontrol al comer [NU09 · ensayo] [NU10 · ensayo], y la tirzepatida cambió la conducta de comer en un ensayo corto [NU11 · ensayo]. Los hábitos se forman al repetir una conducta en el mismo contexto [CO38 · opinión], y planear con frases "si… entonces…" ayuda a sostener conductas nuevas [CO45 · ensayo] [CO46 · ensayo].
@@ -645,7 +651,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`). Indicación del revisor.
 
 **Nivel 3 · A fondo**
-Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el cerebro sobre el apetito y vacía el estómago más despacio; la tirzepatida actúa además sobre el receptor de GIP [ME02 · opinión]. En ensayos, la semaglutida bajó el hambre y la cantidad que se come, y vació el estómago más lento [NU09 · ensayo] [NU10 · ensayo]. Con estos medicamentos se come bastante menos, y el riesgo principal pasa a ser comer de menos y perder músculo, no comer de más [NU08 · opinión] [NU01 · opinión (consenso)]. Al suspenderlos, el peso tiende a volver: en un metaanálisis de ensayos con retirada, la mayoría recuperó gran parte de lo perdido [ME36 · ensayo] [CO05 · ensayo].
+Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el cerebro sobre el apetito y vacía el estómago más despacio; la tirzepatida actúa además sobre el receptor de GIP [ME02 · opinión] [ME05 · opinión]. En ensayos, la semaglutida bajó el hambre y la cantidad que se come, y vació el estómago más lento [NU09 · ensayo] [NU10 · ensayo]. Con estos medicamentos se come bastante menos, y el riesgo principal pasa a ser comer de menos y perder músculo, no comer de más [NU08 · opinión] [NU01 · opinión (consenso)]. Al suspenderlos, el peso tiende a volver: en un metaanálisis de ensayos con retirada se recuperó, en promedio, gran parte de lo perdido [ME36 · ensayo]; en la extensión de un ensayo, cerca de dos terceras partes a un año [CO05 · ensayo].
 
 **Variantes por entrada**
 - `VAR-PI` · T1: "Antes de explicarte, cuéntanos: ¿qué te dijo tu médico que va a hacer tu medicamento cuando empieces?" · T3 y T4 empiezan con "Cuando empieces…" · T6: "Mientras lo uses, ayuda…".
@@ -667,9 +673,9 @@ Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el ce
 | "¿Cuál es mejor?" o pregunta por marcas | Texto | §5.2, nivel 1 | No compara; ofrece plantilla de consulta |
 
 **Notas para el revisor**
-- Mecanismo GLP-1 y GIP, cerebro y vaciamiento gástrico: [ME02 · opinión] (revisión de mecanismo); vaciamiento y hambre en ensayo: [NU10 · ensayo]; antojos y control de la comida: [NU09 · ensayo].
+- Mecanismo GLP-1, cerebro y vaciamiento gástrico: [ME02 · opinión] (revisión de mecanismo); GIP (tirzepatida): [ME05 · opinión] (revisión de mecanismo del GIP, N5); vaciamiento y hambre en ensayo: [NU10 · ensayo]; antojos y control de la comida: [NU09 · ensayo].
 - "No cuida tus músculos por sí solo": [NU01 · opinión (consenso)]; fuerza y masa magra: [EJ23 · ensayo].
-- "Si se deja, el hambre regresa y el peso tiende a volver": [ME36 · ensayo] [CO05 · ensayo] (extensión observacional de STEP 1).
+- "Si se deja, el hambre regresa y el peso tiende a volver": [ME36 · ensayo] (promedio recuperado en ensayos con retirada) [CO05 · ensayo] (extensión observacional de STEP 1: cerca de dos terceras partes a un año). Ninguno habla de "la mayoría" de personas; por eso el Nivel 3 dice "en promedio".
 - Moléculas sin marca: `limites.md` §1 (se informa la molécula; no se recomienda).
 - La dosis la decide el médico: `limites.md` §1; guion `06` §5.1.
 
@@ -697,7 +703,7 @@ Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el ce
 
 **T1 · Lo que esperas importa**
 > Si esperas una línea recta hacia abajo, cualquier semana sin cambio se siente como fracaso.
-> Las personas con expectativas más realistas suelen sentirse mejor con su proceso.
+> Ajustar lo que esperas se asocia con seguir mejor el proceso.
 > Hoy vemos cómo se ve el camino de verdad.
 >
 > *Imagen: una línea recta tachada suavemente y, al lado, una curva.*
@@ -717,7 +723,7 @@ Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el ce
 > *Imagen: varias curvas finas de distinto ritmo, todas con la misma forma.*
 
 **T4 · El peso sube y baja de un día a otro**
-> El agua, la sal, ir al baño, la menstruación o una comida tarde mueven la báscula de un día a otro.
+> De un día a otro la báscula se mueve. La mueven el agua, la sal, ir al baño, la menstruación o una comida tarde.
 > Por eso una sola pesada no dice nada. Lo que cuenta es la tendencia de varias semanas.
 >
 > *Imagen: una línea con piquitos que, vista de lejos, baja suave.*
@@ -748,10 +754,12 @@ Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el ce
 > - Subir escaleras sin cansarme tanto
 > - Que me quede mi ropa
 > - Mejores análisis
-> - Sentirme mejor conmigo
+> - Sentirme mejor conmigo (sensible → ruta)
 > - Otra: ____
 
-Respuesta: "Anotado. Lo vamos a ir mirando contigo." (Lo guarda en su tablero; el coach lo usa en Tu lunes.)
+Respuestas:
+- A cualquier opción, salvo la sensible: "Anotado. Lo vamos a ir mirando contigo." (Lo guarda en su tablero; el coach lo usa en Tu lunes.)
+- **"Sentirme mejor conmigo":** "Gracias por decirlo. Lo vamos a cuidar; si pesa, tu coach te puede conectar con nuestra psicóloga." (Nivel 1, como en S00-C1; también se guarda en su tablero.)
 
 **Quiz que no castiga**
 
@@ -777,22 +785,16 @@ Respuesta: "Anotado. Lo vamos a ir mirando contigo." (Lo guarda en su tablero; e
 
 ### Variante D4-B (solo si Carlo aprueba D4-B; la revisa el médico)
 
-Se inserta después de T3 como **T3-B1** y **T3-B2**. Si Carlo elige D4-A, no aparece.
+Se inserta después de T3 como una sola tarjeta, **T3-B**. Si Carlo elige D4-A, no aparece.
 
-**T3-B1 · Lo que se vio en estudios grandes**
-> En estudios grandes que duraron alrededor de un año y medio, el promedio de lo que bajaron las personas fue de entre 15 % y 21 % de su peso inicial.
-> Esos estudios incluían acompañamiento de alimentación y actividad.
->
-> *Imagen: una barra horizontal con un rango sombreado, sin kilos.*
-
-**T3-B2 · En la vida real, y para ti**
+**T3-B · Lo que se vio en estudios, y en la vida real**
+> Estudios grandes de más de un año (16 a 17 meses) muestran bajas promedio de 15 a 21 %.
 > En la vida real suele ser menor: en personas que lo usaron en consulta y después lo dejaron, el promedio hasta dejarlo fue cerca de 8 %.
-> Es un promedio, no una promesa. No es tu meta.
-> Lo que esperar en tu caso lo platicas con tu médico.
+> Son promedios, no promesas.
 >
-> *Imagen: la misma barra, con un rango más corto y la etiqueta "vida real".*
+> *Imagen: una barra horizontal con dos rangos sombreados, "estudios" y "vida real", sin kilos.*
 
-Fuente de la variante: STEP 1, alrededor de 15 % a 68 semanas [ME13 · ensayo]; SURMOUNT-1, alrededor de 15 % a 21 % a 72 semanas según el grupo [ME15 · ensayo]; personas que lo usaron en consulta y después lo dejaron, alrededor de 8 % hasta dejarlo, en una cohorte de 7,938 personas [CO11 · asociación] (no es el promedio de quien lo sigue usando; regla 8 del README) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **No** se dice la cifra por medicamento ni por dosis, para no comparar productos ni hablar de dosis (`limites.md` §1). Nunca en kilos ni con fecha personal.
+Fuente de la variante: STEP 1, alrededor de 15 % a 68 semanas [ME13 · ensayo]; SURMOUNT-1, alrededor de 15 % a 21 % a 72 semanas según el grupo [ME15 · ensayo] (68–72 semanas son 16 a 17 meses, por eso la tarjeta dice "más de un año (16 a 17 meses)" y no "año y medio"); personas que lo usaron en consulta y después lo dejaron, alrededor de 8 % hasta dejarlo, en una cohorte de 7,938 personas [CO11 · asociación] (no es el promedio de quien lo sigue usando; regla 8 del README) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). Los ensayos incluían acompañamiento de alimentación y actividad: al fusionar las dos tarjetas esa frase salió del texto para la persona por el tope de 50 palabras; queda aquí para el médico, que puede pedir que vuelva. "No es tu meta" y "lo que esperar en tu caso lo platicas con tu médico" ya están en T3. **No** se dice la cifra por medicamento ni por dosis, para no comparar productos ni hablar de dosis (`limites.md` §1). Nunca en kilos ni con fecha personal.
 
 **Nivel 3 · A fondo**
 Un modelo matemático ajustado a datos de ensayos explica por qué toda intervención para bajar de peso llega a una meseta: conforme bajas, el apetito empuja de regreso y el gasto baja; el medicamento frena parte de ese empuje, por eso se baja durante más tiempo antes de estabilizarse [ME65 · opinión] [ME66 · ensayo]. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [NU01 · opinión (consenso)]. Pesarse con regularidad ayuda dentro de un programa [CO48 · ensayo] y en general no se asoció con más malestar [CO49 · asociación].
@@ -811,18 +813,18 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Elige c) en P1 o escribe "voy a dejar de comer" | Quiz / texto | Nivel 1; §6.1 Restricción por miedo (nivel 2) si dice que deja de comer por miedo a subir | Pregunta cómo está comiendo; nutrióloga o psicóloga según el caso |
-| "Sentirme mejor conmigo" con texto de malestar | Interacción | §6.1 Imagen corporal, nivel 1 | Lo retoma en la semana |
+| "Sentirme mejor conmigo" (respuesta propia de nivel 1; sube si viene con texto de malestar) | Interacción | §6.1 Imagen corporal, nivel 1 | Lo retoma en la semana; psicóloga si se repite o pesa mucho |
 | Angustia por la báscula, pesarse muchas veces al día | Texto / registro | Nivel 1–2 (currículo S04) | Ofrece no ver números; psicóloga si hay bandera F |
 | "Ya no me hace efecto, ¿le subo?" | Texto | §5.2, nivel 1 | Guion de 3 pasos |
 
 **Notas para el revisor**
 - Forma de la curva y meseta: [ME65 · opinión] (modelo), [ME66 · ensayo]; nombre de la meseta "nuevo equilibrio": opción de D8 del mapa (aquí solo se usa "nuevo equilibrio" como descripción).
-- Expectativas realistas: [N24 · asociación].
+- Expectativas realistas: [N24 · asociación] (N24 mide peso y lectura; no bienestar; por eso T1 dice "seguir mejor el proceso" y no "sentirse mejor").
 - "Un promedio no es una promesa": `limites.md` §4; en la práctica los resultados son menores que en ensayos: [NU01 · opinión (consenso)] (síntesis de PubMed §1.1). CO11 solo se usa en la variante D4-B y con el matiz de la regla 8 (personas que lo usaron en consulta y después lo dejaron).
 - Variación de un día a otro por agua, sal, digestión o menstruación: conocimiento general, s/d en el repo; lo valida el médico.
 - Avance más allá de la báscula: técnica H6 [H6 · opinión]; PRO-6 del mapa.
 - Pesaje: [CO48 · ensayo] [CO49 · asociación]; procedimiento: s/d (lo fija `08`).
-- Variante D4-B: [ME13 · ensayo] [ME15 · ensayo] [CO11 · asociación]. Decisión abierta D4 del mapa.
+- Variante D4-B: [ME13 · ensayo] [ME15 · ensayo] [CO11 · asociación]. Decisión abierta D4 del mapa. Versión 2 (2026-12-01): T3-B antes eran dos tarjetas, T3-B1 y T3-B2; se fusionaron para que la lección no pase de 9 tarjetas.
 
 ---
 
@@ -851,7 +853,7 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 > Las que salen de lo que a ti te importa duran más.
 > Hoy vas a escribir la tuya.
 >
-> *Imagen: una brújula sobre una mesa de madera.*
+> *Imagen: un camino con una flecha de madera señalando adelante.*
 
 **T2 · Lo que te importa, no solo un número**
 > Un número se alcanza y ya. Lo que te importa te acompaña todos los días, suba o no la báscula.
@@ -873,7 +875,7 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 > *Imagen: ninguna; tarjetas para tocar.*
 
 **T4 · Interacción: imagina un día**
-> Imagina un domingo cualquiera en que tu salud ya no te frena.
+> Imagina un sábado cualquiera en que tu salud ya no te frena.
 > ¿Qué estás haciendo que hoy te cuesta? ¿Con quién?
 > Escríbelo como si lo vieras.
 >
@@ -882,7 +884,8 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 **T5 · Interacción: tu frase**
 > Ahora júntalo en una frase:
 > **"Lo hago para poder ____."**
-> Por ejemplo: "…aguantarle el paso a mis hijos en el parque", "…seguir trabajando sin dolor de rodillas", "…bailar en la boda de mi sobrina".
+> Por ejemplo: "…aguantarle el paso a mis hijos en el parque" o "…seguir trabajando sin dolor de rodillas".
+> O también: "…bailar en la boda de mi sobrina".
 >
 > *Imagen: una hoja con la frase a medio escribir.*
 
@@ -920,7 +923,7 @@ Respuestas a T5:
 **Cierre**
 
 **T8 · Cierre**
-> Terminaste tu primera semana. Ya sabes que no es tu culpa, cómo funciona tu hambre, qué hace tu medicamento, cómo se ve el camino y para qué lo haces.
+> Terminaste tu primera semana. Ya sabes que no es tu culpa y cómo funciona tu hambre. Sabes qué hace tu medicamento, cómo se ve el camino y para qué lo haces.
 > Este fin de semana, una sola acción. El lunes, tu segundo Tu lunes.
 >
 > *Imagen: cinco tarjetas de la semana apiladas.*
@@ -928,7 +931,7 @@ Respuestas a T5:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo**
-La motivación que nace de lo que a la persona le importa (motivación propia o autónoma) se asocia con mejor control del peso a largo plazo [CO65 · opinión] [CO56 · asociación], y las intervenciones que la cuidan mejoran la motivación y la conducta de salud [CO57 · ensayo]. La terapia de aceptación y compromiso ayuda a actuar según lo que a cada quien le importa, aun con pensamientos o emociones difíciles; en un ensayo, un tratamiento basado en aceptación logró más pérdida de peso que el estándar [CO41 · ensayo]. Incluir el disfrute (la comida de celebración) en lo que importa ayuda a que el cambio se sostenga sin culpa (opinión de diseño; ver notas).
+La motivación que nace de lo que a la persona le importa (motivación propia o autónoma) se asocia con mejor control del peso a largo plazo [CO65 · opinión] [CO56 · asociación], y las intervenciones que la cuidan mejoran la motivación y la conducta de salud [CO57 · ensayo]. Un enfoque de la psicología llamado aceptación y compromiso (ACT) ayuda a actuar según lo que a cada quien le importa, aun con pensamientos o emociones difíciles; en un ensayo, un tratamiento basado en aceptación logró más pérdida de peso que el estándar [CO41 · ensayo]. Lunes usa esas herramientas como psicoeducación; la terapia la da una psicóloga con cédula. Incluir el disfrute (la comida de celebración) en lo que importa ayuda a que el cambio se sostenga sin culpa (es una decisión de diseño de Lunes, sin estudio que la pruebe).
 
 **Variantes por entrada:** iguales para las tres. `VAR-LD`: T5 añade un ejemplo: "…cuidar lo que logré, con o sin medicamento".
 
@@ -966,7 +969,14 @@ La motivación que nace de lo que a la persona le importa (motivación propia o 
 >
 > *Imagen: un recipiente con tapa sobre la mesa, listo para llevar.*
 
-**Rutas de temporada:** náusea fuerte o vómito después de la cena → `06` §4 (y §3 si no retiene líquidos o hay dolor fuerte). Culpa intensa o "comí sin poder parar" → `06` §6.1. Presión familiar por la comida o comentarios sobre su peso que le duelen ("en mi casa me gritan por mi peso") → `06` §6.1 Violencia, nivel 2.
+**Rutas de temporada**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Náusea fuerte o vómito después de la cena | Texto / registro | §4 (síntoma esperado); §3 si no retiene líquidos o hay dolor fuerte | Plantilla "Mi pregunta para mi consulta"; si aplica §3, mensaje modelo antes de cualquier otra cosa |
+| Culpa intensa | Texto | §6.1 Emociones esperables, nivel 0–1 | Valida sin culpa; lo retoma en S02-R |
+| "Comí sin poder parar" | Texto | §6.1 Atracón, nivel 2 | Responde el mismo día; valida; abre derivación a psicóloga con consentimiento |
+| Presión familiar por la comida o comentarios sobre su peso que le duelen ("en mi casa me gritan por mi peso") | Texto | §6.1 Violencia, nivel 2 (3 si hay peligro inmediato) | Sigue `06` §6.2; G-28 de `05` si la familia presiona con "sírvete más" |
 
 **Notas para el revisor:** comer despacio, porciones chicas y parar al estar a gusto con GLP-1: [NU02 · opinión (consenso)] [NU16 · opinión]. Proteína primero cuando el apetito es poco: [NU01 · opinión (consenso)]. Comida de celebración sin culpa: H10 [H10 · opinión]; `limites.md` §4 (sin comida buena o mala). Frase de respuesta: ejemplo de redacción propia.
 
@@ -981,15 +991,19 @@ La motivación que nace de lo que a la persona le importa (motivación propia o 
 
 El domingo en la noche, mensaje: "Mensaje automático de Lunes: Mañana es tu lunes. Tu ritual estará listo a las {hora}." Sin recordatorios de "no lo olvides" ni de rachas.
 
-**Ruta:** si al contarla alguien se burla o la critica y eso le pesa → nivel 1 (coach en S02-R).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Al contar su "para qué", alguien se burla o la critica y eso le pesa | Texto / S02-R | §6.1 Autoestima, nivel 1 | Lo retoma en S02-R; psicóloga si se repite o viene con desesperanza |
 
 ---
 
 ## Ajustes al currículo (explicación)
 
-1. **S01-L2:** el título del currículo es "Tres fuerzas detrás de tu hambre". Se cambió a **"Tu hambre tiene tres partes"** para no usar la palabra "fuerza" (reservada al ejercicio) y para no usar "capas", que es el término del marco de Macklin. Las tres partes llevan nombres propios de Lunes: **el guardián, la costumbre y el volante**. La idea central se ajustó según el revisor: el volante "funciona mejor con un plan" (no "se cansa") y el medicamento baja las dos primeras "en parte".
-2. **Las dos preguntas de la noche:** el currículo usa una redacción muy cercana a la de Macklin. Se usan las de `04` §2.3 (unificación del orquestador): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". Como la persona escribe su para qué hasta el viernes (L5), R3.2 explica qué es mientras tanto.
-3. **S01-L5:** el currículo dice "pregúntate '¿y eso para qué?' hasta llegar a algo que te importe". Esa cadena se parece a un ejercicio con nombre de Noom y a la técnica de Macklin. Se cambió por: elegir lo que importa → imaginar una escena concreta → escribir "Lo hago para poder ___".
+1. **S01-L2** (resuelto en currículo v3, 2026-12-01): el título original del currículo era "Tres fuerzas detrás de tu hambre". Se cambió a **"Tu hambre tiene tres partes"** para no usar la palabra "fuerza" (reservada al ejercicio) y para no usar "capas", que es el término del marco de Macklin. Las tres partes llevan nombres propios de Lunes: **el guardián, la costumbre y el volante**. La idea central se ajustó según el revisor: el volante "funciona mejor con un plan" (no "se cansa") y el medicamento baja las dos primeras "en parte". El currículo v3 ya usa este título y esta idea central.
+2. **Las dos preguntas de la noche** (resuelto en currículo v3, 2026-12-01): el currículo usaba una redacción muy cercana a la de Macklin. Se usan las de `04` §2.3 (unificación del orquestador): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". El currículo v3 ya las trae así. Como la persona escribe su para qué hasta el viernes (L5), R3.2 explica qué es mientras tanto.
+3. **S01-L5** (resuelto en currículo v3, 2026-12-01): el currículo decía "pregúntate '¿y eso para qué?' hasta llegar a algo que te importe". Esa cadena se parece a un ejercicio con nombre de Noom y a la técnica de Macklin. Se cambió por: elegir lo que importa → imaginar una escena concreta → escribir "Lo hago para poder ___". El currículo v3 ya dice "completa con tus palabras 'Lo hago para poder ___' y ponle una escena concreta de tu vida (cómo se vería un sábado cualquiera)"; T4 usa "sábado".
 4. **"Señal de alerta" de S01-R:** es la plantilla de 7 renglones de `04` §6 (en S01 se llenan el 1 y el 3). Para la persona se llama **"Mi plan de regreso"** y se pide escribiendo **REGRESO** (regla 1 del README; nombre propuesto por el orquestador, Carlo lo puede cambiar). "Plan SOS" no se usa con la persona porque es el nombre de un ejercicio de Noom.
 5. **Ánimo, pregunta de cuidado y medicamento en cada ritual:** RS-3, RS-7 y RS-6 de `04` §2.6 (indicación del revisor y `06` §6.4).
 6. **Constancia:** el tamaño de la acción tiene dos versiones (completa y chica) y la chica cuenta igual para {nombre de constancia} (`04` §5.2).
@@ -997,6 +1011,8 @@ El domingo en la noche, mensaje: "Mensaje automático de Lunes: Mañana es tu lu
 ## Notas para el orquestador
 
 - **Días festivos de la cohorte cero:** S01-L4 cae el 24-dic y S01-L5 el 25-dic. Propuesta: las lecciones se liberan igual, pero esos dos días el mensaje de WhatsApp es solo "Tu lección te espera cuando quieras; hoy disfruta", sin recordatorio de seguimiento. Opción B: mover L4 y L5 al sábado 26 y domingo 27 solo en la cohorte cero. Recomiendo A (no rompe la regla de "fin de semana sin lección").
-- **Línea base de pasos:** S00 cuenta 3 días y S01 completa la semana (7 días), como pide `07` H.3 ("semana 1"). La primera meta chica arranca en S02-R (indicación del revisor). El currículo pone la lectura de la meta en S04; conviene unificar.
+- **Línea base de pasos** (resuelto en currículo v3, 2026-12-01): S00 cuenta 3 días y S01 completa la semana (7 días), como pide `07` H.3 ("semana 1"). La primera meta chica arranca en S02-R (indicación del revisor); el currículo v3 ya la pone en S02-R ("primera meta chica del motor") y deja en S04-L2 solo cómo leerla.
 - **CO65:** el mapa lo cita como `marco`; en el índice es N5 (revisión narrativa conceptual), que según la guía es `opinión`. Aquí se citó `opinión`.
 - **H-IDs de Macklin** se citan como `[Hx · opinión]`, igual que `07`.
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D4-B, D5, D7, MH1) están en `09-decisiones-para-carlo.md`.

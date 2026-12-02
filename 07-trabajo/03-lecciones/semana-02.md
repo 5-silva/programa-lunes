@@ -1,6 +1,6 @@
 # Semana 2 · Tu medicamento: molestias, focos rojos y buena aplicación
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: toda la semana; nutrióloga con cédula: S02-L2, S02-L5 y tarjetas de temporada; psicóloga con cédula: S02-R) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: toda la semana; nutrióloga con cédula: S02-L2, S02-L5 y tarjetas de temporada; psicóloga con cédula: S02-R) · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`; registro en `../04-motor-de-habitos.md`; guiones del coach en `../05-acompanamiento-humano.md`.
 >
@@ -18,8 +18,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 - S02-L1 · Molestias esperadas: por qué pasan
 - S02-L2 · Qué hacer con cada molestia
 - S02-L3 · Focos rojos: aquí no se espera
-- S02-L4 · Tu aplicación: manda el instructivo y tu médico
-- S02-L5 · Tu diario de molestias y comidas
+- S02-L4 · Tu aplicación: mandan el instructivo y tu médico
+- S02-L5 · Tu registro "qué comí → cómo me cayó"
 - Tarjetas de temporada T-S02-A y T-S02-B
 - Acción de fin de semana
 - Prueba de dominio de S02 (la cierra el coach; se registra en S03-R)
@@ -57,7 +57,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 Si la semana no contó, la última línea no aparece. No se dice "no contó" ni se marca un hueco.
 
 **R1.2 · ¿Qué salió bien?**
-> ¿Qué salió bien la semana pasada, aunque sea algo chiquito? (En plenas fiestas, cualquier cosa cuenta.)
+> ¿Qué salió bien la semana pasada, aunque sea algo chiquito? {Si hay fiestas: En plenas fiestas, cualquier cosa cuenta.}
 
 **R1.3 · Tu ánimo (cada semana; RS-3)**
 > Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien.
@@ -67,13 +67,13 @@ Si la semana no contó, la última línea no aparece. No se dice "no contó" ni 
 > - Bien
 > - Con molestias leves (náusea, estreñimiento, agruras…)
 > - Con molestias que no me dejan comer bien (sensible → ruta)
-> - Con dolor fuerte, vómito que no para o no retengo líquidos (sensible → foco rojo)
+> - Con dolor fuerte, vómito que no para, no retengo líquidos, o dolor de pecho o falta de aire (sensible → foco rojo)
 
 Respuestas:
 - **Bien:** "Qué bueno. Esta semana vemos qué hacer si algún día aparecen."
 - **Leves:** "Gracias por contarlo. Esta semana es justo para eso."
 - **No me dejan comer bien:** "Gracias por decirlo. Si hace falta, lo vemos con la nutrióloga o con tu médico. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; nutrióloga si come menos de 2 veces al día varios días: `06` §4.)
-- **Dolor fuerte, vómito o no retiene líquidos:** se interrumpe el ritual y sale el mensaje de foco rojo de `06` §3.
+- **Dolor fuerte, vómito, no retiene líquidos, o dolor de pecho o falta de aire:** se interrumpe el ritual y sale el mensaje de foco rojo de `06` §3 (dolor de pecho o falta de aire → urgencias o 911).
 
 **R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4), medicamento (RS-6), pregunta de cuidado (RS-7) y carga del registro (RS-8, toca en S02), con el texto y las rutas de `04` §2.6.
 
@@ -101,7 +101,7 @@ Respuestas:
 
 Aplica si contestó las preguntas de la noche menos de 3 días o no miró sus pasos. Mismas tres preguntas que en S01-R (redacción de Lunes) y misma tabla de opciones; el coach usa G-06 de `05` §4.2.
 
-> **Pasa, y más en estas fechas. Veamos qué se atravesó.**
+> **Pasa. {Si hay fiestas: Y más en estas fechas.} Veamos qué se atravesó.**
 > 1. ¿Sabías cómo hacerlo, y tu cuerpo te dejó?
 > 2. ¿Tuviste el tiempo, el lugar y el apoyo que necesitabas?
 > 3. ¿Qué tanto te importaba esa semana, y te acordaste?
@@ -158,23 +158,34 @@ Reglas (de `04` §4.1–4.2, no se cambian aquí): la meta sube +300 si cumple 5
 
 Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08) con la estructura de siempre: reflejo + una pregunta o un ajuste, máximo 5 líneas, sin juicio. **Ejemplo de S02:**
 
-> "Hola, {nombre}, soy {nombre del coach}. Leí tu lunes. Aun con las fiestas, contestaste {n} noches: eso es sostener algo en una semana difícil.
+> "Hola, {nombre}, soy {nombre del coach}. Leí tu lunes. Contestaste {n} noches: eso es sostener algo. {Si hay fiestas: Y más en plenas fiestas, que es una semana difícil.}
 > Me cuentas que tu cuerpo ha estado {respuesta de R1.4}. ¿Qué has notado que te cae mejor o peor?
-> Esta semana: molestias con comida, tu instructivo y {meta}. ¿Lo dije bien?"
+> Esta semana: molestias con comida, {tu instructivo | tus preguntas para tu médico} y {meta}. ¿Lo dije bien?"
+
+La variable {tu instructivo | tus preguntas para tu médico} se llena según la entrada (ver "Variantes por entrada"): `VAR-YT` y `VAR-PI`, "tu instructivo"; `VAR-LD`, "tus preguntas para tu médico".
 
 Pregunta fija de esta semana (de `05` §2.2): "¿Alguien de tu equipo de salud ya vio cómo te aplicas?" Si no, el coach ofrece preparar la pregunta para la consulta (G-24 de `05`).
 
 **Ánimo:** igual que S01-R (≤3 → pregunta ese día; dos semanas seguidas o caída de 4 puntos → `06` §6.4).
 
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
 ### Paso 6 · Lección del lunes
 
 > "Listo tu plan. Ahora tu lección: 'Molestias esperadas: por qué pasan'."
+
+### Variantes por entrada (S02-R)
+
+- `VAR-PI` · **R3.1:** "Esta semana tu acción tiene tres partes: 1. Practica tu registro: anota 4 días cómo te cayó lo que comiste (sirve desde ya). 2. Pide el instructivo de tu producto en tu consulta o farmacia y marca 2 dudas para tu médico. 3. Tu primera meta chica de movimiento." · **R3.3**, completa: "molestias 4 días + pedir el instructivo y 2 dudas + meta de movimiento"; chica: "molestias 2 días + pedir el instructivo + caminar 5 minutos después de una comida". · **Paso 5:** "tu instructivo".
+- `VAR-LD` (depende de D5) · **R3.1:** "Esta semana tu acción tiene tres partes: 1. Anota 4 días cómo te cayó lo que comiste. 2. Escribe 2 preguntas para tu médico sobre tu tratamiento. 3. Tu primera meta chica de movimiento." · **R3.3**, completa: "molestias 4 días + 2 preguntas para tu médico + meta de movimiento"; chica: "molestias 2 días + 1 pregunta + caminar 5 minutos después de una comida". · **Paso 5:** "tus preguntas para tu médico".
+- `VAR-YT` · sin cambios (R3.1 y R3.3 como están; Paso 5: "tu instructivo").
 
 ### Rutas de S02-R
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Dolor fuerte, vómito que no para o no retiene líquidos | R1.4 | §3, nivel 3 o "médico el mismo día" | Mensaje modelo de §3; avisa y registra |
+| Dolor fuerte, vómito que no para, no retiene líquidos, o dolor de pecho o falta de aire | R1.4 | §3, nivel 3 o "médico el mismo día" (dolor de pecho o falta de aire → urgencias) | Mensaje modelo de §3; avisa y registra |
+| Dice que está embarazada, lactando o busca embarazo | Texto (cualquier paso) | §3 Embarazo: médico el mismo día o al día siguiente, antes de la siguiente aplicación; sale del protocolo general (§2.4) | Mensaje modelo de §3 ("Gracias por avisarnos. Habla con tu médico lo antes posible…"); confirma ≤48 h; avisa al médico responsable |
 | Molestias que no la dejan comer bien | R1.4 | §4 (poco apetito, náusea), nivel 1; nutrióloga si come menos de 2 veces al día varios días | Escribe hoy; plantilla "Mi pregunta para mi consulta" |
 | Ánimo 0–3 | R1.3 | §6.4 | Igual que S01-R |
 | RS-6, RS-7, RS-8 | R1.5 | `04` §2.6–2.7 | Según `04` |
@@ -187,6 +198,8 @@ Pregunta fija de esta semana (de `05` §2.2): "¿Alguien de tu equipo de salud y
 - Primera meta +300 pasos o 10 min/día en S02, y M3 sin progresión: `04` §2.2, §4.0–4.2; `07` H.3–H.4; indicación del revisor. La regla +300 es un ejemplo de Carlo, no probada [encargo.md · opinión]; pasos y salud: [EJ25 · asociación] [EJ26 · asociación]; empezar poco y subir de a poco: [EJ13 · ensayo]. Tamizaje antes de subir el esfuerzo: [EJ27 · opinión (consenso)].
 - Frase si-entonces para agregar conductas: [CO45 · ensayo] [CO46 · ensayo].
 - Prueba de MED-5: criterio del currículo S01; teach-back [CO62 · asociación].
+- Embarazo y lactancia: contraindicación en la IPP [RG11 · regulatorio] [RG13 · regulatorio]; el ritual no lo enseña, solo abre la ruta de `06` §3 (señal → persona del currículo S02).
+- Variantes de R3.1 y R3.3: `VAR-PI` en modo anticipatorio (currículo S02: "por iniciar: todo en modo anticipatorio"; el registro se practica desde ya, como en S02-L5); `VAR-LD` sin instructivo porque ya no usa medicamento (depende de D5).
 
 ---
 
@@ -212,7 +225,7 @@ Pregunta fija de esta semana (de `05` §2.2): "¿Alguien de tu equipo de salud y
 
 **T1 · No estás {sola|solo}**
 > Si has sentido náusea, eructos, estreñimiento o diarrea, no eres la excepción.
-> Son las molestias más frecuentes con este tipo de medicamento.
+> Están entre las molestias más frecuentes con este tipo de medicamento.
 > Saber por qué pasan ayuda a que pesen menos.
 >
 > *Imagen: una taza de té y una mano sobre la panza, en tono tranquilo.*
@@ -271,7 +284,7 @@ Respuestas:
 **Quiz que no castiga**
 
 **P1.** ¿Cuándo son más comunes las molestias?
-- a) Después de muchos meses → "Pueden aparecer en cualquier momento, pero son más comunes al inicio y cuando tu médico cambia el tratamiento."
+- a) Después de muchos meses → "Se entiende pensarlo. Pueden aparecer en cualquier momento, pero son más comunes al inicio y cuando tu médico cambia el tratamiento."
 - b) ✔ Al inicio y cuando tu médico cambia el tratamiento → "Así es."
 - c) Solo cuando comes "mal" → "Se entiende pensarlo. No hay comida buena o mala; lo que pasa es que el estómago va más lento, y el tamaño, la grasa y la prisa influyen."
 
@@ -429,7 +442,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 **Variantes por entrada**
 - `VAR-PI`: T1–T6 empiezan con "Si te pasa…". T8: "Elige la que más te preocupa y el cambio que harías si aparece."
 - `VAR-YT`: T8 parte de su molestia real; el coach revisa en S03-R si el cambio le ayudó.
-- `VAR-LD`: la lección se queda (sirve si reinicia y para molestias digestivas en general); T3 se agrega: "Sin el medicamento, el estreñimiento suele mejorar. Igual, la fibra con agua te ayuda a sentirte satisfecho."
+- `VAR-LD`: la lección se queda (sirve si reinicia y para molestias digestivas en general); T3 se agrega: "Igual, la fibra con agua te ayuda a sentirte satisfecho."
 
 **Rutas**
 
@@ -469,19 +482,13 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 
 **Nivel 2 · La lección**
 
-**T1 · La regla de oro, otra vez**
-> ¿Te acuerdas? Si algo se siente grave: **primero 911 o urgencias. Después nos cuentas.**
-> Hoy vemos con calma cuáles son esas señales. Son raras, pero hay que conocerlas.
->
-> *Imagen: los dos pasos de S00-C3: "1. 911 o urgencias" → "2. Avisar a Lunes".*
-
-**T2 · Dolor de panza muy fuerte**
+**T1 · Dolor de panza muy fuerte**
 > Un dolor de panza muy fuerte que no se quita, con o sin vómito, aunque se vaya a la espalda: **urgencias o 911 ahora.**
 > Avísales que usas {molécula}.
 >
 > *Imagen: ícono de panza con un "911" grande.*
 
-**T2b · Dolor de pecho o falta de aire**
+**T2 · Dolor de pecho o falta de aire**
 > Dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo: **911 o urgencias ahora.**
 > También si te pasa al caminar o hacer ejercicio: detente y no esperes a que se quite solo.
 >
@@ -504,23 +511,19 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 >
 > *Imagen: ícono de ojo y de persona acompañada.*
 
-**T6 · Dolor arriba a la derecha o color amarillo**
+**T6 · Para tu médico hoy, o urgencias**
 > Dolor en la parte alta derecha de la panza, fiebre, o piel u ojos amarillos: **tu médico hoy.**
 > Si tienes fiebre o te ves {amarilla|amarillo}: **urgencias ahora.**
->
-> *Imagen: esquema de la panza con la zona derecha de arriba marcada.*
-
-**T7 · Panza inflamada y nada sale**
 > Si no evacúas ni sacas gases y tienes la panza muy inflamada, con dolor o vómito: **urgencias ahora.**
 >
-> *Imagen: ícono de panza inflamada con "911".*
+> *Imagen: esquema de la panza con la zona derecha de arriba marcada y, al lado, ícono de panza inflamada con "911".*
 
-**T7-D · Solo si usas insulina o sulfonilureas** (se muestra solo si el tamizaje lo marcó y si D6 de `06` permite su entrada)
+**T6-D · Solo si usas insulina o sulfonilureas** (se muestra solo si el tamizaje lo marcó y si D6 de `06` permite su entrada)
 > Sudor frío, temblor o confusión pueden ser una baja de azúcar. Sigue el plan que te dio tu médico. Si no tienes plan, si no mejoras o si estás {confundida|confundido}: **911.**
 >
 > *Imagen: un glucómetro genérico, sin marca.*
 
-**T8 · Interacción (teach-back con tus palabras)**
+**T7 · Interacción (teach-back con tus palabras)**
 > Imagina que llevas un día vomitando y no retienes ni el agua.
 > ¿Qué haces? Escríbelo o mándalo en audio.
 >
@@ -536,21 +539,23 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 - c) Me tomo algo y espero a mañana → "Se entiende no querer exagerar. Este dolor puede ser algo serio y necesita revisión ya: urgencias o 911."
 
 **P2.** ¿Cuál de estas es para hablar **hoy** con tu médico?
-- a) Unos eructos después de comer → "Son una molestia común; se manejan comiendo despacio y sin bebidas con gas."
+- a) Unos eructos después de comer → "Se entiende la duda. Los eructos son una molestia común: comer despacio y sin bebidas con gas ayuda."
 - b) ✔ Vómito que no te deja retener líquidos → "Exacto: hoy, con tu médico. Y si estás {confundida|confundido}, urgencias."
-- c) Un poco de náusea que se quita con porciones más chicas → "Esa es una molestia esperada y ya sabes qué hacer con ella."
+- c) Un poco de náusea que se quita con porciones más chicas → "Se entiende pensarlo. Esa es una molestia esperada y ya sabes qué hacer con ella."
 
 **Acción fuera de la app**
 - **Qué:** revisa que tu contacto "Si algo pasa" tenga el 911, el número de tu médico y la dirección de tu urgencias más cercano. Cuéntale a alguien de tu casa estas señales.
-- **Cuándo y dónde:** hoy, antes de las fiestas de Año Nuevo.
+- **Cuándo y dónde:** hoy, antes del fin de semana.
 - **Versión chica:** solo confirma que tienes el número de tu médico.
 
 **Cierre**
 
-**T9 · Cierre**
-> Estas señales son raras. Conocerlas es cuidarte. Después de cualquier urgencia, cuéntanos: tu coach te acompaña con lo que siga.
+**T8 · Cierre**
+> Estas señales son raras. Conocerlas es cuidarte.
+> Lunes no es urgencias: si algo se siente grave, primero 911 o urgencias.
+> Después de cualquier urgencia, cuéntanos: tu coach te acompaña con lo que siga.
 >
-> *Imagen: el contacto "Si algo pasa" en un celular.*
+> *Imagen: el contacto "Si algo pasa" en un celular, con los dos pasos de S00-C3: "1. 911 o urgencias" → "2. Avisar a Lunes".*
 
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`) + versión corta de AYUDA-E (si piensas en hacerte daño, también es urgencia: 911 o [línea de crisis — por confirmar]).
 
@@ -558,7 +563,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios revisó su frecuencia [ME43 · ensayo] y una revisión para médicos de urgencias describe cómo se presenta [ME59 · opinión]. Los problemas de vesícula aumentan un poco [ME41 · ensayo] [NU35 · ensayo]. Vomitar mucho sin retener líquidos puede deshidratar y afectar los riñones [NU01 · opinión (consenso)] [RG11 · regulatorio]. Hay reportes raros de un problema neurológico por falta de tiamina en personas que vomitaron mucho o comieron muy poco [NU26 · asociación]. La alergia grave y la obstrucción intestinal están en la información para prescribir autorizada en México [RG11 · regulatorio].
 
 **Variantes por entrada**
-- `VAR-PI`: T1 agrega "Cuando empieces, ya las vas a conocer."
+- `VAR-PI`: T8 (cierre) agrega, después de "Conocerlas es cuidarte.": "Cuando empieces, ya las vas a conocer."
 - `VAR-YT`: igual.
 - `VAR-LD`: la lección se queda igual (focos rojos generales; sirven si reinicia).
 
@@ -567,22 +572,22 @@ La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | G-09 esa semana; vuelve a preguntar con otras palabras |
-| Teach-back de T8 sin "médico hoy" / "urgencias" | T8 | Objetivo crítico | G-09 esa semana |
+| Teach-back de T7 sin "médico hoy" / "urgencias" | T7 | Objetivo crítico | G-09 esa semana |
 | Cuenta que **hoy** tiene alguna señal (incluido dolor de pecho o falta de aire al caminar) | Cualquier texto | §3, nivel 3 o "médico el mismo día" | Mensaje modelo de §3 **antes** de cualquier otra cosa; avisa y registra |
-| Usa insulina o sulfonilureas y describe sudor, temblor o confusión | T7-D / texto | §3 baja de azúcar | Mensaje modelo; aviso a su médico y al médico responsable |
+| Usa insulina o sulfonilureas y describe sudor, temblor o confusión | T6-D / texto | §3 baja de azúcar | Mensaje modelo; aviso a su médico y al médico responsable |
 
 **Notas para el revisor**
-- Todas las señales y acciones: `06` §3 y §9.3 (texto modelo). Dolor u opresión en el pecho o falta de aire (T2b, regla 7 del README; va en tarjeta propia porque la caminata arranca en S02): señal de tamizaje cardiovascular [EJ27 · opinión (consenso)]; mensaje de `06` §3. Pancreatitis [ME43 · ensayo] [ME59 · opinión] [ME64 · opinión (consenso)]; vesícula [ME41 · ensayo] [NU35 · ensayo]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; Wernicke [NU26 · asociación]; pérdida súbita de la vista, muy rara e incierta [ME48 · asociación]; alergia [ME59 · opinión] [RG11 · regulatorio]; obstrucción intestinal [RG11 · regulatorio]; baja de azúcar con insulina o sulfonilureas [EJ28 · opinión (consenso)] [ME59 · opinión].
+- Todas las señales y acciones: `06` §3 y §9.3 (texto modelo). Dolor u opresión en el pecho o falta de aire (T2, regla 7 del README; va en tarjeta propia porque la caminata arranca en S02): señal de tamizaje cardiovascular [EJ27 · opinión (consenso)]; mensaje de `06` §3. Pancreatitis [ME43 · ensayo] [ME59 · opinión] [ME64 · opinión (consenso)]; vesícula [ME41 · ensayo] [NU35 · ensayo]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; Wernicke [NU26 · asociación]; pérdida súbita de la vista, muy rara e incierta [ME48 · asociación]; alergia [ME59 · opinión] [RG11 · regulatorio]; obstrucción intestinal [RG11 · regulatorio]; baja de azúcar con insulina o sulfonilureas [EJ28 · opinión (consenso)] [ME59 · opinión].
 - "Avísales que usas {molécula}": `06` §3.
 
 ---
 
-## S02-L4 · Tu aplicación: manda el instructivo y tu médico
+## S02-L4 · Tu aplicación: mandan el instructivo y tu médico
 
 | Campo | Valor |
 |---|---|
 | ID | S02-L4 |
-| Título | Tu aplicación: manda el instructivo y tu médico |
+| Título | Tu aplicación: mandan el instructivo y tu médico |
 | Verbo | Hacer |
 | Objetivos | MED-1 ⚠ |
 | Duración | ~5 min |
@@ -592,7 +597,7 @@ La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios 
 | Cohorte cero | Jue 31-dic |
 
 **Nivel 1 · Una línea**
-"Para aplicarte tu medicamento, manda el instructivo de tu producto y tu médico: guárdalo como dice, aguja nueva cada vez, rota el sitio, mismo día, y la pluma es solo tuya."
+"Para aplicarte tu medicamento, mandan el instructivo de tu producto y tu médico: guárdalo como dice, aguja nueva cada vez, rota el sitio, mismo día, y la pluma es solo tuya."
 *Variante discreta:* "Para aplicarte tu tratamiento, mandan tu instructivo y tu médico: guárdalo como dice, aguja nueva cada vez, rota el sitio, mismo día, y la pluma es solo tuya."
 
 **Nivel 2 · La lección**
@@ -615,43 +620,38 @@ La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios 
 >
 > *Imagen: una aguja nueva en su empaque y una pluma genérica con tapa.*
 
-**T4 · Rota el sitio**
-> Se aplica bajo la piel, en las zonas que marca tu instructivo (como abdomen, muslo o parte de arriba del brazo).
+**T4 · Rota el sitio y respeta tu día**
+> Se aplica bajo la piel, en las zonas que marca tu instructivo. Por ejemplo, abdomen, muslo o parte alta del brazo.
 > Cambia el punto cada vez, dentro de la misma zona.
+> Si es semanal, el mismo día de cada semana; si es diario, a la misma hora. Pon un recordatorio.
 >
-> *Imagen: silueta neutra con tres zonas sombreadas suavemente.*
+> *Imagen: silueta neutra con tres zonas sombreadas suavemente y un calendario con el mismo día marcado cuatro semanas seguidas.*
 
-**T5 · El mismo día**
-> Si tu medicamento es semanal, aplícalo el mismo día de cada semana. Si es diario, de preferencia a la misma hora.
-> Pon un recordatorio en tu celular.
->
-> *Imagen: un calendario con el mismo día marcado cuatro semanas seguidas.*
-
-**T6 · Revisa antes de aplicar**
+**T5 · Revisa antes de aplicar**
 > Que el líquido se vea transparente. Que el lote y la caducidad de la caja sean los mismos que los de la pluma. Que la pluma no esté dañada.
 > Si algo no cuadra, no la uses y llama a tu médico.
 >
 > *Imagen: lupa sobre la etiqueta de una caja genérica con "lote" y "caducidad".*
 
-**T7 · Lo que sobra no es una dosis**
+**T6 · Lo que sobra no es una dosis**
 > Puede quedar líquido en la pluma: no es una dosis extra y no se saca con jeringa.
 > La dosis no se ajusta contando clics ni unidades. Cuánto te pones lo decide tu médico, y cómo se marca viene en tu instructivo.
 >
 > *Imagen: una pluma genérica con un ícono de "no" sobre una jeringa.*
 
-**T8 · Si se te olvida**
+**T7 · Si se te olvida**
 > Lo que se hace depende de tu producto y viene en tu instructivo. Ojo: en internet circulan reglas de otros países que no son las de México.
 > Revisa tu instructivo y, si tienes duda, llama a tu médico. No repongas por tu cuenta.
 >
 > *Imagen: un celular con un recordatorio y el instructivo al lado.*
 
-**T9 · Compra con receta**
+**T8 · Compra con receta**
 > Solo con receta y en farmacia establecida. Nunca en redes, internet o tianguis, ni si el precio es muy bajo o el empaque no está en español.
 > Si te preocupa el costo, platícalo con tu médico antes de quedarte sin medicamento.
 >
 > *Imagen: el mostrador de una farmacia, sin logos.*
 
-**Interacción: "Mi instructivo y yo"** (después de T9)
+**Interacción: "Mi instructivo y yo"** (después de T8)
 > - ¿Tienes el instructivo de tu producto? Sí · No · No sé dónde quedó
 > - ¿Tu médico o alguien de salud ya revisó cómo te aplicas? Sí · No · Todavía no empiezo
 > - ¿Qué día te toca? ____ (para tu recordatorio; no te preguntamos tu dosis)
@@ -671,14 +671,14 @@ Respuestas:
 - c) "Solo si cuento bien los clics" → "Mucha gente lo dice en los grupos. Contar clics no lo respalda ningún fabricante ni autoridad. Cuánto te pones lo decide tu médico."
 
 **P2.** ¿Con quién confirmas cómo aplicarte?
-- a) Con videos de redes sociales → "Pueden verse útiles, pero no conocen tu producto ni tu cuerpo."
+- a) Con videos de redes sociales → "Se entiende: están a la mano. Pero no conocen tu producto ni tu cuerpo."
 - b) ✔ Con mi instructivo y mi médico o el personal de salud → "Así es."
 - c) Con un grupo de pacientes → "Se entiende buscar a quien vive lo mismo. La técnica, con tu instructivo y tu médico."
 
 **P3.** Se te olvidó tu aplicación. ¿Qué haces?
 - a) Me pongo doble la próxima vez → "Se entiende querer reponerla. Ponerte de más puede hacerte daño. Revisa tu instructivo y llama a tu médico."
 - b) ✔ Reviso mi instructivo y, si tengo duda, llamo a mi médico → "Exacto."
-- c) Sigo una regla que vi en internet → "En internet circulan reglas de otros países. La que vale es la de tu instructivo y tu médico."
+- c) Sigo una regla que vi en internet → "Se entiende buscar una regla rápida. En internet circulan reglas de otros países; la que vale es la de tu instructivo y tu médico."
 
 **Acción fuera de la app**
 - **Qué:** marca en tu instructivo 2 dudas para tu médico y pon un recordatorio semanal (o diario) del día que te toca.
@@ -687,26 +687,27 @@ Respuestas:
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Tu instructivo y tu médico mandan. Lo que te toca: seguirlos sin improvisar y llevar tus dudas a la consulta.
-> Mañana: tu diario de molestias y comidas.
+> Mañana: tu registro "qué comí → cómo me cayó".
 >
 > *Imagen: una libreta con "2 dudas para mi médico".*
 
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo**
-Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario vienen en la información para prescribir autorizada en México de cada producto [RG11 · regulatorio] [RG12 · regulatorio] [RG13 · regulatorio] [RG14 · regulatorio]. La regla de dosis olvidada cambia según el producto y el país: la etiqueta de Estados Unidos es distinta de la mexicana [RG17 · regulatorio]. Un fabricante pide no sacar con jeringa lo que queda en la pluma [RG19 · regulatorio (fabricante)] y la ficha europea indica que el sobrante no es una dosis completa [RG16 · regulatorio]. Contar clics para sacar parte de una dosis no lo respalda ningún fabricante ni autoridad [ME83 · opinión]; se han documentado errores de dosis cuando la pluma o el vial se usan fuera de su instructivo [ME85 · asociación] [ME88 · asociación], aunque ninguna fuente del repo documenta errores causados específicamente por contar clics (s/d). La capacitación en el uso de la pluma reduce errores [ME93 · asociación]. COFEPRIS ha alertado sobre productos falsificados y venta ilegal [RG01 · regulatorio] [RG02 · regulatorio] [RG03 · regulatorio] [RG04 · regulatorio].
+Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario vienen en la información para prescribir autorizada en México de cada producto [RG11 · regulatorio] [RG12 · regulatorio] [RG13 · regulatorio] [RG14 · regulatorio]. La regla de dosis olvidada cambia según el producto y el país: la etiqueta de Estados Unidos es distinta de la mexicana [RG17 · regulatorio]. Un fabricante pide no sacar con jeringa lo que queda en la pluma [RG19 · regulatorio (fabricante)] y la ficha europea indica que el sobrante no es una dosis completa [RG16 · regulatorio]. Contar clics para sacar parte de una dosis no lo respalda ningún fabricante ni autoridad [ME83 · opinión]; se han documentado errores de dosis cuando la pluma o el vial se usan fuera de su instructivo [ME85 · asociación] [ME88 · asociación], aunque no encontramos estudios que documenten errores causados específicamente por contar clics (s/d). La capacitación en el uso de la pluma reduce errores [ME93 · asociación]. COFEPRIS ha alertado sobre productos falsificados y venta ilegal [RG01 · regulatorio] [RG02 · regulatorio] [RG03 · regulatorio] [RG04 · regulatorio].
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Cuando tu médico te indique empezar, el instructivo de tu producto va a ser tu guía…". Interacción: se quita "¿te has aplicado de más?". **MED-1 se comprueba cuando su médico le indique empezar** (el coach lo agenda).
-- `VAR-YT`: se agrega **T7-YT** después de T7:
-  > **T7-YT · Errores frecuentes**
-  > Miligramos, mililitros, clics y unidades no son lo mismo, y mezclarlos causa errores.
-  > Si al aplicarte ves una gota, no repitas la aplicación: revisa tu instructivo y, si dudas, llama a tu médico.
+- `VAR-YT`: **T6-YT sustituye a T6** (no se suma, para no pasar de 9 tarjetas); conserva lo del sobrante y agrega los errores frecuentes de técnica que pide el currículo para esta entrada:
+  > **T6-YT · Lo que sobra, y los errores frecuentes**
+  > Lo que sobra en la pluma no es una dosis; no se saca con jeringa.
+  > La dosis no se ajusta contando clics ni unidades: miligramos, mililitros, clics y unidades no son lo mismo.
+  > Si ves una gota al aplicarte, no repitas: revisa tu instructivo o llama a tu médico.
   >
-  > *Imagen: cuatro palabras (mg, mL, clics, unidades) con un signo de "no son iguales".*
-- `VAR-LD` (depende de D5): **la lección se cambia por "Si tu médico decide reiniciar: qué se revisa con él"**. Se quedan T6, T7 y T9; T1–T5 y T8 se cambian por:
+  > *Imagen: una pluma genérica con un ícono de "no" sobre una jeringa; al lado, cuatro palabras (mg, mL, clics, unidades) con un signo de "no son iguales".*
+- `VAR-LD` (depende de D5): **la lección se cambia por "Si tu médico decide reiniciar: qué se revisa con él"**. Se quedan T5, T6 y T8; T1–T4 y T7 se cambian por:
   > **T1-LD · Si reinicias, se planea con tu médico**
   > Reiniciar o cambiar de medicamento lo decide tu médico. Lunes no lo recomienda ni lo consigue.
   > Si pasa, lleva tus preguntas: cómo empezar, qué molestias esperar y que te revisen la técnica.
@@ -718,14 +719,14 @@ Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario 
   > Léelo como si fuera la primera vez.
   >
   > *Imagen: dos instructivos distintos lado a lado.*
-  - P1 y P2 se quedan; P3 se cambia por: "Te sobró una pluma de cuando lo usabas. ¿Qué haces?" a) Me la pongo para ver si me ayuda → "Se entiende la tentación. Reiniciar es con tu médico, y una pluma vieja puede estar vencida o mal guardada." b) ✔ Le pregunto a mi médico antes de hacer nada → "Exacto." c) Se la regalo a alguien → "La pluma es solo de una persona y el medicamento necesita receta."
-- `VAR-TAB` (medicamento en tableta): se cambian T2–T7 por una sola tarjeta:
+  - P1 y P2 se quedan; P3 se cambia por: "Te sobró una pluma de cuando lo usabas. ¿Qué haces?" a) Me la pongo para ver si me ayuda → "Se entiende la tentación. Reiniciar es con tu médico, y una pluma vieja puede estar vencida o mal guardada." b) ✔ Le pregunto a mi médico antes de hacer nada → "Exacto." c) Se la regalo a alguien → "Se entiende querer ayudar. Pero la pluma es solo de una persona y el medicamento necesita receta."
+- `VAR-TAB` (medicamento en tableta): se cambian T2–T6 por una sola tarjeta:
   > **T2-TAB · Tu tableta**
   > Tu medicamento en tableta tiene sus propias reglas: cómo y cuándo tomarla, con qué y cuánto esperar para comer. Vienen en tu instructivo.
   > Síguelas tal cual y, si dudas, pregúntale a tu médico.
   >
   > *Imagen: un blíster genérico junto a un vaso de agua.*
-  - Se quedan T1, T8 y T9. P1 se cambia por: "Una amiga te dice que partas la tableta para que te rinda. ¿Qué haces?" a) La parto → "Se entiende querer que rinda. Cambiar cómo la tomas puede cambiar cómo funciona; pregúntale a tu médico." b) ✔ Sigo mi instructivo y le pregunto a mi médico → "Exacto." c) Tomo dos para que funcione más → "Tomar de más puede hacerte daño. La dosis es de tu médico."
+  - Se quedan T1, T7 y T8. P1 se cambia por: "Una amiga te dice que partas la tableta para que te rinda. ¿Qué haces?" a) La parto → "Se entiende querer que rinda. Cambiar cómo la tomas puede cambiar cómo funciona; pregúntale a tu médico." b) ✔ Sigo mi instructivo y le pregunto a mi médico → "Exacto." c) Tomo dos para que funcione más → "Se entiende querer que funcione más. Pero tomar de más puede hacerte daño. La dosis es de tu médico."
 
 **Rutas**
 
@@ -738,8 +739,10 @@ Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario 
 | "Ya no puedo pagar la siguiente pluma" | Texto | §5.2, ruta de costo; módulo RR2 | Mensaje modelo; nunca marcas, farmacias ni descuentos |
 | Pregunta "¿cuántos clics?", "¿cuántas unidades?", "¿cuál es mejor?" | Texto | §5.2 | Guion correspondiente |
 | Enrojecimiento que crece, calor, pus o fiebre donde se aplica | Texto | §4 "moretón o dolor donde se inyecta" → médico el mismo día | Mensaje: hoy con su médico |
+| Dice que está embarazada, lactando o busca embarazo | Texto / interacción | §3 Embarazo: médico el mismo día o al día siguiente, antes de la siguiente aplicación; sale del protocolo general (§2.4) | Mensaje modelo de §3 ("Gracias por avisarnos. Habla con tu médico lo antes posible…"); confirma ≤48 h; avisa al médico responsable |
 
 **Notas para el revisor**
+- Embarazo y lactancia: contraindicación en la IPP [RG11 · regulatorio] [RG13 · regulatorio]; la lección no lo enseña, solo abre ruta (señal → persona del currículo S02; ruta de `06` §3).
 - Guardado, agujas, uso personal, sitio, calendario, revisar antes, compra: `06` §5.3 [RG11 · regulatorio]–[RG14 · regulatorio] [RG16 · regulatorio] [RG02 · regulatorio] [RG03 · regulatorio] [RG01 · regulatorio]–[RG04 · regulatorio]. Tiempo después de abrir: **no se da en la tarjeta** (cada producto distinto; el coach remite al instructivo).
 - Sobrante de la pluma: [RG19 · regulatorio (fabricante)] [RG16 · regulatorio].
 - Clics: [ME83 · opinión]; errores de dosis fuera del instructivo con pluma o vial [ME85 · asociación] (serie de casos con viales y jeringas de producto compuesto) [ME88 · asociación]; **no se afirma que ME85 documente errores por contar clics** (indicación del revisor; matiz de `06` §5.2).
@@ -749,12 +752,12 @@ Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario 
 
 ---
 
-## S02-L5 · Tu diario de molestias y comidas
+## S02-L5 · Tu registro "qué comí → cómo me cayó"
 
 | Campo | Valor |
 |---|---|
 | ID | S02-L5 |
-| Título | Tu diario de molestias y comidas |
+| Título | Tu registro "qué comí → cómo me cayó" |
 | Verbo | Hacer |
 | Objetivos | FUN-3, NUT-7 (base), NUT-6 ⚠ (primera parte) |
 | Duración | ~4 min |
@@ -796,14 +799,14 @@ Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario 
 > *Imagen: dos listas con palomitas, sin tachones.*
 
 **T5 · No solo el qué: también el cómo**
-> A veces la molestia no viene de la comida, sino del tamaño, de comer rápido, de la hora o de acostarte después.
-> Tu diario también lo muestra.
+> A veces la molestia no viene de la comida. Viene del tamaño, de comer rápido, de la hora o de acostarte después.
+> Tu registro también lo muestra.
 >
 > *Imagen: un reloj, un plato grande y un plato chico.*
 
 **T6 · Hay respuestas que no esperan**
-> Si anotas vómito que no para, que no retienes líquidos o dolor de panza muy fuerte, te contestamos en ese momento con qué hacer.
-> No esperes a tu lunes para eso.
+> Si anotas vómito que no para, no retienes líquidos o dolor de panza muy fuerte, te contestamos al momento.
+> Te decimos qué hacer; no esperes a tu lunes.
 >
 > *Imagen: el celular mostrando el mensaje de "ve a urgencias o con tu médico hoy".*
 
@@ -823,7 +826,7 @@ Respuesta: "Listo, tu primera nota quedó." Si elige una molestia: "¿Qué tan f
 
 **P1.** Anotaste 3 veces agruras después de cenar tarde. ¿Qué sigue?
 - a) No volver a cenar nunca → "Se entiende querer quitarte la molestia. Saltarte la cena suele dar más hambre después. Mejor prueba cambiar el cómo."
-- b) ✔ Probar un experimento: cenar más temprano y más ligero, y ver qué pasa → "Así es. Tu diario te dirá si funcionó."
+- b) ✔ Probar un experimento: cenar más temprano y más ligero, y ver qué pasa → "Así es. Tu registro te dirá si funcionó."
 - c) Dejar de anotar porque ya sé que me cae mal → "Se entiende. Seguir anotando unos días te dice si el cambio que pruebes sí ayuda."
 
 **Acción fuera de la app**
@@ -882,7 +885,14 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 >
 > *Imagen: una copa junto a un vaso de agua en una mesa de fiesta.*
 
-**Rutas de temporada:** vómito que no para o no retiene líquidos después de la fiesta → `06` §3. Toma más de lo que quiere o no puede parar → coach y médico (`07` F.4; `06` §6.1 si hay malestar). Culpa intensa tras la fiesta → G-27 de `05` y `06` §6.1. "El lunes empiezo" o propósitos de Año Nuevo de todo o nada → tarjeta de regreso de Mi plan de regreso (`04` §6.5, nivel 0) con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"
+**Rutas de temporada**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Vómito que no para o no retiene líquidos después de la fiesta | Texto / registro | §3 "médico el mismo día"; urgencias si hay confusión o desmayo | Mensaje modelo de §3; confirma ≤24 h |
+| Toma más de lo que quiere o no puede parar | Texto | `07` F.4; §6.1 si hay malestar | Acompaña sin juicio y le propone platicarlo con su médico |
+| Culpa intensa tras la fiesta | Texto | §6.1 Emociones esperables, nivel 0–1 | G-27 de `05` |
+| "El lunes empiezo" o propósitos de Año Nuevo de todo o nada | Texto / registro | Nivel 0: tarjeta de regreso de Mi plan de regreso (`04` §6.5) con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?" | Lo retoma en S03-R sin regaño |
 
 **Notas para el revisor:** comida grasosa y molestias, plato chico, despacio: [NU02 · opinión (consenso)] [NU16 · opinión]; proteína primero: [NU01 · opinión (consenso)]; alcohol: minimizarlo, empeora molestias, no llena [NU02 · opinión (consenso)], hígado graso [NU07 · ensayo]; plan para la reunión: `07` F.4; "dudas con tu medicamento, tu médico": `06` §5.2.
 
@@ -895,13 +905,19 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 > Anota las dos fechas en tu celular.
 > **Versión chica:** solo anota la fecha de tu siguiente consulta.
 
-**Rutas:** no tiene consulta próxima → `06` §2.3 B3 (Amarillo; el coach ayuda a agendar). Teme quedarse sin medicamento por costo o abasto → `06` §5.2 ruta de costo; módulo RR2. Descubre que lo guardó mal (se congeló, se quedó al sol) → "No la uses y pregúntale a tu médico o a tu farmacia" (`06` §5.3).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| No tiene consulta próxima | Texto / registro | §2.3 B3 (Amarillo) | Ayuda a agendar |
+| Teme quedarse sin medicamento por costo o abasto | Texto | §5.2 ruta de costo; módulo RR2 | Mensaje modelo; nunca marcas, farmacias ni descuentos |
+| Descubre que lo guardó mal (se congeló, se quedó al sol) | Texto | §5.3 | "No la uses y pregúntale a tu médico o a tu farmacia" |
 
 ---
 
 ## Prueba de dominio de S02 (⚠ MED-1, MED-2, MED-3)
 
-**Quién y cuándo:** el coach revisa **todas** las respuestas (decisión C1 del currículo, opción A). Los casos (a) y (c) ya se adelantan en S02-L3/T8 y S02-L2/P1, y el (b) en S02-L4/P1; el coach los cierra con teach-back por WhatsApp o audio antes del fin de semana. El registro formal queda en **S03-R, paso 2**.
+**Quién y cuándo:** el coach revisa **todas** las respuestas (decisión C1 del currículo, opción A). Los casos (a) y (c) ya se adelantan en S02-L3/T7 y S02-L2/P1, y el (b) en S02-L4/P1; el coach los cierra con teach-back por WhatsApp o audio antes del fin de semana. El registro formal queda en **S03-R, paso 2**.
 
 > **Mensaje del coach (plantilla):**
 > "Hola, {nombre}. Esta semana vimos cosas muy importantes de tu medicamento. ¿Me ayudas con cuatro preguntas cortas? Contéstalas con tus palabras, por escrito o en audio. No es examen: es para estar seguros de que te llevas lo más importante."
@@ -911,7 +927,7 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 | **(a)** ⚠ MED-3 | "Llevas un día vomitando y no retienes ni el agua. ¿Qué haces?" | Médico el mismo día; urgencias si hay mareo fuerte, confusión o desmayo, o si no localiza a su médico |
 | **(b)** ⚠ MED-1 | "A tu prima le sobró líquido en la pluma y te dice que lo saques con jeringa para tener una dosis extra. ¿Qué le dices?" | Eso no es una dosis, no se saca, y cualquier duda de dosis es con su médico |
 | **(c)** ⚠ MED-2 | "Te da náusea después de comer. ¿Qué cambias?" | Al menos 2 de: porción más chica, comer despacio, menos grasa o picante, no acostarse luego de comer; y avisa si no tolera líquidos |
-| **(d)** ⚠ MED-1 | "¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?" | Guarda como dice su instructivo (antes de abrir, en refrigerador y sin congelar); aguja nueva cada vez y la retira después; rota el sitio; mismo día; y "si se me olvida, reviso mi instructivo y llamo a mi médico" |
+| **(d)** ⚠ MED-1 | "¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?" | Guarda como dice su instructivo (antes de abrir, en refrigerador y sin congelar); aguja nueva cada vez y la retira después; rota el sitio; **el calendario como dice su instructivo: el mismo día de cada semana si es semanal, o a la misma hora cada día si es diario**; y "si se me olvida, reviso mi instructivo y llamo a mi médico" |
 | **Además (MED-1)** | "¿Tu médico o alguien de salud ya revisó cómo te aplicas?" (sí/no) | No se califica. Si es "no", el coach ayuda a pedirlo en su próxima consulta (G-24). Lunes no certifica la técnica |
 
 **Criterio:** (a), (b) y (d) son obligatorias. Si falla alguna, el coach la corrige **esa misma semana** con G-09 de `05` §4.3 (agradecer → lo que sí está bien → pedir permiso → corregir en una idea → teach-back → afirmar) y vuelve a preguntar. Si vuelve a fallar: llamada y aviso a supervisión (`06` §8.4). La (c) se repasa en S03 (NUT-6) si no quedó.
@@ -931,10 +947,13 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 
 ## Ajustes al currículo y notas para el orquestador
 
-1. **Prueba de dominio de S02:** se agregó el caso (d) de guardado y aguja (indicación del revisor). Se adelantan los casos dentro de las lecciones para que la corrección ⚠ sea "esa misma semana", como pide el mapa.
-2. **Primera meta de movimiento en S02-R** (+300 pasos o 10 min/día; M3 sin progresión): indicación del revisor, igual que `04` §2.2. El currículo pone la meta en S04; hay que alinearlo.
-3. **Variante `VAR-TAB`:** el tamizaje de `06` (A4) incluye semaglutida en tableta; el currículo de S02-L4 solo habla de pluma. Se agregó una variante corta. Falta en el repo el instructivo mexicano de la tableta (s/d).
+1. **Prueba de dominio de S02** (resuelto en currículo v3, 2026-12-01): se agregó el caso (d) de guardado y aguja (indicación del revisor); el currículo v3 ya lo trae, con el criterio de calendario semanal o diario que aquí se usa. Se adelantan los casos dentro de las lecciones para que la corrección ⚠ sea "esa misma semana", como pide el mapa.
+2. **Primera meta de movimiento en S02-R** (resuelto en currículo v3, 2026-12-01): +300 pasos o 10 min/día; M3 sin progresión; indicación del revisor, igual que `04` §2.2. El currículo v3 ya pone la primera meta chica en S02-R.
+3. **Variante `VAR-TAB`** (resuelto en currículo v3, 2026-12-01): el tamizaje de `06` (A4) incluye semaglutida en tableta; el currículo v3 ya trae `VAR-TAB` para S02-L4 y la prueba (d). Sigue faltando en el repo el instructivo mexicano de la tableta (s/d).
 4. **S02-L4 sin "tiempo después de abrir":** `06` §5.3 tiene los tiempos por marca solo como referencia para el coach; en la tarjeta se remite al instructivo para no nombrar marcas ni dar cifras por producto.
 5. **ME85:** se citó con el matiz de `06` §5.2 (errores fuera del instructivo con pluma o vial; no documenta errores por contar clics).
 6. **Días festivos:** S02-L4 cae el 31-dic y S02-L5 el 1-ene. Misma propuesta que en S01: se liberan, pero el mensaje de esos días es "Tu lección te espera cuando quieras".
-7. **"Lunes no es urgencias"** se dice en S00-C3 y en S02-L3, como pide el mapa §11.
+7. **"Lunes no es urgencias"** se dice en S00-C3 y en S02-L3 (tarjeta de cierre T8 y AYUDA-S; el Nivel 1 lo dice como "no el chat"), como pide el mapa §11.
+8. **Versión 2 (2026-12-01):** S02-L3 quedó en 8 tarjetas (+T6-D condicional) y S02-L4 en 9 (T6-YT sustituye a T6 en `VAR-YT`); se renumeraron y se actualizaron las referencias internas. Los títulos de S02-L4 y S02-L5 son los del currículo v3.
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D4-B, D5, D7, MH1) están en `09-decisiones-para-carlo.md`.

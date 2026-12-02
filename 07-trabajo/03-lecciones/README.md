@@ -1,6 +1,6 @@
 # Lecciones de Lunes: formato y convenciones
 
-Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-23
+Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Ninguna lección se manda a una persona hasta que la apruebe quien dice su encabezado.
 >
@@ -96,7 +96,7 @@ Un archivo por semana del núcleo: `semana-XX.md`, con dos dígitos. Consolidaci
 
 - **Lenguaje:** español de México cotidiano; "tú"; frases de menos de 20 palabras; sin jerga. Si se nombra una técnica, se explica en la misma tarjeta.
 - **Género:** se escribe en neutro siempre que se pueda ("te sientes con energía" en vez de "estás cansada"). Cuando no se puede, se escribe `{lista|listo}` y el sistema elige según el perfil (regla 6).
-- **Variables:** `{nombre}`, `{nombre del coach}`, `{molécula}` (semaglutida, tirzepatida, liraglutida; **nunca la marca**), `{día de lunes}`, `{hora de lección}`, `{día de pesaje}`.
+- **Variables:** `{nombre}`, `{nombre del coach}`, `{molécula}` (semaglutida, tirzepatida, liraglutida; **nunca la marca**), `{día de lunes}`, `{hora de lección}`, `{día de pesaje}`, `{fecha de tu primer lunes}` (la fecha del primer "Tu lunes" de la persona; sustituye las fechas duras de la cohorte cero en las tarjetas de S00).
 - **Mensajes automáticos:** ver regla 3. Los mensajes del coach van con su nombre y sin etiqueta.
 - **Registro y constancia:** las preguntas de registro (nocturnas, registro semanal, molestias) son las de `04` §2; las lecciones no las reescriben. La constancia sigue la regla 5.
 - **Pendientes que no se inventan:** `[psicóloga aliada — por confirmar]`, `[línea de crisis — por confirmar]`, `[horario — por confirmar]`. Se llenan antes de publicar (`06` §9.1).
@@ -131,7 +131,7 @@ Siempre con **qué + cuándo + dónde**, pequeña, y con **versión chica** ("si
 
 ## Bloques de ayuda (texto íntegro de `06` §9; no se edita aquí)
 
-Las lecciones los nombran así; el texto que se publica es este, tal cual. Si `06` cambia, cambia aquí.
+Las lecciones los nombran así; el texto que se publica es este, tal cual. Si `06` cambia, cambia aquí. Responsable de sincronizar: orquestador, en cada cambio de `06` §9.
 
 **AYUDA-E · lecciones emocionales** (`06` §9.2)
 
@@ -141,7 +141,7 @@ Las lecciones los nombran así; el texto que se publica es este, tal cual. Si `0
 > Lunes no es un servicio de urgencias.
 
 Versión corta (WhatsApp), **cuando la manda el coach**: "Si esto te pesa mucho, escríbeme y te conecto con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
-Versión corta **cuando va en una lección o mensaje automático** (regla 3, voz "nosotros"; propuesta para que `06` la adopte): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+Versión corta **cuando va en una lección o mensaje automático** (regla 3, voz "nosotros"; igual que `06` §9.2): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 **AYUDA-S · lecciones de síntomas y medicamento** (`06` §9.3)
 
@@ -178,3 +178,7 @@ Cada lección tiene una tabla: **disparador · dónde aparece · ruta y nivel de
 
 - De Noom (`04-benchmark-noom/…` §3.3, §3.7): tarjetas cortas con quiz y una acción fuera de la app; lección que enseña una pieza del programa; tope de una lección por día. **No** se tomaron textos, botones, nombres de ejercicios, la cadena "objetivo → por qué → por qué", ni su "plan SOS". El plan de recaída de Lunes se llama **"Mi plan de regreso"** (nombre propuesto por el orquestador; Carlo lo puede cambiar), usa la plantilla propia de 7 renglones de `04` §6.2 y se pide escribiendo **REGRESO**.
 - De Macklin (H1, H2, H6, H10, H11, H13): la técnica. **No** se tomaron los nombres de las tres capas (en Lunes son **el guardián, la costumbre y el volante**) ni el texto de sus dos preguntas de la noche (en Lunes son las de `04` §2.3: "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?").
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (D4-B, D5, MH1) están en `09-decisiones-para-carlo.md`.

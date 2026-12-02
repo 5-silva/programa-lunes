@@ -1,6 +1,6 @@
 # Semana 0 · Tu punto de partida
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S00-C1, C3, C5; psicóloga con cédula: S00-C1, C2, C5, S00-M) · Fecha: 2026-11-23
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S00-C1, C3, C5; psicóloga con cédula: S00-C1, C2, C5, S00-M) · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`.
 >
@@ -13,7 +13,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Día | Pieza | Canal |
 |---|---|---|
 | Antes de todo | Aviso de privacidad y consentimiento (bloque CON de `06` §2.3) | Formulario web |
-| Lun 14 | **S00-C1** Qué es Lunes y qué no | Web (enlace por WhatsApp) |
+| Lun 14 | **S00-C1** Bienvenida: qué es Lunes y qué no | Web (enlace por WhatsApp) |
 | Lun 14 | **S00-C3** Lunes no es urgencias (va justo antes del final del tamizaje) | Formulario web |
 | Lun 14–mar 15 | **Tamizaje** (`06` §2) y su teach-back (`06` §2.2) | Formulario web |
 | Mar 15–mié 16 | Llamada de bienvenida con el coach, 15–20 min (revisa el tamizaje; repite el caso de S00-C3) | Llamada o videollamada |
@@ -37,12 +37,12 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 ---
 
-## S00-C1 · Qué es Lunes y qué no
+## S00-C1 · Bienvenida: qué es Lunes y qué no
 
 | Campo | Valor |
 |---|---|
 | ID | S00-C1 |
-| Título | Qué es Lunes y qué no |
+| Título | Bienvenida: qué es Lunes y qué no |
 | Verbo | Entender |
 | Objetivos | TRA-2 (a quién pedir ayuda) |
 | Duración | ~3 min |
@@ -59,7 +59,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 **T1 · Hola**
 > Hola, {nombre}. Qué bueno que estás aquí.
-> Lunes es un acompañamiento para personas que viven con obesidad y usan, o van a usar, un medicamento como el tuyo.
+> Lunes es un acompañamiento para personas que viven con obesidad y usan un medicamento como el tuyo. O que van a usarlo.
 > Aquí vas a entender qué pasa en tu cuerpo y a construir hábitos a tu medida.
 >
 > *Imagen: el logo de Lunes y una taza de café en una mesa de cocina, luz de mañana.*
@@ -100,7 +100,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 > - Moverme más
 > - Manejar las molestias
 > - Que me digan qué dosis ponerme
-> - Sentirme mejor conmigo
+> - Sentirme mejor conmigo (sensible → ruta)
 > - Otra: ____
 >
 > *Imagen: ninguna; lista de botones.*
@@ -133,7 +133,7 @@ Respuestas a la interacción:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`), visible antes del botón "Seguir". Se pone en la bienvenida por indicación del revisor (2026-11-24).
 
 **Nivel 3 · A fondo**
-Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfermedad y te ayuda a cambiar hábitos. La terapia psicológica la da una psicóloga con cédula y los planes de alimentación los firma una nutrióloga con cédula. Lunes no receta ni vende medicamentos, y no da ni ajusta dosis. Seguir tu tratamiento significa seguir el plan que acordaste con tu médico; si tu médico lo cambia o lo pausa, eso también es seguir tu plan.
+Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfermedad y te ayuda a cambiar hábitos. La terapia psicológica la da una psicóloga con cédula y los planes de alimentación los firma una nutrióloga con cédula. Lunes no receta ni vende medicamentos, y no da ni ajusta dosis. Seguir tu tratamiento significa seguir el plan que acordaste con tu médico; si tu médico lo cambia o lo pausa, eso también es seguir tu plan. (Son reglas de Lunes, no resultados de estudios.)
 
 **Variantes por entrada**
 - `VAR-PI` · T1: "…para personas que viven con obesidad y van a empezar, por indicación de su médico, un medicamento como el tuyo."
@@ -218,9 +218,9 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 >
 > *Imagen: una luna y un celular con el mensaje automático.*
 
-**Interacción (teach-back):** es la pregunta de `06` §2.2, que aparece al final del tamizaje. No se duplica aquí. En la llamada de bienvenida el coach hace la versión del currículo:
-> "Llevas horas con un dolor fuerte en el abdomen que no se quita y te llega a la espalda. ¿Qué haces?"
-**Aprobado (⚠ MED-3):** dice que va a **urgencias o llama al 911**. "Con mi médico" solo cuenta si agrega "y si no lo localizo, a urgencias". Escribirle al coach, esperar o tomar algo y ver cómo amanece no aprueba. **Si no aprueba:** el coach repasa T2 y T3 en la misma llamada y vuelve a preguntar con otras palabras. No se dice "mal"; se dice "vamos a repasarlo juntos, es la regla más importante".
+**Interacción (teach-back):** es la pregunta de `06` §2.2, que aparece al final del tamizaje. No se duplica aquí. En la llamada de bienvenida el coach repite la misma pregunta de `06` §2.2:
+> "Imagina que un día tienes un dolor de panza muy fuerte que no se quita. ¿Qué harías?"
+**Aprobado (⚠ MED-3):** dice que va a **urgencias o llama al 911**, sin esperar al chat (cualquier forma de decirlo). "Le hablo a mi médico" o "le escribo a mi coach" no aprueba: ese dolor es **Urgencias** en la tabla de `06` §3. Tampoco aprueba esperar o tomar algo y ver cómo amanece. **Si no aprueba:** el coach repasa T2 y T3 en la misma llamada y vuelve a preguntar con otras palabras. No se dice "mal"; se dice "vamos a repasarlo juntos, es la regla más importante".
 
 **Quiz que no castiga**
 
@@ -245,7 +245,7 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo**
-Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales raras que necesitan atención médica rápida, como la inflamación del páncreas, que se nota con un dolor de panza muy fuerte que no se quita [ME43 · ensayo] [ME59 · opinión], o una reacción alérgica grave [RG11 · regulatorio]. Vomitar mucho sin retener líquidos puede deshidratarte y afectar tus riñones [NU01 · opinión (consenso)] [RG11 · regulatorio]. Por eso Lunes no espera a que tu coach conteste: te pide que vayas a urgencias primero.
+La mayoría de las personas tolera bien estos medicamentos [ME13 · ensayo], pero tienen señales raras que necesitan atención médica rápida, como la inflamación del páncreas, que se nota con un dolor de panza muy fuerte que no se quita [ME43 · ensayo] [ME59 · opinión], o una reacción alérgica grave [RG11 · regulatorio]. Vomitar mucho sin retener líquidos puede deshidratarte y afectar tus riñones [NU01 · opinión (consenso)] [RG11 · regulatorio]. Por eso Lunes no espera a que tu coach conteste: te pide que vayas a urgencias primero.
 
 **Variantes por entrada:** ninguna. `VAR-PI`: igual, porque la regla vale desde que empiece.
 
@@ -254,11 +254,12 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | Repasa T2–T3 en la llamada y repite el caso |
-| Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911" (o "mi médico, y si no lo localizo, urgencias") | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
+| Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911" en cualquier forma (incluye "le hablo a mi médico" o "le escribo a mi coach") | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
 | Escribe que **hoy** tiene alguno de los síntomas de T3, T4 o T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
 
 **Notas para el revisor**
 - "Lunes no es urgencias" y dónde se dice: `06` §1.1; `limites.md` §3.
+- "La mayoría tolera bien estos medicamentos" (Nivel 3): ensayo STEP 1; los efectos más comunes fueron digestivos, en general leves a moderados y pasajeros [ME13 · ensayo] (corrección #14 de la revisión 2).
 - Síntomas de urgencia y de "médico hoy": lista de `06` §3 y §9.3 (pancreatitis [ME43 · ensayo] [ME59 · opinión]; alergia grave [ME59 · opinión] [RG11 · regulatorio]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; pérdida súbita de la vista [ME48 · asociación]; confusión [NU26 · asociación]; dolor de pecho o falta de aire como señal de tamizaje cardiovascular [EJ27 · opinión (consenso)], `06` §3 y §9.3).
 - "Si no localizas a tu médico, urgencias o consulta hoy": definición de "médico el mismo día" en `06` §3.
 - Teach-back como prueba: [CO62 · asociación].
@@ -288,7 +289,7 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 
 **T1 · El lunes es tu día**
 > "El lunes empiezo" lo hemos dicho todos. Aquí el lunes sí pasa algo.
-> Cada lunes tienes **Tu lunes**: unos 10 minutos para ver cómo te fue, elegir tu acción de la semana y recibir un mensaje de tu coach.
+> Cada lunes tienes **Tu lunes**, unos 10 minutos. Ves cómo te fue, eliges tu acción de la semana y recibes un mensaje de tu coach.
 >
 > *Imagen: un calendario con el lunes marcado y un celular al lado.*
 
@@ -328,7 +329,7 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 > ¿Qué te preocupa más de tu semana en Lunes?
 > - No tener tiempo
 > - Que se me olvide
-> - Que no me funcione, como otras veces
+> - Que no me funcione, como otras veces (sensible → ruta)
 > - Nada, estoy {lista|listo}
 > - Otra: ____
 >
@@ -361,7 +362,7 @@ Respuestas:
 > *Imagen: flecha a "Seguir".*
 
 **Nivel 3 · A fondo**
-Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas buscan que el programa quepa en tu vida. Registrar poco y que alguien lo vea se asocia con mejores resultados [CO47 · asociación]. La idea de que al fallar un día "ya se echó a perder todo" es un pensamiento que se puede aprender a cambiar [CO16 · ensayo].
+Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas buscan que el programa quepa en tu vida. Registrar poco y que alguien lo vea se asocia con mejores resultados [CO47 · asociación]. La idea de que al faltar un día "ya se echó a perder todo" es un pensamiento que se puede aprender a cambiar [CO16 · ensayo].
 
 **Variantes por entrada:** ninguna.
 
@@ -456,11 +457,13 @@ Respuestas:
 
 **Acción fuera de la app**
 - **Qué:** si tienes báscula, ponla en un lugar fijo y plano del baño o del cuarto.
-- **Cuándo:** antes de tu primer lunes (21-dic).
+- **Cuándo:** antes de tu primer "Tu lunes" ({fecha de tu primer lunes}).
 - **Versión chica:** solo ubica dónde está.
 
 **Nivel 3 · A fondo**
 Planear una conducta con una señal de tu rutina diaria ayudó a que se volviera automática en un ensayo [CO39 · ensayo]. Pesarse una vez por semana o a diario da resultados parecidos dentro de un programa [CO48 · ensayo], y pesarse no se asoció en general con más malestar [CO49 · asociación]. Si a ti te hace daño, se cambia.
+
+**Variantes por entrada:** ninguna.
 
 **Rutas**
 
@@ -551,7 +554,7 @@ Respuestas:
 **Quiz:** no aplica (pieza de medición).
 
 **Acción fuera de la app**
-- **Qué:** mira tus pasos 3 días (miércoles, jueves y viernes) sin cambiar nada y anota el número cada noche.
+- **Qué:** mira tus pasos 3 días seguidos sin cambiar nada y anota el número cada noche.
 - **Cuándo y dónde:** en la noche, antes de dormir.
 - **Versión chica:** si se te olvida, mándanos el número del día cuando te acuerdes; el celular lo guarda.
 
@@ -560,14 +563,14 @@ Respuestas:
 **T8 · Cierre**
 > Listo. Este es tu punto de partida.
 > No tienes que mejorar nada esta semana. Solo mirar.
-> El lunes 21 empieza tu primer "Tu lunes".
+> El {fecha de tu primer lunes} empieza tu primer "Tu lunes".
 >
 > *Imagen: una línea con un punto al inicio, sin meta dibujada.*
 
 **Cuándo pedir ayuda:** versión corta de AYUDA-E al final (toca ánimo e imagen corporal).
 
 **Nivel 3 · A fondo**
-Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra y a pensar en tu peso de equilibrio: el que tu cuerpo sostiene con hábitos que sí puedes vivir. Las preguntas exactas de sueño, ánimo, calidad de vida y fuerza las define el equipo de evaluación. Contar pasos ayuda a fijar metas que suben poco a poco desde donde estás [EJ25 · asociación] [CO54 · ensayo].
+Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra y a pensar en tu peso de equilibrio: el que tu cuerpo sostiene con hábitos que sí puedes vivir. Las preguntas exactas de sueño, ánimo, calidad de vida y fuerza las define el equipo de evaluación. Más pasos al día se asocian con mejor salud [EJ25 · asociación]. Fijar metas pequeñas desde donde estás, y registrarlas, es de las técnicas que mejor funcionan [CO54 · ensayo].
 
 **Variantes por entrada**
 - `VAR-PI` · T6: "Cuéntanos qué te dijo tu médico sobre cuándo empezar. Lunes no te va a sugerir empezar antes."
@@ -588,7 +591,7 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 - "Peso de equilibrio": técnica "mejor peso" de Macklin, H6 [H6 · opinión]; nombre propio por la regla 4 del README.
 - Qué datos se toman y por qué: mapa §2.5 (PRO-1 a PRO-6) y §4.1 (semana 0). Instrumentos: s/d hasta `08`. Método casero de cintura: s/d (lo define el médico, mapa PRO-2).
 - No preguntar dosis: `06` §2.3 A5 y §10.2.
-- Línea base de pasos: S00 cuenta 3 días; S01 completa la semana (ver nota de coherencia en `semana-01.md`). [EJ25 · asociación] [CO54 · ensayo].
+- Línea base de pasos: S00 cuenta 3 días; S01 completa la semana (ver nota de coherencia en `semana-01.md`). Más pasos al día se asocian con mejor salud (pasos y mortalidad en 15 cohortes) [EJ25 · asociación]; fijar metas pequeñas desde donde estás y registrarlas está entre las técnicas más eficaces [CO54 · ensayo]. EJ25 no habla de metas.
 
 ---
 
@@ -621,6 +624,8 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 **Mensaje de cierre (viernes en la noche)**
 > Mensaje automático de Lunes: Gracias. Con esto ya tenemos una primera foto de tus momentos de antojo. El lunes, en Tu lunes, te mostramos lo que salió, sin juicio.
 
+**Quiz, acción fuera de la app y Nivel 3:** no aplica (pieza de registro por WhatsApp).
+
 **Variantes por entrada**
 - `VAR-YT`: en el mensaje de arranque se añade: "Si con tu medicamento casi no tienes antojos, está bien: un mapa casi vacío también nos dice algo."
 - `VAR-PI`: "Hoy, antes de tu medicamento, tu mapa nos sirve para comparar después."
@@ -644,5 +649,9 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 ## Notas de coherencia de la semana 0 (para el orquestador)
 
 1. **Duración de la llamada de bienvenida:** se usa 15–20 min (indicación del revisor, igual que `06` §2.1). El mapa (§4.1) todavía dice ~30 min; lo corrige el orquestador.
-2. **Orden S00-C3 y tamizaje:** propongo que S00-C3 vaya dentro del formulario, justo antes del teach-back de `06` §2.2, para que la persona aprenda la regla antes de que se le pregunte. El caso del currículo (dolor que llega a la espalda) se hace en la llamada.
+2. **Orden S00-C3 y tamizaje:** propongo que S00-C3 vaya dentro del formulario, justo antes del teach-back de `06` §2.2, para que la persona aprenda la regla antes de que se le pregunte. El coach repite en la llamada la misma pregunta de `06` §2.2; el currículo v3 ya la usa palabra por palabra.
 3. **Pasos:** S00 cuenta 3 días; `07` H.3 pide 7 días de línea base en la "semana 1". Ver nota en `semana-01.md`.
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D5, D7, MH1) están en `09-decisiones-para-carlo.md`.
