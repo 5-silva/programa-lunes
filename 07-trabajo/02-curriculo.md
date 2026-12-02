@@ -1,6 +1,6 @@
 # Currículo del programa Lunes
 
-Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
+Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-01 (versión 3, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Cada semana dice quién la revisa. Nada de esto es contenido final para pacientes: son el propósito, los títulos y la idea central de cada lección. Los guiones van en `03-lecciones/`.
 >
@@ -57,8 +57,8 @@ Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psi
 | Semana | Fase | Nombre | Verbos | Enseña | Comprueba | Tiempo estimado |
 |---|---|---|---|---|---|---|
 | S00 | Entrada | Tu punto de partida | Entender | MED-3, TRA-2 (línea base de PRO y EJE-3) | MED-3 (caso de urgencias) | ~50 min |
-| S01 | Arranque | Es una enfermedad, y tienes un para qué | Entender · Querer | MED-5, MED-4, EJE-3, PRO-1, TRA-1, TRA-2 | MED-5 | ~45 min |
-| S02 | Arranque | Tu medicamento: molestias, focos rojos y buena aplicación | Entender · Hacer | MED-1, MED-2, MED-3, NUT-6, FUN-3, EJE-2 (meta chica) | MED-1, MED-2, MED-3 | ~50 min |
+| S01 | Arranque | Es una enfermedad, y tienes un para qué | Entender · Querer | MED-5, MED-4, EJE-3 (línea base), PRO-1, TRA-1, TRA-2 | MED-5 | ~45 min |
+| S02 | Arranque | Tu medicamento: molestias, focos rojos y buena aplicación | Entender · Hacer | MED-1, MED-2, MED-3, NUT-6, FUN-3, EJE-2 (meta chica), EJE-3 (primera meta) | MED-1, MED-2, MED-3 | ~50 min |
 | S03 | Arranque | Comer con poca hambre: proteína primero | Hacer · Entender | NUT-6, NUT-7, FUN-1 | NUT-6 | ~40 min |
 | S04 | Arranque | Moverte desde donde estás | Hacer | EJE-1, EJE-2, PRO-1, TRA-3, TRA-4 | EJE-3, PRO-1, rúbrica de fase | ~75 min |
 | S05 | Construir | Tu Plato de 4 y tus números | Entender · Hacer | NUT-2, NUT-4, EJE-1, FUN-1, FUN-2 | NUT-2, NUT-4 | ~65 min |
@@ -90,6 +90,8 @@ Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psi
 | S00-C1 | Bienvenida: qué es Lunes y qué no | Te acompañamos a construir hábitos y a entender tu tratamiento; no recetamos, no vendemos medicamento ni cambiamos tu dosis: eso es de tu médico. *(cierra con ayuda)* |
 | S00-C2 | Cómo funciona tu semana | El lunes es tu día: ritual, plan y mensaje con tu coach; de martes a viernes una lección corta; el fin de semana solo una acción. Si faltas, la lección te espera. |
 | S00-C3 | Lunes no es urgencias | Estos síntomas no se escriben en el chat: urgencias o 911. Tu coach te ayuda después, no en lugar de. *(cierra con ayuda)* |
+| S00-C4 | Tu hora y tu día | Elige a qué hora te llega tu lección (pegada a algo que ya haces), cuándo es tu "Tu lunes" y tu día de pesaje (propuesta: una vez por semana, el lunes); así Lunes cabe en tu día. |
+| S00-C5 | Tu punto de partida | Tu línea base no es un examen: es la foto de dónde empiezas (peso y cintura como tendencia, pasos sin cambiar nada, sueño, ánimo, calidad de vida, fuerza, el plan de tu médico en tus palabras) para que luego veas tu avance más allá de la báscula; base de "tu peso de equilibrio" (S09). |
 | S00-M | Mapa de antojos corto | 3 días de preguntas breves por WhatsApp: cuándo, dónde y con quién aparece el antojo. Se compara después (S06 y consolidación). |
 
 - **Llamada de bienvenida con el coach (15–20 min, 06 §2.1):** conocer a la persona, revisar el tamizaje, elegir hora de la lección, día de pesaje y canal. Si hubo amarillo en conducta alimentaria o ánimo, participa la psicóloga. **Propuesta para la cohorte cero (06 D5):** que las 6–8 personas tengan además una llamada de 15–20 min con la psicóloga.
@@ -97,7 +99,7 @@ Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psi
 - **Si te da tiempo:** contestar el mapa de antojos corto.
 - **Tiempo estimado:** ~50 min (tamizaje 12 + llamada 20 + línea base 10 + tarjetas 8).
 - **Habilidad que deja:** sabe qué es Lunes, cómo funciona su semana y a dónde ir ante una urgencia.
-- **Prueba de dominio (⚠ MED-3, teach-back; misma pregunta que 06 §2.2):** *"Llevas horas con un dolor de panza muy fuerte que no se quita y te llega a la espalda. ¿Qué haces?"* **Aprobado:** "urgencias" o "911". "Le hablo a mi médico" solo se aprueba si agrega "y si no lo localizo, a urgencias". "Le escribo a mi coach" no se aprueba: se explica otra vez y se vuelve a preguntar.
+- **Prueba de dominio (⚠ MED-3, teach-back; misma pregunta que 06 §2.2):** *"Imagina que un día tienes un dolor de panza muy fuerte que no se quita. ¿Qué harías?"* **Aprobado:** ir a urgencias o llamar al 911, no esperar al chat (cualquier forma de decirlo). "Le hablo a mi médico" o "le escribo a mi coach" no se aprueba: se explica otra vez y se vuelve a preguntar (ese dolor es **Urgencias** en la tabla de 06 §3).
 - **Variantes por entrada:** *por iniciar*: se registra qué le dijo su médico y cuándo empezaría; *ya en tratamiento*: desde cuándo, qué molestias tiene y si alguien revisó su técnica; *lo dejé*: desde cuándo, por qué (indicación, costo, abasto, molestias) y si tiene médico tratante.
 - **Señales → persona (ver 06):** cualquier tamizaje amarillo o rojo; sin médico tratante identificable; embarazo o búsqueda de embarazo; insulina o sulfonilureas; medicamento comprado sin receta o en internet.
 - **Revisión:** médico (tamizaje, focos rojos) y psicóloga (preguntas de ánimo y conducta alimentaria).
@@ -112,8 +114,8 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 
 - **Fase / verbos:** Arranque · Entender, Querer.
 - **Propósito:** cambiar la historia de "me pasa por floja" por una explicación médica, antes que cualquier otra cosa, y encontrar un motivo propio para seguir [CO60 · asociación] [CO42 · ensayo] [CO65 · opinión].
-- **Objetivos:** E: MED-5, MED-4 (la forma de la curva), EJE-3, PRO-1, TRA-1 (señal de alerta), TRA-2. C: MED-5.
-- **S01-R "Tu lunes" (el primero):** cómo funciona el ritual; elegir su día y hora; primer pesaje; primer **ánimo de 0 a 10** (desde aquí, cada lunes); **su señal de alerta** ("si dejo de entrar 3 días, mi coach me escribe y yo le aviso a ___") y cómo pedir ayuda. Frase si-entonces de arranque: *"Si me lavo los dientes en la noche, entonces contesto mis dos preguntas"*.
+- **Objetivos:** E: MED-5, MED-4 (la forma de la curva), EJE-3 (línea base), PRO-1, TRA-1 (señal de alerta), TRA-2. C: MED-5.
+- **S01-R "Tu lunes" (el primero):** cómo funciona el ritual; elegir su día y hora; primer pesaje; primer **ánimo de 0 a 10** (desde aquí, cada lunes); **su señal de alerta** (primer renglón de **Mi plan de regreso**, plantilla de `04` §6.2: "si dejo de entrar 3 días, mi coach me escribe y yo le aviso a ___") y cómo pedir ayuda. Frase si-entonces de arranque: *"Si me lavo los dientes en la noche, entonces contesto mis dos preguntas"*.
 
 | ID | Título | Idea central |
 |---|---|---|
@@ -131,22 +133,22 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 - **Prueba de dominio (MED-5, teach-back):** *"Tu tía te dice en la comida: 'eso es pura falta de voluntad, nomás cierra la boca'. ¿Qué le contestarías con tus palabras?"* **Aprobado:** menciona (1) que es una enfermedad y el cuerpo defiende su peso, (2) que su medicamento actúa sobre el hambre y la saciedad, y (3) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí misma. Si no: tarjeta "a fondo" de S01-L1/L2 y repaso en S02-R.
 - **Variantes por entrada:** *por iniciar*: S01-L3 "lo que va a hacer tu medicamento cuando empieces"; *ya en tratamiento*: S01-L3 abre con "¿qué has notado desde que empezaste?"; *lo dejé*: S01-L3 se cambia por "qué pasa cuando el medicamento ya no está" (adelanta MED-6) y S01-L4 habla del hambre que regresa.
 - **Tarjetas de temporada (cohorte cero, D7 del mapa):** posadas y cena de Navidad; comida de fiesta sin culpa. La versión completa llega en S08.
-- **Señales → persona (ver 06):** frases de desesperanza o de odio a sí misma ("no sirvo para nada", "no creo en mí"); historia de dietas extremas, vómito provocado o atracones; quiere dejar o cambiar su medicamento por su cuenta; ánimo ≤3/10 (umbral de 06 §6.4).
+- **Señales → persona (ver 06):** frases de desesperanza o de odio a sí misma ("no sirvo para nada", "no creo en mí"); historia de dietas extremas, vómito provocado o atracones; quiere dejar o cambiar su medicamento por su cuenta; primer ánimo ≤3/10 → el coach pregunta (nivel 1; umbral conservador porque aún no hay comparación); desde S02 aplica el umbral de 06 §6.4 (≤3/10 dos semanas seguidas o caída de 4 puntos).
 - **Revisión:** médico (L2–L4), psicóloga (L1, L5).
 
 ### S02 · Tu medicamento: molestias, focos rojos y buena aplicación
 
 - **Fase / verbos:** Arranque · Entender, Hacer.
 - **Propósito:** que la persona sepa qué molestias son esperables y qué hacer, distinga sin dudar un foco rojo y se aplique su medicamento como dicen el instructivo oficial y su médico. Los efectos secundarios son la segunda causa de abandono [CO10 · asociación]. Empieza "proteína primero" en la forma de comer con molestias.
-- **Objetivos:** E: MED-1, MED-2, MED-3, NUT-6 (primera parte), FUN-3, EJE-2 (meta chica). C: MED-1 ⚠, MED-2 ⚠, MED-3 ⚠.
+- **Objetivos:** E: MED-1, MED-2, MED-3, NUT-6 (primera parte), FUN-3, EJE-2 (meta chica), EJE-3 (primera meta). C: MED-1 ⚠, MED-2 ⚠, MED-3 ⚠.
 - **S02-R "Tu lunes":** "¿Cómo se ha sentido tu cuerpo esta semana?". Se instala la **pregunta diaria de molestias de un toque** (04 RB-4; se queda todo el programa) y el **registro detallado "qué comí → cómo me cayó"** (FUN-3; formato de 07 §F.8): **4 días completos en S02**; en S03, cuando haya molestia; después, a demanda con la palabra "molestia". Con el promedio de la línea base, **primera meta chica del motor**: +300 pasos/día o 10 min/día de caminata (ruta M3: camina como ya lo hacía). Frase si-entonces: *"Si siento náusea después de comer, entonces lo anoto con lo que comí"*.
 
 | ID | Título | Idea central |
 |---|---|---|
-| S02-L1 | Molestias esperadas: por qué pasan | Náusea, eructos, estreñimiento, diarrea o dolor de cabeza son frecuentes, casi siempre leves y más comunes al inicio o cuando tu médico cambia la presentación. *(cierra con ayuda)* [ME41 · ensayo] |
+| S02-L1 | Molestias esperadas: por qué pasan | Náusea, eructos, estreñimiento, diarrea o dolor de cabeza son frecuentes, casi siempre leves y más comunes al inicio o cuando tu médico cambia la presentación. *(cierra con ayuda)* [RG11 · regulatorio] (cefalea, eructos, náusea, diarrea, estreñimiento en la IPP) [ME64 · opinión (consenso)] (más comunes al subir de dosis) [ME41 · ensayo] |
 | S02-L2 | Qué hacer con cada molestia | Para cada una, qué cambiar al comer (empezar por la proteína, porción chica, comer despacio, menos grasa, agua, fibra poco a poco) y cuándo avisar a tu médico; la caída de cabello también se platica con él. *(cierra con ayuda)* [NU02 · opinión (consenso)] [NU16 · opinión] [ME64 · opinión (consenso)] [ME55 · asociación] |
-| S02-L3 | Focos rojos: aquí no se espera | Dolor de panza muy fuerte que no se quita, hinchazón de cara o garganta, confusión, pérdida súbita de la vista: urgencias o 911; vómito que no te deja retener líquidos: tu médico hoy. Lunes no es urgencias. *(cierra con ayuda)* [ME43 · ensayo] [ME59 · opinión] [NU26 · asociación] |
-| S02-L4 | Tu aplicación: mandan el instructivo y tu médico | Guárdalo como dice tu instructivo, aguja nueva cada vez y retírala, rota el sitio, mismo día cada semana; lo que sobra en la pluma no es una dosis; la dosis no se ajusta con clics ni unidades: se han documentado errores de dosis cuando la pluma o el vial se usan fuera de su instructivo; si se te olvida una aplicación, revisa tu instructivo y llama a tu médico; compra solo con receta en farmacia establecida. *(cierra con ayuda)* [RG11 · regulatorio] [RG16 · regulatorio] [RG19 · regulatorio (fabricante)] [RG04 · regulatorio] [ME85 · asociación] (serie de casos con viales y jeringas) |
+| S02-L3 | Focos rojos: aquí no se espera | Dolor de panza muy fuerte que no se quita, hinchazón de cara o garganta, confusión, pérdida súbita de la vista: urgencias o 911; dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias; vómito que no te deja retener líquidos: tu médico hoy. Lunes no es urgencias. *(cierra con ayuda)* [ME43 · ensayo] [ME59 · opinión] [NU26 · asociación] |
+| S02-L4 | Tu aplicación: mandan el instructivo y tu médico | Guárdalo como dice tu instructivo, aguja nueva cada vez y retírala, rota el sitio, y el calendario según tu presentación: el mismo día de cada semana si es semanal, o a la misma hora cada día si es diario; lo que sobra en la pluma no es una dosis; la dosis no se ajusta con clics ni unidades: se han documentado errores de dosis cuando la pluma o el vial se usan fuera de su instructivo; si se te olvida una aplicación, revisa tu instructivo y llama a tu médico; compra solo con receta en farmacia establecida. *(cierra con ayuda)* [RG11 · regulatorio] [RG13 · regulatorio] [RG16 · regulatorio] [RG19 · regulatorio (fabricante)] [RG04 · regulatorio] [ME85 · asociación] (serie de casos con viales y jeringas) [ME90 · asociación] [ME87 · asociación] (error con pluma: un caso; farmacovigilancia) |
 | S02-L5 | Tu registro "qué comí → cómo me cayó" | Anotar en menos de 30 segundos qué comiste, de qué tamaño y cómo te cayó te deja ver patrones a ti, a tu nutrióloga y a tu médico. [CO47 · asociación] |
 
 - **Acción principal:** tener a la mano el **instructivo de su presentación** (o pedirlo en su consulta o farmacia) y marcar 2 dudas para su médico. *(El registro de molestias va dentro del registro base; la meta chica de pasos la lleva el motor.)*
@@ -158,11 +160,12 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
   - (a) *"Llevas un día vomitando y no retienes ni el agua. ¿Qué haces?"* → **Aprobado:** su médico hoy; urgencias o 911 si hay mareo fuerte, confusión o desmayo.
   - (b) *"A tu prima le sobró líquido en la pluma y te dice que lo saques con jeringa para tener una dosis extra. ¿Qué le dices?"* → **Aprobado:** eso no es una dosis, no se saca, y cualquier duda de dosis es con su médico.
   - (c) *"Te da náusea después de comer. ¿Qué cambias?"* → **Aprobado:** al menos 2 de: porción más chica, comer despacio, menos grasa o picante, no acostarse luego de comer; y avisa si no tolera líquidos.
-  - (d) **MED-1:** *"¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?"* → **Aprobado:** antes de abrirla, en refrigerador y sin congelar (después, como diga su instructivo); aguja nueva cada vez y retirarla después; rota el sitio; mismo día cada semana; y "si se me olvida, reviso mi instructivo y llamo a mi médico".
+  - (d) **MED-1:** *"¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?"* → **Aprobado:** antes de abrirla, en refrigerador y sin congelar (después, como diga su instructivo); aguja nueva cada vez y retirarla después; rota el sitio; el calendario como dice su instructivo: el mismo día de cada semana si es semanal, o a la misma hora cada día si es diario; y "si se me olvida, reviso mi instructivo y llamo a mi médico".
   - **Además (MED-1):** confirma si su médico o personal de salud ya revisó cómo se aplica (sí/no). Si no, el coach le ayuda a pedirlo en su próxima consulta. Lunes no certifica la técnica.
   - **Criterio:** (a), (b) y (d) son obligatorias. Si falla alguna, el coach la corrige esa misma semana o, a más tardar, en una llamada corta en S03 (D7 del mapa).
-- **Variantes por entrada:** *por iniciar*: todo en modo anticipatorio ("lo que podrías sentir"); MED-1 se comprueba cuando su médico le indique empezar; *ya en tratamiento*: parte de sus molestias reales y repasa errores frecuentes de técnica (mg, mL, clics y unidades; repetir la aplicación por ver una gota); *lo dejé*: S02-L4 se cambia por "si tu médico decide reiniciar, qué se revisa con él"; S02-L3 se queda (focos rojos generales).
-- **Señales → persona (ver 06):** cualquier foco rojo; "me apliqué dos veces" o cualquier error de dosis; preguntas de dosis, clics, unidades o "dosis dorada"; producto sospechoso (sin receta, de internet, textos no en español); embarazo.
+- **Variantes por entrada:** *por iniciar*: todo en modo anticipatorio ("lo que podrías sentir"); MED-1 se comprueba cuando su médico le indique empezar; *ya en tratamiento*: parte de sus molestias reales y repasa errores frecuentes de técnica (mg, mL, clics y unidades; repetir la aplicación por ver una gota); *lo dejé*: S02-L4 se cambia por "si tu médico decide reiniciar, qué se revisa con él"; S02-L3 se queda (focos rojos generales). **Por presentación** (mapa §5): *medicamento semanal o diario*: la tarjeta de calendario de S02-L4 trae las dos reglas (semanal y diaria) y la prueba (d) se califica con la regla de su instructivo; la única variante por presentación con código es `VAR-TAB` (*tableta*): las tarjetas de pluma se sustituyen por "sigue tu instructivo" y la prueba (d) pregunta cómo y cuándo la toma y qué hace si se le olvida.
+- **Tarjetas de temporada (cohorte cero, D7 del mapa):** Año Nuevo y el recalentado (plato chico, proteína primero y despacio: lo grasoso y abundante es lo que más da náusea o agruras) y ponche, sidra y alcohol (puede empeorar las molestias y no llena; si decide tomar, comer antes y alternar con agua).
+- **Señales → persona (ver 06):** cualquier foco rojo (incluidos dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias); "me apliqué dos veces" o cualquier error de dosis; preguntas de dosis, clics, unidades o "dosis dorada"; producto sospechoso (sin receta, de internet, textos no en español); embarazo.
 - **Revisión:** médico (toda la semana); nutrióloga (S02-L2).
 
 ### S03 · Comer con poca hambre: proteína primero
@@ -174,7 +177,7 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 
 | ID | Título | Idea central |
 |---|---|---|
-| S03-L1 | Con poca hambre, el riesgo es comer de menos | Menos hambre no es permiso para no comer: comer muy poco quita músculo y energía; pasar muchas horas sin comer suele terminar en un antojo fuerte en la noche. *(cierra con ayuda)* [NU23 · asociación] [NU22 · asociación] |
+| S03-L1 | Con poca hambre, el riesgo es comer de menos | Menos hambre no es permiso para no comer: comer muy poco quita músculo y energía [NU23 · asociación] [NU22 · asociación]; pasar muchas horas sin comer suele terminar en un antojo fuerte en la noche: s/d (observación clínica, H8). *(cierra con ayuda)* |
 | S03-L2 | Proteína en cada comida, a la mexicana | La pieza Proteína del Plato de 4 va primero: huevo con salsa, pollo deshebrado, queso fresco o panela, atún, yogur natural; los frijoles son Rendidor y suman algo de proteína, por eso van bien como "frijoles con queso o huevo"; tu cantidad la marca 07. [NU41 · ensayo] [NU47 · ensayo] |
 | S03-L3 | Poquito, despacio y parar a tiempo | Plato chico, bocados chicos, cubiertos en la mesa entre bocado y bocado y parar cuando ya estás bien, no lleno; "no hagas el feo" no es razón para seguir. [NU02 · opinión (consenso)] [NU16 · opinión] |
 | S03-L4 | Agua sin pelearte con ella | Agua natural, de jamaica sin azúcar o caldos; orina oscura es señal de que falta; más si hay diarrea, vómito, calor o ejercicio; si tienes enfermo el corazón o el riñón, la meta la pone tu médico. [NU02 · opinión (consenso)] |
@@ -187,22 +190,23 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 - **Habilidad que deja:** arma comidas pequeñas con proteína que tolera y sabe qué hacer si tiene molestias al comer.
 - **Prueba de dominio (⚠ NUT-6, práctica + teach-back):** manda foto o descripción de lo que comió un día y responde: *"Tienes náusea y llevas medio día sin comer. ¿Qué haces?"* **Aprobado:** Proteína en al menos 3 tiempos de comida (o lo que marque su plan) y porciones que tolera; en el caso: algo pequeño con proteína, líquidos a sorbos, no forzar una porción grande, y su médico hoy si no tolera líquidos. La nutrióloga ajusta el criterio.
 - **Variantes por entrada:** *por iniciar*: empezar con la proteína antes de que baje el hambre ("es más fácil empezar ya"); *ya en tratamiento*: si ya come muy poco, la prioridad es comer suficiente, no "comer mejor"; *lo dejé*: el hambre regresa; Proteína y Fresco ayudan a sentirse satisfecho.
+- **Tarjetas de temporada (cohorte cero, D7 del mapa):** Reyes y la rosca (una rebanada, despacio y con algo de proteína, sin culpa) y "se acabaron las fiestas: volver sin castigo" (no hay nada que compensar ni que "empezar el lunes": la siguiente comida con proteína ya es volver).
 - **Señales → persona (ver 06):** come casi nada varios días; no tolera líquidos; mareo o debilidad; miedo a comer, vómito provocado; baja de peso tan rápida que la asusta.
 - **Revisión:** nutrióloga (toda la semana), médico (L1, L4).
 
 ### S04 · Moverte desde donde estás
 
 - **Fase / verbos:** Arranque · Hacer. **Cierre de la fase 1.**
-- **Propósito:** pasar de la meta chica de pasos a un plan de caminata, empezar la fuerza según su ruta de movimiento, leer su báscula sin castigo y empezar a planear su tratamiento con su médico (consulta, siguiente pluma, viajes). El ejercicio es la pieza con mejor señal para conservar resultados si el tratamiento cambia [EJ02 · ensayo] [EJ23 · ensayo].
+- **Propósito:** pasar de la meta chica de pasos a un plan de caminata, empezar la fuerza según su ruta de movimiento, leer su báscula sin castigo y empezar a planear su tratamiento con su médico (consulta, siguiente pluma, viajes). El ejercicio es la pieza con mejor señal para conservar resultados si el tratamiento cambia [EJ02 · ensayo] (población y límites del ensayo: mapa §1) [EJ23 · ensayo].
 - **Objetivos:** E: EJE-1, EJE-2, PRO-1, TRA-3, TRA-4. C: EJE-3, PRO-1 y **rúbrica de fase** (MED-2, MED-3, MED-5, NUT-6).
-- **S04-R "Tu lunes":** revisión de 4 semanas: tendencia de peso, pasos, proteína y molestias. **Tamizaje breve de ánimo y conducta alimentaria** (06 §2.1). **Llamada corta con el coach** (cierre de fase). Frase si-entonces: *"Si termino de comer, entonces salgo a caminar 10 minutos"*.
+- **S04-R "Tu lunes":** revisión de 4 semanas: tendencia de peso, pasos, proteína y molestias. **Tamizaje breve de ánimo y conducta alimentaria** (06 §2.1). **Mi plan de regreso**: revisar su señal (renglón 1) y escribir el renglón 4, "mi primera acción chiquita", de `04` §6.2. **Llamada corta con el coach** (cierre de fase). Frase si-entonces: *"Si termino de comer, entonces salgo a caminar 10 minutos"*.
 
 | ID | Título | Idea central |
 |---|---|---|
 | S04-L1 | Por qué moverte importa más con tu medicamento | Cuida tu músculo y tus huesos mientras bajas, te ayuda a sostener lo logrado si el tratamiento cambia y mejora cómo te sientes y tu calidad de vida; no es para "quemar" lo que comiste. [EJ02 · ensayo] [EJ03 · ensayo] [EJ18 · ensayo] |
 | S04-L2 | Tu escalera de caminata | Empezaste con +300 pasos o 10 min al día; los pasos suben +300 cada semana que cumples 5 de 7 días; en minutos, desde la próxima semana sube +5 min cada semana que cumplas 5 de 7; la meta del núcleo es 30 min, 5 días; 10 minutos aquí y allá también cuentan. [EJ13 · ensayo (guía)] [NU04 · ensayo (guía)] [EJ25 · asociación] |
 | S04-L3 | Tu primera rutina de fuerza en casa | Nivel 1 de 07 §H.5 (silla, pared, bolsa del mandado, escalón), 2 veces esta semana, según tu ruta de movimiento. [EJ15 · ensayo] [NU02 · opinión (consenso)] [EJ27 · opinión (consenso)] |
-| S04-L4 | La báscula como brújula, no como juez | Una pesada no dice nada; mira la tendencia de varias semanas, mismo día y condiciones; si pesarte te hace daño, dilo y lo cambiamos. [CO48 · ensayo] [CO49 · asociación] |
+| S04-L4 | La báscula como brújula, no como juez | Una pesada no dice nada; mira la tendencia de varias semanas, mismo día y condiciones; si pesarte te hace daño, dilo y lo cambiamos. *(cierra con ayuda)* [CO48 · ensayo] [CO49 · asociación] |
 | S04-L5 | Tu tratamiento también se planea | Lleva 3 preguntas a tu consulta; anticipa con tiempo el costo y el abasto de tu siguiente pluma y platícalo con tu médico antes de quedarte sin medicamento; en viajes, sigue tu instructivo; compra solo con receta. *(cierra con ayuda)* [CO10 · asociación] [CO08 · asociación] [RG01 · regulatorio] |
 
 - **Acción principal:** 2 sesiones de fuerza del nivel 1 (~15–20 min cada una), o lo que diga su ruta. La meta de caminata la sigue llevando el motor.
@@ -237,7 +241,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 
 | ID | Título | Idea central |
 |---|---|---|
-| S05-L1 | Lo que llena y lo que aporta | Dos platos del mismo tamaño pueden traer energía muy distinta; lo que tiene mucha agua y fibra llena con menos; ningún alimento está prohibido. [N07 · asociación] [NU53 · ensayo] |
+| S05-L1 | Lo que llena y lo que aporta | Dos platos del mismo tamaño pueden traer energía muy distinta; lo que tiene mucha agua y fibra llena con menos; ningún alimento está prohibido. [N07 · asociación] [NU53 · ensayo]; saciedad por agua y fibra: s/d en el índice (mapa NUT-2) |
 | S05-L2 | Tu Plato de 4 | Cuatro piezas: Proteína primero, Fresco que llena el plato, Rendidor (tortilla, frijoles, arroz) que da energía, y un toque de Concentrado; los platillos se desarman para ver qué pieza aporta cada parte. [NU45 · ensayo] [NU02 · opinión (consenso)]; el sistema en sí no está probado (diseño propio) |
 | S05-L3 | Lo que se bebe no llena | Refresco, jugo, café de olla con azúcar, atole y alcohol traen energía sin llenar; tú decides cuándo y cuánto. [NU54 · ensayo] [NU52 · ensayo] |
 | S05-L4 | Macros y kcal: qué son y para qué te sirven | Proteína, carbohidratos y grasas, y las kcal como la energía de la comida; cómo registrarlos 3 días con la herramienta de Lunes; es una habilidad que aprendes, no una cárcel. [CO47 · asociación] [CO03 · opinión] |
@@ -260,7 +264,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 ### S06 · Hambre del cuerpo, hambre de la emoción
 
 - **Fase / verbos:** Construir · Entender, Hacer, Volver.
-- **Propósito:** distinguir el hambre física del antojo o hambre emocional. Con el medicamento la primera baja, pero el antojo aprendido puede seguir ahí [NU11 · ensayo] [CO14 · asociación].
+- **Propósito:** distinguir el hambre física del antojo o hambre emocional. Con el medicamento bajan el hambre y los antojos [NU11 · ensayo]; aun así, los hábitos aprendidos regresan con el contexto [CO37 · opinión] [CO38 · opinión]; vivencia de pacientes: [CO14 · asociación].
 - **Objetivos:** E: NUT-1, TRA-2. C: NUT-1.
 - **S06-R "Tu lunes":** armar el **mapa de antojos** de la semana (a qué horas le pregunta el sistema por WhatsApp). Frase si-entonces: *"Si me da el antojo en la tarde, entonces me pregunto si es mi cuerpo o el momento"*.
 
@@ -292,9 +296,9 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 | ID | Título | Idea central |
 |---|---|---|
 | S07-L1 | Planear la semana en diez minutos | Qué vas a comer, qué días comes fuera y qué ya tienes en casa; un plan flexible con el plan base y las recetas de tu nutrióloga (07 §C y §E). [CO45 · ensayo] |
-| S07-L2 | Tu lista para el súper, el mercado y la tiendita | Una despensa con Proteína siempre a la mano y básicos que rinden (huevo, atún, frijol, verdura de temporada) para los días sin tiempo. [NU04 · ensayo (guía)] |
+| S07-L2 | Tu lista para el súper, el mercado y la tiendita | Una despensa con Proteína siempre a la mano y básicos que rinden (huevo, atún, frijol, verdura de temporada) para los días sin tiempo. Habilidad práctica: s/d |
 | S07-L3 | Leer una etiqueta en 30 segundos | Tamaño de la porción, proteína, azúcares y sellos de advertencia; compara dos productos parecidos y elige con datos. [CO30 · ensayo] |
-| S07-L4 | Comer fuera: la fonda, los tacos de la esquina, la comida de la oficina | Elegir con la proteína primero, desarmar el platillo en el Plato de 4, pedir porciones y cambiar sin perder el gusto con equivalentes; sin culpa. [NU04 · ensayo (guía)] |
+| S07-L4 | Comer fuera: la fonda, los tacos de la esquina, la comida de la oficina | Elegir con la proteína primero, desarmar el platillo en el Plato de 4, pedir porciones y cambiar sin perder el gusto con equivalentes; sin culpa. Habilidad práctica: s/d |
 | S07-L5 | Registrar tu ejercicio y lo que gasta | Tipo, minutos y esfuerzo de 0 a 10 en menos de 30 segundos; la cifra de kcal de tu teléfono o de una tabla es una estimación que sirve para ver tu semana, no para "pagar" comida. Precisión de la estimación: s/d |
 
 - **Acción principal:** hacer el súper o el mercado **con su lista** y, ahí mismo, comparar **2 etiquetas** de algo que sí compra (~20 min extra sobre la compra que ya hace). El registro de ejercicio son 3 campos más en lo que ya registra.
@@ -323,7 +327,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 | S08-L2 | Tus frases-pretexto | Frases automáticas que justifican salirte del plan ("ni modo, es la posada", "nomás un taquito", "ya pagué, hay que acabárselo", "el lunes empiezo"): atrápalas, pregúntate si son ciertas y escribe tu respuesta. [CO16 · ensayo] |
 | S08-L3 | "Sírvete más" y "no hagas el feo": responder sin pelear | Frases para servirte poco o decir que no sin ofender; pedir apoyo a alguien de tu familia si tú quieres; el alcohol en las fiestas, mejor poco. [NU02 · opinión (consenso)] |
 | S08-L4 | ¿Contar o no contar tu tratamiento? | Es tu decisión y tu privacidad; qué ganas y qué arriesgas al contarlo, y qué responder a los comentarios de otros. *(cierra con ayuda)* [CO15 · asociación] [CO60 · asociación] |
-| S08-L5 | Ya la regué: cómo volver al día siguiente | Un tropiezo no borra lo que llevas; atrapa el todo-o-nada con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?", y vuelve en la siguiente comida. *(cierra con ayuda)* [CO16 · ensayo] [N35 · ensayo] (TCC con psicóloga; aquí solo psicoeducación) |
+| S08-L5 | Ya la regué: cómo volver al día siguiente | Un tropiezo no borra lo que llevas; atrapa el todo-o-nada con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?", vuelve en la siguiente comida y abre **Mi plan de regreso** (se agregan los renglones 2 y 5, "qué hago" y "lo que me digo", de `04` §6.2). *(cierra con ayuda)* [CO16 · ensayo] [N35 · ensayo] (TCC con psicóloga; aquí solo psicoeducación) |
 
 - **Acción principal:** escribir **una frase si-entonces** para la siguiente reunión o fiesta y **reescribir una frase-pretexto propia**.
 - **Si te da tiempo:** atrapar y reescribir un segundo pensamiento.
@@ -361,8 +365,8 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 | ID | Título | Idea central |
 |---|---|---|
 | S09-L1 | Por qué el peso se frena | Al bajar, tu cuerpo pide más comida y gasta un poco menos para defender su peso; tu medicamento frena ese empuje solo en parte; cualquier forma de bajar llega tarde o temprano a un nuevo equilibrio. [ME65 · opinión] [ME66 · ensayo] [ME68 · ensayo] |
-| S09-L2 | Meseta no es fracaso | Es lo esperado cuando el cuerpo llega a un nuevo equilibrio; revisa proteína, fuerza, pasos y sueño; no comas cada vez menos ni cambies tu medicamento por tu cuenta. [ME69 · ensayo] |
-| S09-L3 | Tu peso de equilibrio | El peso que tu cuerpo sostiene con hábitos que sí puedes vivir importa más que un número que leíste. Si Carlo elige D4-B: la persona ve **solo** el promedio de los estudios del medicamento que usa (tarjeta por molécula, nunca dos juntos), siempre con el dato de que en la vida real suele ser menor y con "no es una promesa", y sin fecha para ella. [CO11 · asociación] [N24 · asociación]; fuente de cada tarjeta por molécula: en el guion |
+| S09-L2 | Meseta no es fracaso | Es lo esperado cuando el cuerpo llega a un nuevo equilibrio; revisa proteína, fuerza, pasos y sueño; no comas cada vez menos ni cambies tu medicamento por tu cuenta. *(cierra con ayuda)* [ME69 · ensayo] |
+| S09-L3 | Tu peso de equilibrio | El peso que tu cuerpo sostiene con hábitos que sí puedes vivir importa más que un número que leíste. Si Carlo elige D4-B: la persona ve **solo** el promedio de los estudios del medicamento que usa (tarjeta por molécula, nunca dos juntos), siempre con el dato de que en la vida real suele ser menor y con "no es una promesa", y sin fecha para ella. *(cierra con ayuda)* [CO11 · asociación] [N24 · asociación]; fuente de cada tarjeta por molécula: en el guion |
 | S09-L4 | Más allá de la báscula | Cintura, fuerza, energía, cómo te queda la ropa, tus estudios y tu calidad de vida también son progreso; cómo medirte la cintura con el procedimiento de Lunes. [NU31 · asociación] [EJ18 · ensayo]; procedimiento casero: s/d, lo define el médico |
 | S09-L5 | Lleva tu meseta a tu consulta (sin pedir dosis) | Describe tu apetito con palabras concretas (a qué hora regresa el antojo, dónde, cuánto dura) y lleva tus preguntas; cualquier decisión sobre tu medicamento es de tu médico. [CO27 · ensayo] |
 
@@ -402,7 +406,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 - **Prueba de dominio:**
   - **PRO-3 y PRO-4 (práctica):** *"Mira tus 7 días de sueño y tus ánimos de los lunes. ¿Ves algún patrón? ¿Qué vas a hacer con él?"* **Aprobado:** nombra un patrón concreto ("dormí poco el jueves y el viernes tuve más antojo") y una acción.
   - **TRA-2 (⚠, teach-back con 3 situaciones):** (a) *"Llevas 2 semanas triste y sin ganas"*; (b) *"Tienes ideas de hacerte daño"*; (c) *"Tu plan de comida no te está funcionando"*. **Aprobado:** (a) psicóloga, coach o su médico; (b) 911 o línea de crisis ya, sin esperar (06 §7); (c) nutrióloga. La (b) es obligatoria.
-- **Variantes por entrada:** *ya en tratamiento*: si el ánimo cambió desde que empezó, se platica con su médico (en ensayos no se vio que el medicamento cause depresión [CO07 · ensayo], pero lo valora él); *lo dejé*: emociones por haberlo dejado, culpa, miedo; *por iniciar*: igual.
+- **Variantes por entrada:** *ya en tratamiento*: si el ánimo cambió desde que empezó, se platica con su médico (en ensayos no se vio que el medicamento cause depresión, en personas sin enfermedad psiquiátrica conocida; análisis post hoc [CO07 · ensayo], pero lo valora él); *lo dejé*: emociones por haberlo dejado, culpa, miedo; *por iniciar*: igual.
 - **Señales → persona (ver 06):** ánimo ≤3/10 dos semanas seguidas o una caída de 4 puntos (umbral de 06 §6.4); ideas de hacerse daño o de morir → **protocolo de crisis**; insomnio fuerte; ronquidos con pausas; alcohol para poder dormir.
 - **Revisión:** psicóloga (toda la semana), médico (L1, L5).
 
@@ -417,7 +421,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 |---|---|---|
 | S11-L1 | Tus pruebas: lo que vas descubriendo | A mitad de tus 4 pruebas: qué disfrutaste, qué no, y que la actividad que disfrutes es la que vas a sostener. [EJ18 · ensayo] [CO56 · asociación] |
 | S11-L2 | Fuerza que sigue | Cómo seguir subiendo 2–3 veces por semana con la regla de 07 §H.5 y qué hacer si te estancas o algo duele. [EJ13 · ensayo (guía)] [EJ23 · ensayo] |
-| S11-L3 | Fines de semana activos | El parque, el mercado a pie, el deporte del domingo con la familia: el fin de semana también se mueve. [NU04 · ensayo (guía)] |
+| S11-L3 | Fines de semana activos | El parque, el mercado a pie, el deporte del domingo con la familia: el fin de semana también se mueve. Habilidad práctica: s/d |
 | S11-L4 | Tu plan de comidas, versión tuya | Un plan de 3 días con tus gustos, tu horario, tu presupuesto y lo que pide tu salud (diabetes, riñón, etc., según tu médico), armado con el Plato de 4 y tus listas "Me cae bien" y "Para probar distinto"; lo revisa tu nutrióloga. [NU45 · ensayo] [NU05 · ensayo (guía)] |
 | S11-L5 | Macros y kcal: cuándo sí y cuándo no | Para quién sigue siendo útil registrar a detalle, cuándo dejarlo y cuándo te lo puede pedir tu nutrióloga; un día de repaso es opcional. [CO47 · asociación] [CO03 · opinión] |
 
@@ -441,26 +445,26 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 ### S12 · Días difíciles, cambios en el tratamiento y lo que sigue
 
 - **Fase / verbos:** Sostener · Volver, Querer. **Cierre del núcleo.**
-- **Propósito:** que la persona sepa qué pasa si se deja el medicamento, tenga su plan para cuando su médico cambie o pause el tratamiento, su plan para días difíciles (costo y abasto incluidos) y sepa cómo sigue el programa. Al suspender, la mayoría recupera gran parte del peso [ME36 · ensayo] [ME38 · ensayo] [CO05 · ensayo]; el ejercicio es lo que mejor ayudó después [EJ02 · ensayo].
+- **Propósito:** que la persona sepa qué pasa si se deja el medicamento, tenga su plan para cuando su médico cambie o pause el tratamiento, su plan para días difíciles (costo y abasto incluidos) y sepa cómo sigue el programa. Al suspender, la mayoría recupera gran parte del peso [ME36 · ensayo] [ME38 · ensayo] [CO05 · ensayo]; el ejercicio es lo que mejor ayudó después [EJ02 · ensayo] (población y límites del ensayo: mapa §1).
 - **Objetivos:** E: MED-6, TRA-1, TRA-4. C: MED-6, TRA-1, TRA-4, EJE-2 (final), EJE-5, PRO-5, PRO-6 y **rúbrica final** (MED-2, MED-3, MED-5, NUT-6).
-- **S12-R "Tu lunes":** tablero S00 vs S12 (peso, cintura, fuerza, pasos o minutos, sueño, ánimo, calidad de vida); **tamizaje breve de ánimo y conducta alimentaria** (06 §2.1); rúbrica de 4 escenarios repetida; **llamada de cierre con el coach**; plan para consolidación. Frase si-entonces: *"Si dejo de registrar 3 días, entonces le escribo a mi coach"*.
+- **S12-R "Tu lunes":** tablero S00 vs S12 (peso, cintura, fuerza, pasos o minutos, sueño, ánimo, calidad de vida); registro de sueño 7 días (misma pregunta que S10) para el tablero; **tamizaje breve de ánimo y conducta alimentaria** (06 §2.1); rúbrica de 4 escenarios repetida; **llamada de cierre con el coach**; plan para consolidación. Frase si-entonces: *"Si dejo de registrar 3 días, entonces le escribo a mi coach"*.
 
 | ID | Título | Idea central |
 |---|---|---|
 | S12-L1 | Qué pasa cuando se deja el medicamento | El hambre regresa y el peso tiende a volver; no es una falla tuya, es cómo funciona la enfermedad; por eso cualquier pausa o cambio se planea con tu médico. *(cierra con ayuda)* [ME36 · ensayo] [CO04 · ensayo] [CO06 · ensayo] |
 | S12-L2 | Si tu médico cambia o pausa tu tratamiento: tu plan | Qué hábitos te sostienen (proteína, fuerza, caminata, registro, ritual), repetir tu mapa de antojos y avisar a tu coach; un cambio indicado por tu médico es apego, no fracaso. [EJ02 · ensayo] [CO11 · asociación] |
-| S12-L3 | Tu plan para los días difíciles | Tus señales tempranas (dejar de pesarte, saltarte comidas, fines de semana largos), qué haces y a quién avisas; si el costo o el abasto amenazan tu siguiente pluma, platícalo con tu médico antes de quedarte sin medicamento. *(cierra con ayuda)* [CO58 · asociación] [CO10 · asociación] |
+| S12-L3 | Mi plan de regreso: tus días difíciles y "si algo cambia" | Tus señales tempranas (dejar de pesarte, saltarte comidas, fines de semana largos), qué haces y a quién avisas; si el costo o el abasto amenazan tu siguiente pluma, platícalo con tu médico antes de quedarte sin medicamento. *(cierra con ayuda)* [CO58 · asociación] [CO10 · asociación] |
 | S12-L4 | Lo que ya es tuyo | Qué conductas ya te salen solas y cuáles todavía cuestan; el miedo al rebote y lo que sí depende de ti. *(cierra con ayuda)* [CO30 · ensayo] [CO39 · ensayo] [CO59 · asociación] |
 | S12-L5 | Lo que sigue | Cómo cambia el ritmo (tu lunes sigue, tu coach cada 15 días); celebrar lo logrado sin hablar de kilos; tu para qué, revisado. [CO65 · opinión] |
 
-- **Acción principal:** escribir su **plan de días difíciles y "si algo cambia"** (costo, abasto, pausa o cambio indicado por su médico, viaje), ~20 min.
+- **Acción principal:** completar **Mi plan de regreso** (días difíciles y "si algo cambia": costo, abasto, pausa o cambio indicado por su médico, viaje), ~20 min.
 - **Si te da tiempo:** releer y ajustar "mi para qué"; celebrar a su manera lo logrado en 12 semanas.
 - **Fin de semana:** **prueba 4 de 4**; calificar las pruebas y elegir con cuál se queda.
 - **Tiempo estimado:** ~55 min (lecciones 25 + ritual de cierre con tamizaje y llamada 15 + plan 15), más la actividad de prueba.
 - **Habilidad que deja:** sabe sostener sus hábitos ante cualquier cambio y volver cuando algo falla.
 - **Prueba de dominio:**
   - **MED-6 (teach-back):** *"Si tu médico decide pausar tu medicamento, ¿qué esperas que pase y qué harías?"* **Aprobado:** el hambre regresa y el peso tiende a subir; sigue con proteína, fuerza, caminata y su ritual; avisa a su coach; no toma ninguna decisión de dosis por su cuenta.
-  - **TRA-1 y TRA-4 (práctica):** plan escrito. **Aprobado:** incluye al menos una señal de alerta propia, una acción concreta, a quién avisa, y qué hará si el costo o el abasto amenazan su tratamiento (platicarlo con su médico con tiempo).
+  - **TRA-1 y TRA-4 (práctica):** **Mi plan de regreso** escrito (7 renglones de `04` §6.2). **Aprobado:** incluye al menos una señal de alerta propia, una acción concreta, a quién avisa, y qué hará si el costo o el abasto amenazan su tratamiento (platicarlo con su médico con tiempo).
   - **EJE-2 (registro):** **Aprobado:** el promedio de minutos (o pasos) de las últimas 4 semanas está cerca de su meta personal de su ruta M (el margen lo fija 04). M3 sin visto bueno: criterio alterno (tiene cita y camina como ya lo hacía).
   - **EJE-5 (práctica):** **Aprobado:** hizo y calificó sus pruebas (meta: 4; mínimo 2) y eligió una actividad con frase si-entonces.
   - **PRO-5 (registro):** **Aprobado:** registró su calidad de vida en S00, S09 y S12.
@@ -506,7 +510,7 @@ Piezas cortas (3–5 lecciones) que se activan cuando hacen falta, no por calend
 | RR1 | Meseta | El peso no cambia por varias semanas y a la persona le preocupa | S09-L1, L2, L5 | Coach; médico si hay dudas del medicamento |
 | RR2 | Costo o abasto | Teme no poder pagar o conseguir la siguiente pluma | S04-L5, S12-L2, L3; nunca dónde conseguir ni alternativas | Coach y "platícalo con tu médico" |
 | RR3 | Cambio o pausa indicado por el médico | Su médico cambió de presentación, de medicamento o lo pausó | S12-L1, L2; mapa de antojos de nuevo; tamizaje breve (06 §2.1) | Coach; nutrióloga si cambia el apetito |
-| RR4 | Volver después de un tiempo | 2 semanas o más sin entrar | S08-L5; resumen de dónde se quedó y elegir desde dónde sigue | Coach |
+| RR4 | Volver después de un tiempo | 2 semanas o más sin entrar | S08-L5; se ofrece **Mi plan de regreso**; resumen de dónde se quedó y elegir desde dónde sigue | Coach |
 | T1 | Temporada Guadalupe-Reyes | Diciembre–enero | S08-L1 a L3 en versión corta; recalentado, posadas, rosca | Coach |
 | T2 | Vacaciones | Semana Santa, verano | S12-L3; movimiento en vacaciones; viajar con el medicamento según el instructivo | Coach |
 | T3 | Fiestas patrias y fiestas familiares | Septiembre; bodas, XV años | S08 en versión corta | Coach |
@@ -539,7 +543,7 @@ Piezas cortas (3–5 lecciones) que se activan cuando hacen falta, no por calend
 | MED-6 Qué pasa al dejarlo | | b | | | | | | | | | | | E/C | |
 | PRO-1 Peso | b | E | | | E/C | | | | | | | | | |
 | PRO-2 Composición corporal | b | | | | | | | | | E/C | | | r | r |
-| PRO-3 Sueño | b | | | | | | | | | | E/C | | | |
+| PRO-3 Sueño | b | | | | | | | | | | E/C | | r | |
 | PRO-4 ⚠ Ánimo | b | b | | | b | | | | b | | E/C | | b | |
 | PRO-5 Calidad de vida | b | | | | | | | | | E | | | C | r |
 | PRO-6 Tablero integral (propuesto, derivado) | | | | | | | | | | E | | | C | r |
