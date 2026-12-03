@@ -1,6 +1,6 @@
 # Semana 6 · Hambre del cuerpo, hambre de la emoción
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana; nutrióloga con cédula: S06-R paso 2 y el termómetro del hambre de S06-L1; médico: tarjeta de mareo y temblor de S06-L1) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana; nutrióloga con cédula: S06-R paso 2 y el termómetro del hambre de S06-L1; médico: tarjeta de mareo y temblor de S06-L1) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md` y en las reglas sistémicas del orquestador (2026-11-24). Rutas en `../06-seguridad-clinica.md`; registro y mapa de antojos en `../04-motor-de-habitos.md` §2 y §7; guiones del coach en `../05-acompanamiento-humano.md`.
 >
@@ -102,8 +102,8 @@ Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás 
 **R2.1 · Repaso (sin respuesta que castigue)**
 1. "En el Plato de 4, ¿qué pieza va primero?"
    - ✔ La Proteína → "Así es: primero la Proteína."
-   - El Rendidor → "La tortilla sí va, es Rendidor. Lo que va primero es la Proteína, para cuidar tu músculo."
-   - El Fresco → "El Fresco llena el plato. Primero va la Proteína."
+   - El Rendidor → "Se entiende: la tortilla sí va, es Rendidor. Lo que va primero es la Proteína, para cuidar tu músculo."
+   - El Fresco → "Tiene sentido: el Fresco llena el plato. Primero va la Proteína."
 2. "Un vaso de refresco o de agua de sabor con azúcar, ¿te llena?"
    - ✔ Casi no: lo que se toma no llena → "Exacto. Tú decides cuándo y cuánto."
    - Sí, como una comida → "Se entiende pensarlo. Trae energía, pero casi no llena."
@@ -159,7 +159,7 @@ Reglas de carga (`04` §7.2, versión ligera; no se cambian aquí): máximo **2 
 > *Imagen: dos tazas, una grande y una chica, las dos con la misma palomita.*
 
 **R3.4 · Si te da tiempo**
-> Una vez esta semana, cuando llegue un antojo, ponle nombre: "esto es antojo". Lo vemos el miércoles.
+> Una vez esta semana, cuando llegue un antojo, ponle nombre con tus palabras: "ahí está mi antojo de las seis". Lo vemos el miércoles.
 
 **R3.5 · Lo que sigue igual en tu semana (no es tu acción nueva)**
 > Tu caminata sigue en tu escalón: {meta}. Tu fuerza, {n} sesiones en los días que elegiste.
@@ -266,8 +266,8 @@ Plantillas de `05` §4.2 (G-04 salió bien · G-05 a medias · G-06 no salió ·
 > *Imagen: los tres íconos de S01 (escudo, reloj, volante).*
 
 **T3 · Cómo se siente cada una**
-> **Hambre del cuerpo:** llega poco a poco, se siente en la panza, casi cualquier comida la calma y se quita al estar a gusto.
-> **Antojo:** llega de golpe, pide algo en especial (pan dulce, papitas), se siente más en la boca o en la cabeza y sigue aunque ya comiste.
+> **Hambre del cuerpo:** llega poco a poco, se siente en la panza. Casi cualquier comida la calma y se quita al estar a gusto.
+> **Antojo:** llega de golpe y pide algo en especial (pan dulce, papitas). Se siente más en la boca o la cabeza y sigue aunque ya comiste.
 >
 > *Imagen: dos columnas con íconos: una flecha lenta y una flecha rápida.*
 
@@ -287,9 +287,9 @@ Plantillas de `05` §4.2 (G-04 salió bien · G-05 a medias · G-06 no salió ·
 > *Imagen: el termómetro con el 4 marcado con una palomita.*
 
 **T6 · Esto no es hambre**
-> Si sientes mareo, temblor o sudor frío, no es hambre ni antojo: come o toma algo ya.
-> Si pasa seguido, es fuerte o no se quita, avísale a tu coach y a tu médico.
-> Si usas insulina o pastillas para el azúcar, sigue el plan que te dio tu médico.
+> Si sientes mareo, temblor o sudor frío, no es hambre: come o toma algo ya.
+> Si pasa seguido o no se quita, avísale a tu coach y a tu médico.
+> Con insulina o pastillas para el azúcar: el plan de tu médico; sin plan o sin mejora, 911.
 >
 > *Imagen: un vaso de agua y una fruta junto a una silla.*
 
@@ -347,7 +347,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Con los medicamentos de tipo GLP-1, el hambre y las ganas de comer bajan: en ensayos pequeños, la semaglutida bajó el hambre, los antojos y la sensación de descontrol al comer [NU09 · ensayo], y la tirzepatida cambió la conducta de comer en un ensayo corto [NU11 · ensayo]. Aun así, las personas que usan estos medicamentos cuentan que los antojos ligados a momentos y emociones pueden seguir [CO14 · asociación]. Las intervenciones para el comer emocional tienen efectos pequeños y variables; las que se basan en terapia cognitivo-conductual parecen las más prometedoras [CO18 · ensayo]. El termómetro del hambre y la tabla de las dos hambres son herramientas prácticas de Lunes: no son un diagnóstico y no están validadas como escala (s/d).
+Con los medicamentos de tipo GLP-1, el hambre y las ganas de comer bajan: en ensayos pequeños, la semaglutida bajó el hambre, los antojos y la sensación de descontrol al comer [NU09 · ensayo], y la tirzepatida cambió la conducta de comer en un ensayo corto [NU11 · ensayo]. Aun así, las personas que usan estos medicamentos cuentan que los antojos ligados a momentos y emociones pueden seguir [CO14 · asociación]. Las intervenciones para el comer emocional tienen efectos pequeños y variables; las que usan el enfoque cognitivo-conductual parecen las más prometedoras [CO18 · ensayo]. El termómetro del hambre y la tabla de las dos hambres son herramientas prácticas de Lunes: no son un diagnóstico y no están validadas como escala (s/d).
 
 **Variantes por entrada**
 - `VAR-PI` · T7: "Cuando empieces tu medicamento, quizá notes menos hambre del cuerpo. El antojo aprendido a veces baja menos. Ahí trabajan tus hábitos."
@@ -597,7 +597,7 @@ Respuestas:
 - c) Comer algo distinto para que no cuente → "Mucha gente lo intenta. Aquí nada 'cuenta' en contra: lo que buscamos es que tú decidas."
 
 **P2.** Esperaste un rato y al final te comiste el pan dulce. ¿Qué pasó?
-- a) Fallaste → "Se entiende sentirlo así. Pero lo nombraste y esperaste: eso es práctica, aunque al final lo comieras."
+- a) Que no sirvió de nada → "Se entiende sentirlo así. Pero lo nombraste y esperaste: eso es práctica, aunque al final lo comieras."
 - b) ✔ Practicaste: lo notaste, y luego decidiste → "Exacto. Y si lo disfrutaste, mejor."
 
 **Acción fuera de la app**
@@ -616,7 +616,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin obedecerla en automático y sin pelearse con ella. En un ensayo con 190 personas, un tratamiento de este tipo logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo], y un metaanálisis encontró mejoras en la conducta alimentaria y el bienestar [CO42 · ensayo]. Cuánto dura un antojo y cuántos minutos conviene esperar no está medido en las fuentes del repo (s/d); por eso Lunes no pone un tiempo fijo. Regañarse después de comer no ayuda: el estigma hacia uno mismo se asocia con sentirse peor y cuidarse menos [CO60 · asociación].
+Un enfoque de la psicología llamado aceptación y compromiso (ACT) enseña a notar un deseo o una emoción sin obedecerla en automático y sin pelearse con ella. En un ensayo con 190 personas, un tratamiento de este tipo logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo], y un metaanálisis encontró mejoras en la conducta alimentaria y el bienestar [CO42 · ensayo]. Cuánto dura un antojo y cuántos minutos conviene esperar: no encontramos estudios que lo midan (s/d); por eso Lunes no pone un tiempo fijo. Regañarse después de comer no ayuda: el estigma hacia uno mismo se asocia con sentirse peor y cuidarse menos [CO60 · asociación].
 
 **Variantes por entrada**
 - `VAR-PI`: T6: "Antes de empezar tu medicamento, tus antojos pueden ser más fuertes. No te exijas dejar que bajen. Nombrarlos ya es avanzar."
@@ -740,7 +740,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Las terapias basadas en aceptación y compromiso trabajan con lo que a la persona le importa: en lugar de obedecer un impulso en automático, se aprende a notarlo y a elegir una acción que vaya con esos valores. Este enfoque logró más pérdida de peso que el tratamiento estándar en un ensayo [CO41 · ensayo] y mejoró la conducta alimentaria en un metaanálisis [CO42 · ensayo]. Las tres preguntas de Lunes son una herramienta práctica propia; su efecto como tal no está medido (s/d).
+El enfoque de aceptación y compromiso (ACT) trabaja con lo que a la persona le importa: en lugar de obedecer un impulso en automático, se aprende a notarlo y a elegir una acción que vaya con esos valores. Este enfoque logró más pérdida de peso que el tratamiento estándar en un ensayo [CO41 · ensayo] y mejoró la conducta alimentaria en un metaanálisis [CO42 · ensayo]. Las tres preguntas de Lunes son una herramienta práctica propia; su efecto como tal no está medido (s/d).
 
 **Variantes por entrada:** iguales para las tres. `VAR-PI` y `VAR-LD`: T2 agrega "Si tu hambre del cuerpo es muy fuerte muchos días, cuéntaselo a tu médico; te ayudamos a describirla."
 
@@ -753,7 +753,7 @@ Las terapias basadas en aceptación y compromiso trabajan con lo que a la person
 | Hambre del cuerpo muy fuerte y pregunta por dosis | T2 / texto | §5.2 | G-20; plantilla "Mi apetito para mi consulta" (G-23) |
 
 **Notas para el revisor**
-- Técnica H5 (tres preguntas antes de decidir); para la persona se llama **"Tu pausa de tres preguntas"** (nombre del orquestador, revisión 9b), con preguntas propias de Lunes. La pregunta 2 queda "¿Esto es lo que quiero para mí hoy?" (decisión del orquestador; sustituye a "¿esto me acerca a mi para qué?" del currículo, demasiado cercana a la idea original); la 1 usa el termómetro y las dos hambres de S06-L1. No se usa la espera de minutos fijos del método original. Ver "Ajustes".
+- Técnica H5 (tres preguntas antes de decidir); para la persona se llama **"Tu pausa de tres preguntas"** (nombre del orquestador, revisión 9b), con preguntas propias de Lunes. La pregunta 2 queda "¿Esto es lo que quiero para mí hoy?" (decisión del orquestador; sustituyó a "¿esto me acerca a mi para qué?" de la versión anterior del currículo, demasiado cercana a la idea original; resuelto en currículo v3, 2026-12-02); la 1 usa el termómetro y las dos hambres de S06-L1. No se usa la espera de minutos fijos del método original. Ver "Ajustes".
 - Valores y aceptación: [CO41 · ensayo] [CO42 · ensayo]. Efecto de las tres preguntas en sí: s/d.
 - Tarjeta fija al escribir "antojo": se apoya en la entrada "a demanda" del mapa (`04` §7.1). Ver "Notas para el orquestador".
 
@@ -839,7 +839,7 @@ Las terapias basadas en aceptación y compromiso trabajan con lo que a la person
 Respuestas (cada opción sensible va a su propia pantalla, nunca a la de las demás; `06` §6.4):
 - **A veces y está bien:** "Gracias. Tiene sentido. Tus tres preguntas te ayudan cuando quieras decidir distinto."
 - **Seguido y me molesta:** "Gracias por decirlo. Tu coach lo puede platicar contigo y, si quieres, te conecta con la psicóloga. ¿Quieres que te escriba?" (Nivel 1; se crea tarea al coach aunque diga que no, `06` §6.2.)
-- **No puedo parar / a escondidas / necesito hablar con alguien:** "Gracias por la confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Tu coach te escribe {hoy|en cuanto abra su horario, el ___} para conectarte con [psicóloga aliada — por confirmar]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2.)
+- **No puedo parar / a escondidas / necesito hablar con alguien:** "Gracias por la confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Te conectamos con [psicóloga aliada — por confirmar]. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2.)
 - **Compenso:** misma respuesta que la anterior, y además: "Si te sientes {mareada|mareado}, te desmayas o estás {confundida|confundido}, ve a urgencias o llama al 911 ahora." (Nivel 2; 3 si hay síntomas físicos graves; psicóloga y médico.)
 - **Prefiero no contestar:** "Está bien. Si un día quieres platicarlo, aquí estamos."
 
@@ -866,7 +866,7 @@ Respuestas (cada opción sensible va a su propia pantalla, nunca a la de las dem
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`), visible, no al final de un texto largo.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-El trastorno por atracón tiene tratamiento: un metaanálisis encontró que la terapia cognitivo-conductual aumenta la proporción de personas que dejan de tener atracones, y por eso estos casos se derivan a psicología [CO19 · ensayo]. Para el comer emocional, las intervenciones tienen efectos pequeños; las cognitivo-conductuales parecen las más prometedoras [CO18 · ensayo]. Con los medicamentos de tipo GLP-1, la conducta alimentaria suele mejorar o quedar igual, pero hay pocos datos en personas con trastornos de la conducta alimentaria [NU14 · asociación]: por eso Lunes pregunta cada semana y repite el tamizaje en las semanas 4, 8 y 12. Tratarse con más compasión forma parte de los enfoques basados en aceptación, que mejoran la conducta alimentaria y el bienestar [CO42 · ensayo].
+El trastorno por atracón tiene tratamiento: un metaanálisis encontró que el tratamiento psicológico con enfoque cognitivo-conductual aumenta la proporción de personas que dejan de tener atracones, y por eso estos casos se derivan a psicología [CO19 · ensayo]. Para el comer emocional, las intervenciones tienen efectos pequeños; las cognitivo-conductuales parecen las más prometedoras [CO18 · ensayo]. Con los medicamentos de tipo GLP-1, la conducta alimentaria suele mejorar o quedar igual, pero hay pocos datos en personas con trastornos de la conducta alimentaria [NU14 · asociación]: por eso Lunes pregunta cada semana y repite el tamizaje en las semanas 4, 8 y 12. Tratarse con más compasión forma parte de los enfoques basados en aceptación, que mejoran la conducta alimentaria y el bienestar [CO42 · ensayo].
 
 **Variantes por entrada:** iguales para las tres. `VAR-LD`: T2 agrega: "Si dejaste tu medicamento y el antojo regresó, tampoco es tu culpa."
 
@@ -879,14 +879,14 @@ El trastorno por atracón tiene tratamiento: un metaanálisis encontró que la t
 | "Compenso" | T7 / texto | §6.1 Compensación, nivel 2 (3 si hay mareo fuerte, desmayo o confusión) | Mismo día; psicóloga ≤24 h hábiles y médico |
 | "Creo que necesito hablar con alguien", "creo que necesito terapia" | T7 / texto | §6.1 Pide ayuda profesional, nivel 2 | Mismo día; derivación a psicóloga (`05` §6.1 "Pide terapia") |
 | Elige c) en P1 o pide cambiar la dosis por el antojo | Quiz / texto | §5.1–5.2 | Guion de 3 pasos (G-20); acompaña lo emocional |
-| "Muy duro conmigo" 3 o más noches esta semana | RB-7 | `04` §9; §6.1 Autoestima, nivel 1 | Lo retoma en S07-R |
+| "{Muy dura\|Muy duro} conmigo" 4 o más noches de 7 (o 2 semanas seguidas) | RB-7 | `04` §9 S-6; §6.1 Autoestima, nivel 1 (2 si viene con desesperanza) | Lo retoma en S07-R |
 | Ideas de hacerse daño | Cualquier texto | §7, nivel 3 | Protocolo de crisis |
 
 **Notas para el revisor**
 - Atracón y derivación a psicología: [CO19 · ensayo]; comer emocional: [CO18 · ensayo]; GLP-1 y conducta alimentaria: [NU14 · asociación]. Autocompasión: [CO42 · ensayo].
 - "La culpa suele hacer el antojo más grande": se dice como lectura de la psicoeducación sobre autocrítica y estigma interiorizado [CO60 · asociación]; no hay en el repo un estudio que lo mida directo (s/d). Lo valida la psicóloga.
 - Opciones sensibles de T7: cada una a su pantalla (`06` §6.4). Plazos de nivel 2: `06` §6.2 y `05` §6.1.
-- "Terapia" aparece solo para decir que la da psicología con cédula (`limites.md` §2).
+- En texto para la persona, "terapia" aparece solo en S06-L5/T5, para decir que la da psicología con cédula (`limites.md` §2, D-05); "creo que necesito terapia" es frase de la persona en la tabla de rutas.
 
 ---
 
@@ -905,7 +905,13 @@ No aplican esta semana. En la cohorte cero, S06 cae del 25 al 29-ene; en la de p
 
 El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Vemos tu mapa juntos a las {hora}." Sin recordatorios de "no lo olvides" ni de rachas.
 
-**Rutas:** "comí sin poder parar" en la comida del domingo o en una fiesta → `06` §6.1, nivel 2. Culpa intensa después de la reunión → G-27 de `05` y `06` §6.1. El mapa del fin de semana le da angustia → se pausa (mapa §10).
+**Rutas del fin de semana**
+
+| Disparador | Dónde | Ruta (`06` / `05`) | Qué hace el coach |
+|---|---|---|---|
+| "Comí sin poder parar" en la comida del domingo o en una fiesta | Mapa / texto | §6.1 Atracón, nivel 2 | Mismo día (≤4 h hábiles); valida; abre derivación a psicóloga |
+| Culpa intensa después de la reunión | Texto | §6.1 | G-27 de `05` |
+| El mapa del fin de semana le da angustia | Mapa / texto | Mapa §10; §6.1 | Se pausa el mapa; psicóloga si se repite |
 
 ---
 
@@ -941,7 +947,11 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Vemo
 
 ## Notas para el orquestador
 
-- **AYUDA-E versión corta dice "escríbeme"** (`06` §9.2), en primera persona. Choca con la regla sistémica 3 cuando la manda el sistema. Propuesta para `06`: "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias." Aquí se nombra el bloque sin cambiar su texto.
-- **`02` S06-L3 y S06-L4:** conviene actualizar el currículo con los nombres "El antojo sube y baja" y "Tu pausa de tres preguntas", y la pregunta 2 "¿Esto es lo que quiero para mí hoy?" (revisión 9b).
+- **AYUDA-E versión corta dice "escríbeme"** (`06` §9.2), en primera persona. Choca con la regla sistémica 3 cuando la manda el sistema. Propuesta para `06`: "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias." Aquí se nombra el bloque sin cambiar su texto. **Resuelto en `06` v2 §9.2 y en el README v2 (2026-12-02):** la versión corta en lecciones y mensajes automáticos ya va en voz "nosotros" ("escríbele a tu coach y te conectamos con nuestra psicóloga").
+- **`02` S06-L3 y S06-L4:** conviene actualizar el currículo con los nombres "El antojo sube y baja" y "Tu pausa de tres preguntas", y la pregunta 2 "¿Esto es lo que quiero para mí hoy?" (revisión 9b). **Resuelto en currículo v3 (2026-12-02):** ya trae los dos títulos y la pregunta 2.
 - **Termómetro de `07` G.1, nivel 3:** dice "toca comer por reloj" (F.5), que sigue abierto con la nutrióloga. En la lección se dejó "come a tus horas, algo con proteína".
 - **Fechas:** S06-R de la cohorte cero (25-ene-2027) coincide con el S00 de la cohorte de pago.
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas de las cohortes, D5, MH1) están en `09-decisiones-para-carlo.md`.

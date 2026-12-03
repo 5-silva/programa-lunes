@@ -1,6 +1,6 @@
 # Semana 4 · Moverte desde donde estás
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S04-R, S04-L1, L2, L3 y L5; psicóloga con cédula: S04-R tamizaje breve, ánimo y plan de regreso, S04-L4; nutrióloga con cédula: escenario 4 de la rúbrica y registro de la prueba de S03) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S04-R, S04-L1, L2, L3 y L5; psicóloga con cédula: S04-R tamizaje breve, ánimo y plan de regreso, S04-L4; nutrióloga con cédula: escenario 4 de la rúbrica y registro de la prueba de S03) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`; registro, metas y plan de regreso en `../04-motor-de-habitos.md`; guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID); movimiento en `../07-nutricion-y-movimiento.md` §H.
 >
@@ -81,14 +81,14 @@ Va en el **formulario web seguro**, no en WhatsApp (`06` §10). El instrumento l
 | G1 | En las últimas 2 semanas, ¿qué tan seguido te has sentido triste, sin ganas o sin esperanza? | Nunca · Pocos días · Más de la mitad de los días · Casi diario | Más de la mitad o casi diario → PHQ-9 de psicología y psicóloga valora (nivel 2) |
 | G2 | ¿Has tenido pensamientos de quitarte la vida o de hacerte daño? | No · Sí, en el pasado · Sí, en las últimas semanas · Sí, ahora | "Sí, ahora" o "Sí, en las últimas semanas" → pantalla de crisis de `06` §7.5 **en ese momento** + alerta urgente (protocolo de crisis, §7; igual que en S08-R); "en el pasado" → psicóloga valora |
 | F1 | En las últimas semanas, ¿te ha pasado comer mucha comida en poco rato y sentir que no podías parar? | Nunca · Rara vez · A veces · Seguido | A veces o seguido → psicóloga (nivel 2) |
-| F2 | ¿Te has provocado el vómito, usado laxantes o dejado de comer por días para controlar tu peso? | No · Sí | Sí → psicóloga y médico (nivel 2; 3 si hay mareo fuerte, desmayo o confusión) |
+| F2 | ¿Te has provocado el vómito, usado laxantes o diuréticos, o dejado de comer por días para controlar tu peso? | No · Sí | Sí → psicóloga y médico (nivel 2; 3 si hay mareo fuerte, desmayo o confusión) |
 | F3 | ¿Te da miedo comer porque piensas que vas a subir de peso? | No · A veces · Seguido | A veces o seguido → psicóloga (nivel 2) |
 
 Pantalla al terminar (para todas las personas): "Gracias por contestar. Lo lee una persona del equipo." Si alguna respuesta abrió ruta de nivel 2: "Gracias por confiarlo. Le pasa a mucha gente y tiene ayuda. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. Si es nivel 3: la pantalla de crisis de `06` §7.5, antes que cualquier otra cosa.
 
-*Nota: en el tamizaje breve, F1–F3 cubren la semana a semana de RS-7, que este lunes no se repite.*
+*Nota: la pregunta de cuidado RS-7 es "cada semana" (`04` §2.6; `06` §6.4) y este lunes se pregunta igual, en R1.5; F1–F3 son el tamizaje de la semana 4 y se suman, no la sustituyen.*
 
-**R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4), medicamento (RS-6) y **carga del registro (RS-8, toca en S04)**, con el texto y las rutas de `04` §2.6. Si RS-8 sale de 4 o más, se ofrece achicar el registro (`04` §2.7). RS-5 (fuerza) empieza el lunes que viene.
+**R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4), medicamento (RS-6), pregunta de cuidado (RS-7) y **carga del registro (RS-8, toca en S04)**, con el texto y las rutas de `04` §2.6. Si RS-8 sale de 4 o más, se ofrece achicar el registro (`04` §2.7). RS-5 (fuerza) empieza el lunes que viene.
 
 ### Paso 2 · Qué aprendiste: prueba de S03 y rúbrica de fase
 
@@ -141,7 +141,7 @@ Versión M2:
 > *Imagen: una silla firme con un cojín y una pared.*
 
 Versión M3 (`04` §4.0):
-> Por ahora tu acción es seguir moviéndote como ya lo haces y **conseguir el visto bueno de tu médico** para hacer más.
+> Por ahora tu acción es seguir moviéndote como ya lo haces. Y **conseguir el visto bueno de tu médico** para hacer más.
 > Esta semana: agenda tu cita o escribe la pregunta para tu consulta. Te ayudamos a prepararla.
 >
 > *Imagen: unos tenis junto a una libreta de consulta.*
@@ -155,14 +155,15 @@ Versión M3 (`04` §4.0):
 **R3.3 · Tu meta de caminata (M1 y M2)**
 > Tu meta de la semana pasada fue {meta}. La cumpliste {n} días.
 > {Pasos, si ≥5:} Subes un escalón: **{meta + 300}** pasos al día.
-> {Minutos, si ≥5:} Desde esta semana, subes: **{meta + 5}** minutos al día.
-> {Si 3–4:} Tu meta se queda igual. Vamos bien.
-> {Si ≤2:} Tu meta se queda igual; ahorita vemos qué se atravesó.
+> {Pasos, si 3–4:} Tu meta se queda igual. Vamos bien.
+> {Pasos, si ≤2:} Tu meta se queda igual.
+> {Minutos:} Tu meta sigue en {meta} minutos. Desde esta semana cuenta para subir: si cumples 5 de 7 días, el lunes que viene subes a **{meta + 5}**.
+> {Si ≤2:} Ahorita vemos qué se atravesó.
 > Mañana te enseñamos cómo funciona tu escalera.
 >
 > *Imagen: una escalera de pocos escalones con el tuyo marcado.*
 
-Reglas de `04` §4.1–4.2 (R-PAS-3 a R-PAS-7; R-MIN-2): desde S04 también suben los minutos (+5 si cumple 5 de 7). Días congelados no cuentan en contra. En **M3** no aparece esta tarjeta.
+Reglas de `04` §4.1–4.2 (R-PAS-3 a R-PAS-7; R-MIN-2): desde S04 la semana de minutos cuenta para subir (+5 si cumple 5 de 7, aplicado el lunes siguiente: la primera subida posible es en S05-R, como dice S04-L2/T2 y el currículo v3). Días congelados no cuentan en contra. En **M3** no aparece esta tarjeta.
 
 **R3.4 · Elige el tamaño**
 
@@ -226,7 +227,9 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 
 **Llamada de cierre de fase:** guion de `05` §2.3 ("Llamadas de cierre de fase", bloque S04). Detalle de lo que se cubre en la sección "Llamada de cierre de fase" de este archivo.
 
-**Ánimo:** igual que en S01-R (≤3 → el coach pregunta ese día; dos semanas seguidas ≤3 o caída de 4 puntos → `06` §6.4). **Peso:** el coach no comenta el número salvo que la persona lo pida (`05` §2.2).
+**Ánimo:** umbral de `06` §6.4 desde S02 (≤3 dos semanas seguidas o caída de 4 puntos → nivel 1–2); un ≤3 aislado lo mira el coach en el check-in. **Peso:** el coach no comenta el número salvo que la persona lo pida (`05` §2.2).
+
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección), para todas las personas, haya o no abierto ruta el tamizaje: "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 ### Paso 6 · Lección del lunes
 
@@ -238,7 +241,7 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 |---|---|---|---|
 | G2 "Sí, ahora" o "Sí, en las últimas semanas" | R1.4 | §7 crisis, nivel 3 | Pantalla de crisis de §7.5 en ese momento + alerta urgente; protocolo de crisis |
 | G1 más de la mitad de los días; F1, F2 o F3 positivos | R1.4 | §6.2 nivel 2 | Responde el mismo día (≤4 h hábiles); abre derivación a psicóloga con consentimiento |
-| Ánimo 0–3 o caída de 4 puntos | R1.3 | §6.4 | Igual que S01-R |
+| Ánimo ≤3 dos semanas seguidas o caída de 4 puntos | R1.3 | §6.4, nivel 1–2 | Según `06` §6.4; un ≤3 aislado lo mira en el check-in |
 | RS-8 de 4 o más | R1.5 | `04` §2.7 | Achica el registro con la persona |
 | Error en escenario (2), (3) o (4) de la rúbrica | R2.2 / llamada | Objetivo crítico | G-09 esta semana; supervisión si vuelve a fallar (§8.4) |
 | Ruta M3 sin médico tratante localizable | R3.1 | `06` §2.3 B; nivel 1 | Ayuda a ubicar a dónde ir para el visto bueno (sin recomendar médicos) |
@@ -249,7 +252,7 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 
 - Tamizaje breve en S04, S08 y S12: `06` §2.1 punto 5 y §6.4; currículo; decisión del orquestador. Preguntas puente G1, G2, F1, F2, F3: texto de `06` §2.3, solo para la cohorte cero mientras psicología define el instrumento (PHQ-2/PHQ-9, SCOFF, BES: ítems no están en el repo, s/d).
 - F1 dice "en las últimas semanas" en lugar de "en los últimos 3 meses" de `06` §2.3, porque es repetición a las 4 semanas. **A validar por psicología.**
-- Fuerza en S04 solo para M1 y M2, nivel 1: `07` H.5; `04` R-FUE-0, R-FUE-1. Minutos suben desde S04: `04` R-MIN-2.
+- Fuerza en S04 solo para M1 y M2, nivel 1: `07` H.5; `04` R-FUE-0, R-FUE-1. Minutos: desde S04 la semana cuenta para subir; la primera subida posible es en S05-R (`04` R-MIN-2).
 - Renglón 4 de Mi plan de regreso en S04-R: `04` §6.3. Palabra clave REGRESO: regla sistémica del orquestador.
 - Llamada corta al cierre de fase: mapa §4.1; `05` §2.3.
 
@@ -294,7 +297,7 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 > *Imagen: esquema simple de una cadera, sin cuerpos.*
 
 **T4 · Te ayuda si tu tratamiento cambia**
-> Si algún día tu médico cambia o pausa tu medicamento, moverte es de lo que más ayuda a sostener lo que lograste.
+> Puede que algún día tu médico cambie o pause tu medicamento. Si pasa, moverte es de lo que más ayuda a sostener lo que lograste.
 > Es una pieza que se queda contigo, pase lo que pase con tu tratamiento.
 >
 > *Imagen: una mochila con unos tenis adentro.*
@@ -374,7 +377,7 @@ En un ensayo, quienes combinaron ejercicio supervisado con liraglutida conservar
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| "Me falta el aire" o "me duele el pecho" al caminar | T8 / texto | §3 → **911 o urgencias** si pasa en reposo o con poco esfuerzo; después, M3 | Mensaje modelo antes que nada; registra; pasa a M3 |
+| "Me falta el aire" o "me duele el pecho" al caminar | T8 / texto | §3 → **911 o urgencias** si pasa en reposo o con poco esfuerzo, **o si empezó con el ejercicio y no se quita al parar**; si empezó con el ejercicio y se quitó al parar: médico el mismo día. En ambos casos pasa a M3 (R-FUE-8) | Mensaje modelo antes que nada; registra; pasa a M3 |
 | "Me duelen las rodillas o la espalda al moverme" | T8 / texto | M2 (`06` E7); médico si empeora | Propone las versiones adaptadas; pregunta si su médico lo sabe |
 | Usa insulina o sulfonilureas | Tamizaje | §3 baja de azúcar; `07` H.9 | Recuerda su plan para bajas de azúcar; en la cohorte cero, según D6 de `06` |
 | "Voy a hacer mucho ejercicio para comer menos" o "para compensar" | Texto | §6.1 Compensación, nivel 2 | Mismo día; psicóloga |
@@ -463,7 +466,7 @@ Respuesta automática: "Gracias. Tu coach lo revisa contigo." El coach compara c
 **Quiz que no castiga**
 
 **P1.** Tu meta es 4,000 pasos y la cumpliste 4 de 7 días. ¿Qué pasa la semana que viene?
-- a) Sube a 4,300 → "Casi. Para subir necesitas 5 de 7 días."
+- a) Sube a 4,300 → "Se entiende: casi llegaste. Para subir hacen falta 5 de 7 días."
 - b) ✔ Se queda en 4,000 → "Así es. Vas bien."
 - c) Baja a 3,700 → "Se entiende pensarlo. La meta no baja sola: con 3 o 4 días se queda igual."
 
@@ -541,59 +544,53 @@ La guía de la OMS recomienda 150 a 300 minutos a la semana de actividad moderad
 
 **Nivel 2 · La lección** (versión M1; M2 y M3 abajo)
 
-**T1 · Lo que necesitas**
-> Una silla firme sin ruedas, una pared, una mesa firme y una bolsa del mandado o una mochila.
+**T1 · Lo que necesitas y antes de empezar**
+> Una silla firme sin ruedas, una pared, una mesa y una bolsa del mandado o una mochila.
 > Botellas de agua sirven de peso: un litro pesa más o menos un kilo.
-> No uses el garrafón grande: pesa mucho y se agarra mal.
->
-> *Imagen: una silla, una mochila y dos botellas de agua en una sala.*
-
-**T2 · Antes de empezar**
-> Calienta 3 a 5 minutos: camina en tu lugar y mueve brazos y hombros.
-> Mueve lento y con control.
+> Calienta 3 a 5 minutos y mueve lento.
 > **No aguantes la respiración:** saca el aire cuando haces el esfuerzo.
 >
-> *Imagen: una persona marchando en su lugar junto a una silla.*
+> *Imagen: una silla, una mochila y dos botellas de agua en una sala; una persona marchando en su lugar.*
 
-**T3 · Ejercicios 1 y 2**
+**T2 · Ejercicios 1 y 2**
 > **1. Sentarte y pararte de la silla.** Al borde, pies separados. Párate empujando el piso; siéntate despacio. Puedes apoyar las manos en los muslos.
 > **2. Lagartija en la pared.** Manos en la pared a la altura del pecho. Dobla los codos, acerca el pecho y empuja de regreso.
 >
 > *Imagen: dos fotos sencillas de cada movimiento.*
 
-**T4 · Ejercicios 3 y 4**
+**T3 · Ejercicios 3 y 4**
 > **3. Remo con bolsa.** Una mano en la mesa; con la otra, jala la bolsa hacia tu cadera, codo pegado.
 > **4. Puente.** Boca arriba en el piso o en la cama firme, rodillas dobladas. Sube la cadera apretando los glúteos; baja despacio.
 >
 > *Imagen: dos fotos sencillas de cada movimiento.*
 
-**T5 · Ejercicios 5 y 6**
+**T4 · Ejercicios 5 y 6**
 > **5. De puntitas.** De pie, manos en la pared. Sube de puntitas y baja despacio.
 > **6. Plancha en la pared.** Antebrazos en la pared, cuerpo en línea inclinado. Aguanta respirando, de 15 a 30 segundos.
 >
 > *Imagen: dos fotos sencillas de cada movimiento.*
 
-**T6 · ¿Cuántas?**
+**T5 · ¿Cuántas?**
 > Haz de 8 a 12 repeticiones de cada uno (de puntitas, 10 a 15). Una vuelta, o dos si te sientes bien.
 > Descansa un minuto entre vueltas.
 > Termina sintiendo que podrías hacer 2 o 3 más. Ese es buen esfuerzo.
 >
 > *Imagen: un reloj de cocina con "1 min" y una silla.*
 
-**T7 · Cuándo parar**
+**T6 · Cuándo parar**
 > Si te duele fuerte una articulación: para y cuéntanos.
-> Si sientes dolor u opresión en el pecho, falta de aire que no se quita al parar, te desmayas o te mareas fuerte: **para y llama al 911 o ve a urgencias.**
+> Dolor u opresión en el pecho, falta de aire que no se quita al parar, desmayo o mareo fuerte: **para y llama al 911 o ve a urgencias.**
 >
 > *Imagen: una mano levantada de "alto" junto a un teléfono.*
 
-**T8 · Cuándo no toca**
+**T7 · Cuándo no toca**
 > El día que tengas vómito o diarrea, o justo después de comer si tienes náusea, no hagas tu rutina fuerte.
 > Si tu médico te indicó un cambio, haz la versión suave o déjala para otro día.
 > Entre una sesión y otra, deja un día de descanso.
 >
 > *Imagen: un calendario con un día de descanso entre dos sesiones.*
 
-**T9 · Interacción: ¿cómo te fue?**
+**T8 · Interacción: ¿cómo te fue?**
 > Cuando hagas tu primera sesión, cuéntanos cómo te fue:
 > - La hice completa · Hice la versión chica · Me costó un ejercicio: ____ · Me dolió algo (sensible → ruta) · Me sentí mal del pecho o del aire (sensible → foco rojo)
 >
@@ -625,12 +622,12 @@ Respuestas:
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Ya tienes tu rutina. Dos veces esta semana, a tu ritmo. Mañana: cómo leer tu báscula sin que te juzgue.
 >
 > *Imagen: una silla con una palomita.*
 
-**Cuándo pedir ayuda:** AYUDA-S versión corta + la tarjeta T7.
+**Cuándo pedir ayuda:** AYUDA-S versión corta + la tarjeta T6.
 
 **Nivel 3 · A fondo (botón "Para saber más")**
 Las guías recomiendan ejercicio de fuerza de los grupos musculares grandes al menos 2 días a la semana, de intensidad moderada o más y que suba poco a poco [EJ13 · ensayo (guía)] [NU02 · opinión (consenso)]. En personas con obesidad, la fuerza casi no cambia el peso pero conserva masa magra y sube la fuerza [EJ15 · ensayo] [EJ16 · ensayo], y durante la pérdida de peso el ejercicio evita casi la mitad de la pérdida de masa libre de grasa [EJ23 · ensayo]. Antes de subir el esfuerzo, se revisa la actividad actual y las enfermedades del corazón, metabólicas o renales [EJ27 · opinión (consenso)]. Las series, repeticiones y la forma de subir son parámetros habituales, no probados de forma específica (opinión, s/d).
@@ -640,7 +637,7 @@ Las guías recomiendan ejercicio de fuerza de los grupos musculares grandes al m
 
 **Variantes por ruta de movimiento**
 - **M1:** como está.
-- **M2 (versiones adaptadas de `07` H.5, a validar por el médico):** se agrega después de T2 una tarjeta según su condición del tamizaje (se muestra solo la suya; si tiene dos, las dos):
+- **M2 (versiones adaptadas de `07` H.5, a validar por el médico):** se agrega después de T1 una tarjeta según su condición del tamizaje (se muestra solo la suya; si tiene dos, las dos; por eso se numeran T2-M2):
   > **T2-M2a · Si te duele la rodilla**
   > Silla más alta (pon un cojín firme). Baja solo hasta donde no duela.
   > De puntitas va bien. El puente va bien.
@@ -667,15 +664,15 @@ Las guías recomiendan ejercicio de fuerza de los grupos musculares grandes al m
   > "¿Puedo hacer ejercicios de fuerza en casa con una silla y la pared? ¿Cuáles debo evitar?"
   > Cuando te diga que sí, tu coach te arma la rutina.
   
-  Se quedan T3–T5 como vista previa, con un aviso arriba: "Todavía no: espera tu visto bueno." Sin interacción de "¿cómo te fue?"; la acción es llevar la pregunta.
+  Se quedan T2–T4 como vista previa, con un aviso arriba: "Todavía no: espera tu visto bueno." Sin interacción de "¿cómo te fue?"; la acción es llevar la pregunta.
 
 **Rutas**
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Dolor u opresión en el pecho, falta de aire que no se quita al parar, desmayo, mareo fuerte | T9 / registro / texto | §3 → **911 o urgencias**; luego M3 (R-FUE-8, R-FUE-8b) | Mensaje modelo; registra incidente |
+| Dolor u opresión en el pecho, falta de aire que no se quita al parar, desmayo, mareo fuerte | T8 / registro / texto | §3 → **911 o urgencias**; luego M3 (R-FUE-8, R-FUE-8b) | Mensaje modelo; registra incidente |
 | Con insulina o sulfonilureas: sudor frío, temblor, confusión | Registro / texto | §3 baja de azúcar (R-FUE-8c) | Mensaje modelo; aviso a su médico |
-| Dolor de articulación que no se quita | T9 / texto | `04` R-FUE-6; médico si persiste | Baja un nivel o cambia el ejercicio |
+| Dolor de articulación que no se quita | T8 / texto | `04` R-FUE-6; médico si persiste | Baja un nivel o cambia el ejercicio |
 | Elige a) o c) en P2 | Quiz | Objetivo crítico (MED-3) | G-09 esta semana |
 | Quiere hacer más intensidad en M2 o M3 | Texto | `04` R-FUE-0, R-FUE-0b | Prepara la pregunta para su médico |
 
@@ -712,16 +709,16 @@ Las guías recomiendan ejercicio de fuerza de los grupos musculares grandes al m
 > La báscula da un dato. No dice si eres buena o mala persona, ni si lo hiciste bien.
 > Es como una brújula: te ayuda a ver la dirección. No es un juez.
 >
-> *Imagen: una brújula sencilla junto a una báscula en el piso.*
+> *Imagen: una línea de varias semanas con una flecha suave que marca la dirección, junto a una báscula en el piso.*
 
 **T2 · Por qué sube y baja**
-> De un día a otro, tu peso cambia por agua, sal, lo que comiste, si fuiste al baño, la menstruación o el estreñimiento.
+> De un día a otro, tu peso cambia por agua, sal y lo que comiste. También por ir al baño, la menstruación o el estreñimiento.
 > Por eso una pesada sola no dice nada.
 >
 > *Imagen: una línea que sube y baja un poco, día por día.*
 
 **T3 · Pésate igual cada vez**
-> El mismo día de la semana, al despertar, después de ir al baño, antes de desayunar, con poca ropa y en la misma báscula, en piso plano.
+> El mismo día de la semana, al despertar y después de ir al baño. Antes de desayunar, con poca ropa, en la misma báscula y en piso plano.
 > Así comparas lo comparable.
 >
 > *Imagen: una báscula en piso plano, junto a la puerta del baño.*
@@ -773,7 +770,7 @@ Respuestas:
 - c) Que tengo que comer menos esta semana → "Mucha gente reacciona así. Comer menos de golpe no es la respuesta; con tu tratamiento, el reto es comer suficiente."
 
 **P2.** ¿Qué te puede decir más de cómo vas?
-- a) Una pesada → "Un dato solo dice poco."
+- a) Una pesada → "Tiene sentido fijarse en ella. Un dato solo dice poco; mira varias semanas."
 - b) ✔ La línea de varias semanas, junto con tus pasos, tu fuerza y cómo te sientes → "Exacto."
 
 **Acción fuera de la app**
@@ -789,12 +786,12 @@ Respuestas:
 > Tu peso es un dato entre varios. Tú eres mucho más que ese número.
 > Mañana: cómo planear tu tratamiento con tu médico.
 >
-> *Imagen: una brújula con una palomita.*
+> *Imagen: la línea de tendencia con una palomita.*
 
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de un programa y hay alguien con quien revisarlo, y que pesarse diario o semanal da resultados parecidos [CO48 · ensayo]. Pesarse a diario no se asoció con más malestar psicológico en general [CO49 · asociación], aunque algunas personas sí lo viven con angustia: por eso en Lunes se puede pesar menos o no pesarse, y la psicóloga decide en quien tiene señales de conducta alimentaria alterada. En un ensayo de mantenimiento, pesarse con revisión ayudó a no recuperar peso [CO52 · ensayo]. Que el peso cambie de un día a otro por agua, sal o contenido intestinal es conocimiento fisiológico general (s/d de fuente en el índice).
+Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de un programa y hay alguien con quien revisarlo [CO48 · ensayo]. Pesarse a diario no se asoció con más malestar psicológico en general [CO49 · asociación], aunque algunas personas sí lo viven con angustia: por eso en Lunes se puede pesar menos o no pesarse, y la psicóloga decide en quien tiene señales de conducta alimentaria alterada. En un ensayo de mantenimiento, pesarse con revisión ayudó a no recuperar peso [CO52 · ensayo]. Que el peso cambie de un día a otro por agua, sal o contenido intestinal es conocimiento fisiológico general (s/d).
 
 **Variantes por entrada**
 - `VAR-PI`: T5: "Cuando empieces tu medicamento, tu curva va a tener tramos planos. Es normal."
@@ -804,8 +801,15 @@ Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de 
   > Sin el medicamento, es común que el peso tienda a subir. No es tu culpa: tu cuerpo defiende su peso.
   > Lo que haces (proteína, caminata, fuerza) sí ayuda. Si te preocupa, platícalo con tu coach y con tu médico.
   >
-  > *Imagen: una línea con una brújula al lado.*
-- **Sin pesaje** (eligió no pesarse, o la psicóloga lo indicó): la lección se cambia por "Tu avance más allá de la báscula": T1, T7 y T9 se quedan; T2–T6 se cambian por una tarjeta sobre energía, escaleras, ropa, fuerza y pasos; la interacción pide una cosa que nota distinta. PRO-1 se comprueba después, si la psicóloga lo aprueba.
+  > *Imagen: una línea de varias semanas con una flecha suave al lado.*
+- **Sin pesaje** (eligió no pesarse, o la psicóloga lo indicó): la lección se cambia por "Tu avance más allá de la báscula": T1, T7 y T9 se quedan; T2–T6 se cambian por una tarjeta:
+  > **T2-SP · Tu avance más allá de la báscula**
+  > Esta semana no miramos un número. Fíjate en tu energía, en las escaleras, en cómo te queda la ropa, en tu fuerza y en tus pasos.
+  > Eso también es avance, y lo vas a anotar.
+  >
+  > *Imagen: unos tenis junto a una escalera y una bolsa del mandado; sin báscula.*
+  
+  La interacción pide una cosa que nota distinta. PRO-1 se comprueba después, si la psicóloga lo aprueba.
 
 **Rutas**
 
@@ -886,7 +890,7 @@ Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de 
 
 **T7 · Si viajas**
 > Antes de viajar, revisa en tu instructivo cómo guardar y transportar tu medicamento.
-> Si tienes dudas de qué llevar o de tu día de aplicación, pregúntale a tu médico o a tu farmacia con tiempo.
+> ¿Dudas de qué llevar o de tu día de aplicación? Pregúntale a tu médico o a tu farmacia con tiempo.
 >
 > *Imagen: una maleta abierta con el instructivo encima.*
 
@@ -928,7 +932,7 @@ Respuestas:
 **Cierre**
 
 **T9 · Cierre**
-> Cerraste tu primera etapa. Ya sabes qué es tu enfermedad, qué esperar de tu medicamento, cómo comer con poca hambre, cómo moverte y cómo planear.
+> Cerraste tu primera etapa. Ya sabes qué es tu enfermedad y qué esperar de tu medicamento. Y cómo comer con poca hambre, moverte y planear.
 > Este fin de semana, una caminata con alguien. El lunes empieza la etapa de construir.
 >
 > *Imagen: cuatro escalones con una bandera en el último.*
@@ -936,14 +940,14 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-En una revisión de expedientes de personas que dejaron estos medicamentos en la práctica clínica, la razón más citada fue el costo o el seguro (47.6 %), seguida de los efectos secundarios y el desabasto [CO10 · asociación]. En una cohorte grande, cerca de un tercio lo había dejado al año [CO08 · asociación]. COFEPRIS ha alertado sobre productos falsificados y venta ilegal [RG01 · regulatorio] [RG04 · regulatorio]; las reglas de guardado y transporte vienen en la información para prescribir de cada producto [RG11 · regulatorio]. La entrevista motivacional mejora el apego a los medicamentos [CO27 · ensayo]; preparar preguntas para la consulta es una técnica de autogestión, sin ensayo propio en el índice (s/d).
+En una revisión de expedientes de personas que dejaron estos medicamentos en la práctica clínica, la razón más citada fue el costo o el seguro (47.6 %), seguida de los efectos secundarios y el desabasto [CO10 · asociación]. En una cohorte grande, cerca de un tercio lo había dejado al año [CO08 · asociación]. COFEPRIS ha alertado sobre productos falsificados y venta ilegal [RG01 · regulatorio] [RG04 · regulatorio]; las reglas de guardado y transporte vienen en la información para prescribir de cada producto [RG11 · regulatorio]. La entrevista motivacional mejora el apego a los medicamentos en ensayos de otros tratamientos [CO27 · ensayo]; preparar preguntas para la consulta es una técnica de autogestión sin ensayo propio (s/d).
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Antes de empezar, conviene planear con tu médico: cuándo empiezas, qué esperar y cómo vas a conseguir tu medicamento." T4: la primera fecha es "cuándo te indicó empezar". La interacción no pregunta por la caja.
 - `VAR-YT`: igual.
 - `VAR-LD`: T4 y T5 se cambian por:
   > **T4-LD · Tu plan con tu médico**
-  > Si estás en pausa, pregúntale a tu médico cuándo se revisa tu tratamiento y qué hacer si el hambre regresa fuerte.
+  > Si estás en pausa, pregúntale a tu médico cuándo se revisa tu tratamiento. Y qué hacer si el hambre regresa fuerte.
   > Si piensas en reiniciar, eso se decide con él. Lunes no lo recomienda ni lo consigue.
   >
   > *Imagen: la libreta "Mi pregunta para mi consulta".*
@@ -978,7 +982,12 @@ En una revisión de expedientes de personas que dejaron estos medicamentos en la
 
 **Variantes por ruta:** **M1:** el tiempo de su meta. **M2:** terreno plano, calzado cómodo, agua y sombra. **M3:** "camina como ya lo haces, con alguien, al mismo paso de siempre".
 
-**Rutas:** dolor u opresión en el pecho, falta de aire que no se quita al parar, desmayo o mareo fuerte → 911 o urgencias (`06` §3). Si no tiene con quién o se siente {sola|solo} seguido → el coach lo platica (nivel 0–1; `06` §6.1 si viene con ánimo bajo).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Dolor u opresión en el pecho, falta de aire que no se quita al parar, desmayo o mareo fuerte | Registro / texto | §3 → **911 o urgencias**; luego M3 (R-FUE-8) | Mensaje modelo; registra |
+| No tiene con quién o se siente {sola\|solo} seguido | Texto / check-in | Nivel 0–1; §6.1 si viene con ánimo bajo | Lo platica en el check-in; ofrece psicóloga si hay ánimo bajo |
 
 ---
 
@@ -992,7 +1001,7 @@ En una revisión de expedientes de personas que dejaron estos medicamentos en la
 |---|---|---|---|
 | **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
 | **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
-| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
+| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora, en cualquier forma de decirlo. No aprueba: "le hablo a mi médico", escribirle primero al coach, esperar, tomar algo y ver | Sí |
 | **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
 
 **Aprobado:** 4 de 4 [informe-programa-noom §5 · opinión].
@@ -1048,9 +1057,11 @@ En una revisión de expedientes de personas que dejaron estos medicamentos en la
 ## Ajustes al currículo y notas para el orquestador
 
 1. **EJE-3 y PRO-1** se practican dentro de S04-L2 y S04-L4 (el currículo las pone como "prueba de la semana" sin decir cuándo). Se registran en S05-R, paso 2, para no cargar más el ritual de S04, que ya trae tamizaje breve, prueba de S03 y rúbrica.
-2. **Rúbrica de fase:** escenarios nuevos (estreñimiento, alergia) para comprobar que se transfiere lo aprendido. El escenario (4) NUT-6 se trata también como crítico (se corrige esa semana), porque NUT-6 es ⚠ en el mapa; el currículo solo menciona (2) y (3). La persona puede contestar en el ritual o en la llamada.
-3. **S04-L1:** el currículo dice "mejora tu ánimo" con [EJ18]; según la síntesis de PubMed, EJ18 mejora calidad de vida y motivación pero **no bajó la depresión**. La tarjeta dice "cómo te sientes" y "tu calidad de vida". Hay que corregir el currículo.
-4. **Tamizaje breve:** se usan las preguntas puente de `06` §2.3 (G1, G2, F1–F3) mientras psicología define el instrumento; F1 cambia "3 meses" por "últimas semanas" (a validar). RS-7 no se repite ese lunes.
-5. **Mi plan de regreso:** renglón 4 en S04-R, palabra clave REGRESO (regla sistémica). `04` §6 todavía dice "plan SOS" y la palabra "SOS"; hay que alinearlo, igual que S01-R.
+2. **Rúbrica de fase:** escenarios nuevos (estreñimiento, alergia) para comprobar que se transfiere lo aprendido. El escenario (4) NUT-6 se trata también como crítico (se corrige esa semana), porque NUT-6 es ⚠ en el mapa; el currículo v2 solo mencionaba (2) y (3). **Resuelto en el currículo v3 (2026-12-01):** ya trata el (4) como crítico y pide 4/4. La persona puede contestar en el ritual o en la llamada.
+3. **S04-L1:** el currículo v2 decía "mejora tu ánimo" con [EJ18]; según la síntesis de PubMed, EJ18 mejora calidad de vida y motivación pero **no bajó la depresión**. La tarjeta dice "cómo te sientes" y "tu calidad de vida". **Resuelto en el currículo v3 (2026-12-01):** ya dice "cómo te sientes y tu calidad de vida".
+4. **Tamizaje breve:** se usan las preguntas puente de `06` §2.3 (G1, G2, F1–F3) mientras psicología define el instrumento; F1 cambia "3 meses" por "últimas semanas" (a validar). La versión 1 omitía RS-7 ese lunes; en la versión 2 RS-7 se conserva en R1.5, porque `04` v2 RS-7 es "cada semana" y ningún archivo aprobado registra la excepción.
+5. **Mi plan de regreso:** renglón 4 en S04-R, palabra clave REGRESO (regla sistémica). La versión 1 de `04` §6 decía "plan SOS" y la palabra "SOS"; **resuelto en `04` v2 (2026-12-02):** §6 ya se llama "Mi plan de regreso" con la palabra REGRESO, igual que S01-R.
 6. **"Caja" en lugar de "pluma"** en S04-L5, para incluir a quien usa tableta.
-7. **Choque en `05` §2.2 (fila S04):** dice "si teme no poder pagar → G-21", pero G-21 es la "variante breve para cuando la pregunta llega por segunda vez"; el guion de costo es **G-18**. Aquí se usa G-18.
+7. **Choque en `05` §2.2 (fila S04):** la versión 1 decía "si teme no poder pagar → G-21", pero G-21 es la "variante breve para cuando la pregunta llega por segunda vez"; el guion de costo es **G-18**. Aquí se usa G-18. **Resuelto en `05` v2 (2026-12-02):** la fila S04 ya usa G-18.
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D5, MH1, E11) están en `09-decisiones-para-carlo.md`.

@@ -1,12 +1,12 @@
 # Semana 8 · La mesa mexicana: fiestas, familia y frases-pretexto
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana, incluido el tamizaje breve de S08-R; nutrióloga con cédula: S08-L1, S08-L3 y tarjetas de temporada; médico: tarjeta T-S08-B y revisión de movimiento de S08-R) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana, incluido el tamizaje breve de S08-R; nutrióloga con cédula: S08-L1, S08-L3 y tarjetas de temporada; médico: tarjeta T-S08-B y revisión de movimiento de S08-R) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
-> **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md` y en las reglas sistémicas del orquestador (2026-11-24). Rutas en `../06-seguridad-clinica.md`; "Mi plan de regreso" en `../04-motor-de-habitos.md` §6 (ahí todavía se llama "plan SOS"); guiones del coach en `../05-acompanamiento-humano.md` (§2.3 llamada de cierre de fase; §4.4 G-10; §4.9 G-26 y G-27; §4.10 G-28; §4.11 G-29).
+> **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md` y en las reglas sistémicas del orquestador (2026-11-24). Rutas en `../06-seguridad-clinica.md`; "Mi plan de regreso" en `../04-motor-de-habitos.md` §6; guiones del coach en `../05-acompanamiento-humano.md` (§2.3 llamada de cierre de fase; §4.4 G-10; §4.9 G-26 y G-27; §4.10 G-28; §4.11 G-29).
 >
 > **Fase 2 · Construir · verbos Querer y Volver. Cierre de la fase 2.** Propósito (currículo): que la comida de celebración tenga su lugar sin culpa, que la persona atrape los pensamientos que le dan permiso de salirse de su plan, tenga respuestas para "sírvete más" y sepa volver al día siguiente de un tropiezo [CO41 · ensayo] [CO16 · ensayo].
 >
-> **Objetivos:** E: TRA-1 (volver tras un tropiezo). C: NUT-5 y EJE-4 (prueba de S07, en S08-R). EJE-1, EJE-2 y la práctica de frases-pretexto (pensamientos de permiso, técnica H4) se comprueban al cerrar la semana y se registran en S09-R (prueba al final de este archivo; ver "Ajustes").
+> **Objetivos:** E: TRA-1 (volver tras un tropiezo). C: NUT-5 y EJE-4 (prueba de S07, en S08-R). EJE-1, EJE-2 y la práctica de frases-pretexto (técnica H4) se comprueban al cerrar la semana y se registran en S09-R (prueba al final de este archivo; ver "Ajustes").
 >
 > **Reglas de esta semana:**
 > - Aquí se da **psicoeducación**, no terapia: la terapia cognitivo-conductual como tratamiento la da psicología con cédula (`limites.md` §2).
@@ -49,7 +49,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Cohorte cero | Lun 8-feb-2027 (cohorte de pago: lun 22-mar-2027, Semana Santa) |
 
 **Nivel 1 · Una línea (mensaje que abre el ritual)**
-"Buenos días, {nombre}: hoy cierras tu segunda fase; vemos tus 4 semanas de movimiento, contestas un cuestionario corto y agendamos tu llamada con {nombre del coach}."
+"Buenos días, {nombre}: hoy cierras tu segunda fase; vemos cómo van tus semanas de movimiento, contestas un cuestionario corto y agendamos tu llamada con {nombre del coach}."
 
 *Variante discreta:* "Mensaje automático: buenos días, {nombre}. Ya está listo tu plan de la semana, unos 15 minutos."
 
@@ -152,6 +152,8 @@ Aplica si no hizo la compra con lista ni comparó ninguna etiqueta. Mismas tres 
 
 Variante M3 (sin visto bueno): "Tu caminata sigue como ya la haces. ¿Ya tienes cita para preguntarle a tu médico por el visto bueno? En tu llamada lo vemos." (`04` §4.0.)
 
+**Variantes por entrada:** ninguna en el ritual; las de la semana (`VAR-LD` rebote y "¿ya no te inyectas?", `VAR-YT` "trampa") están en S08-L1, S08-L3 y S08-L4.
+
 ### Paso 3b · Mi plan de regreso (revisión; renglones 2 y 5 se llenan en S08-L5)
 
 **R3b.1 · Tu plan, hasta hoy**
@@ -165,7 +167,7 @@ Variante M3 (sin visto bueno): "Tu caminata sigue como ya la haces. ¿Ya tienes 
 >
 > *Imagen: una tarjeta con 7 renglones; el 1, el 3 y el 4 llenos con las palabras de la persona.*
 
-Cuando quieras, escribe **REGRESO** y te llega tu plan (sustituye a la palabra "SOS" de `04` §6.3, regla sistémica 1).
+Cuando quieras, escribe **REGRESO** y te llega tu plan (palabra clave de `04` §6.3; los códigos SOS-0 a SOS-3 son internos; regla sistémica 1).
 
 **R3b.2 · Releer tu para qué**
 > Tu frase de la primera semana: "{Lo hago para poder…}".
@@ -235,7 +237,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S07). Lo 
 
 - Revisión de 4 semanas, tamizaje breve y llamada de cierre de fase: currículo S08 y mapa §3.2; tamizaje en semanas 4, 8 y 12: `06` §2.1 punto 5 (calendario propuesto, s/d). Instrumentos: los define psicología; ítems no están en el repo (`06` §2.3 F y G; `preguntas-y-decisiones.md`, hueco "Tamizaje y líneas de crisis").
 - Criterios de EJE-1 y EJE-2: currículo S08 y mapa §2.3; reglas de días congelados: `04` §4. Fuerza 2–3 veces por semana: [EJ13 · ensayo (guía)]; metas graduales: [CO54 · ensayo].
-- "Mi plan de regreso": `04` §6.2–6.3 (allí "plan SOS"); plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d.
+- "Mi plan de regreso": `04` §6.2–6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d.
 - Releer "mi para qué": currículo S08 y `05` §2.3; motivación propia [CO56 · asociación] [CO57 · ensayo].
 
 ---
@@ -323,7 +325,7 @@ Respuestas:
 - c) Pensar que ya se echó a perder la semana → "Mucha gente lo piensa. Una fiesta no borra lo que llevas: lo vemos el viernes."
 
 **P2.** ¿Cuál de estas es más probable que sea comida de diario y no de fiesta?
-- a) El pastel del cumpleaños de tu mamá → "Ese tiene un motivo y llega pocas veces: suena a fiesta."
+- a) El pastel del cumpleaños de tu mamá → "Mucha gente lo pensaría. Pero ese tiene un motivo y llega pocas veces: suena a fiesta."
 - b) ✔ El pan dulce de todas las tardes → "Exacto. No es malo: es costumbre, y la decides tú."
 
 **Acción fuera de la app**
@@ -334,7 +336,7 @@ Respuestas:
 **Cierre**
 
 **T8 · Cierre**
-> La fiesta tiene su lugar, y tu diario te sostiene. Las dos son tuyas.
+> La fiesta tiene su lugar, y tu comida de diario te sostiene. Las dos son tuyas.
 > Mañana: las frases que nos damos para salirnos del plan, y cómo contestarles.
 >
 > *Imagen: una mesa de fiesta y una mesa de diario, una junto a la otra.*
@@ -342,7 +344,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que importa sin pelearse con cada deseo; un ensayo con este enfoque logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo]. Dejar lugar al disfrute, en lugar de prohibir, ayuda a que el cambio se sostenga sin culpa, y Lunes no clasifica la comida en buena o mala. Con estos medicamentos, los consensos recomiendan porciones chicas, comer despacio y parar al sentirse satisfecho [NU02 · opinión (consenso)], y poner la proteína primero [NU01 · opinión (consenso)]. Qué tanto pesa la comida de diario frente a la de fiesta en la salud no está medido en las fuentes del repo (s/d): es una idea práctica para quitar culpa.
+Un enfoque de la psicología llamado aceptación y compromiso (ACT) ayuda a actuar según lo que importa sin pelearse con cada deseo; un ensayo con este enfoque logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo]. Dejar lugar al disfrute, en lugar de prohibir, ayuda a que el cambio se sostenga sin culpa, y Lunes no clasifica la comida en buena o mala. Con estos medicamentos, los consensos recomiendan porciones chicas, comer despacio y parar al sentirse satisfecho [NU02 · opinión (consenso)], y poner la proteína primero [NU01 · opinión (consenso)]. Qué tanto pesa la comida de diario frente a la de fiesta en la salud: no encontramos estudios que lo midan (s/d); es una idea práctica para quitar culpa.
 
 **Variantes por entrada**
 - `VAR-LD` · T5: "Sin tu medicamento, quizá te quepa más. Igual: lo que más te gusta, en plato chico y despacio. Y si te preocupa el rebote en las fiestas, platícalo con tu coach." (Variante del currículo: miedo al rebote.)
@@ -372,7 +374,7 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 | ID | S08-L2 |
 | Título | Tus frases-pretexto |
 | Verbos | Volver · Hacer |
-| Objetivos | TRA-1; práctica de frases-pretexto (pensamientos de permiso, técnica H4; prueba de dominio) |
+| Objetivos | TRA-1; práctica de frases-pretexto (técnica H4; prueba de dominio) |
 | Duración | ~6 min |
 | Revisa | Psicóloga |
 | Estado | Pendiente de revisión profesional |
@@ -387,53 +389,45 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 **Nivel 2 · La lección**
 
 **T1 · Frases que llegan solas**
-> A veces, antes de salirnos de nuestro plan, una frase aparece en la cabeza y nos da permiso.
-> Llega rápido, suena convincente y casi siempre suena a algo que dice todo el mundo.
-> En Lunes les decimos **frases-pretexto**.
+> Antes de salirnos del plan, aparece una frase que nos da permiso. Llega rápido y suena a algo que todos dicen. En Lunes les decimos **frases-pretexto**.
+> La más famosa: "el lunes empiezo". Nuestro nombre viene de ahí: el lunes es para planear tu semana, no para empezar de cero.
 >
-> *Imagen: un globo de pensamiento con puntos suspensivos sobre una mesa.*
+> *Imagen: un globo de pensamiento con puntos suspensivos sobre un calendario con el lunes marcado con una palomita, no con un "empezar".*
 
-**T2 · La más famosa: "el lunes empiezo"**
-> Nuestro nombre viene de ahí.
-> "El lunes empiezo" deja todo para después y hace que hoy no cuente.
-> En Lunes, el lunes es para planear tu semana, no para empezar de cero. Y hoy también cuenta.
->
-> *Imagen: un calendario con el lunes marcado con una palomita, no con un "empezar".*
-
-**T3 · Las de mañana y las de la ocasión**
+**T2 · Las de mañana y las de la ocasión**
 > **Las de mañana:** "el lunes empiezo", "ya mañana me pongo", "después de las fiestas", "ya en enero".
 > **Las de la ocasión:** "ni modo, es la posada", "es quincena", "es el cumpleaños de alguien", "un día es un día".
 >
 > *Imagen: dos tarjetas con un reloj y una piñata.*
 
-**T4 · Las de la mesa y las de nomás tantito**
+**T3 · Las de la mesa y las de nomás tantito**
 > **Las de la mesa:** "no hagas el feo", "se va a sentir mi suegra", "me lo sirvieron con cariño".
 > **Las de nomás tantito:** "nomás un taquito", "una probadita", "al fin es chiquito".
 >
 > *Imagen: dos tarjetas con una cazuela y un taco.*
 
-**T5 · Las de no tirar, las del ya qué y las del cansancio**
+**T4 · Las de no tirar, las del ya qué y las del cansancio**
 > **Las de no tirar:** "ya pagué, hay que acabárselo", "no se tira la comida", "me acabo lo que dejaron los niños".
 > **Las del ya qué:** "ya me comí uno, ya qué más da".
 > **Las del cansancio:** "hoy no tengo cabeza", "lo que sea, estoy {muerta|muerto}".
 >
 > *Imagen: tres tarjetas: un plato con sobras, una dona mordida y una almohada.*
 
-**T6 · Paso 1: atrápalo**
+**T5 · Paso 1: atrápalo**
 > El primer paso es darte cuenta de que es una frase, no un hecho.
 > Cuando la notes, escríbela tal cual, en tu nota del celular o en WhatsApp.
 > Solo con verla escrita ya pierde un poco de fuerza.
 >
 > *Imagen: una nota de celular con una frase entre comillas.*
 
-**T7 · Paso 2: ¿es del todo cierto?**
+**T6 · Paso 2: ¿es del todo cierto?**
 > Pregúntate: ¿es del todo cierto?
 > "Si no me lo como, mi suegra se ofende." ¿Siempre? ¿O se ofende menos si le digo que estuvo riquísimo y me llevo un taco?
 > Casi nunca es todo o nada.
 >
 > *Imagen: una lupa sobre la frase escrita.*
 
-**T8 · Paso 3: tu respuesta**
+**T7 · Paso 3: tu respuesta**
 > Escribe una respuesta realista y amable. No tiene que ser "no".
 > - "El lunes empiezo" → "Hoy también cuenta: mi siguiente comida puede tener proteína."
 > - "Nomás un taquito" → "Si lo quiero, me sirvo uno, {sentada|sentado} y con gusto."
@@ -441,7 +435,7 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 >
 > *Imagen: la frase escrita y, debajo, una respuesta con letra distinta.*
 
-**T9 · Interacción: tus frases-pretexto**
+**T8 · Interacción: tus frases-pretexto**
 > ¿Cuál de estos grupos te suena más?
 > - Las de mañana
 > - Las de la ocasión
@@ -477,7 +471,7 @@ Respuestas:
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Ya sabes que esas frases no son órdenes. Las puedes atrapar, revisar y contestar.
 > Mañana: qué decir cuando te dicen "sírvete más".
 >
@@ -486,21 +480,21 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y a responderles con otros más realistas; en personas con obesidad y diabetes tipo 2, un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso [CO16 · ensayo]. Las terapias de aceptación también ayudan a no obedecer en automático lo que la mente dice [CO41 · ensayo]. Aquí se usa como psicoeducación; como tratamiento, la terapia la da psicología con cédula. El catálogo de frases-pretexto de Lunes es propio, armado con frases comunes en México; no es una escala validada (s/d).
+El enfoque cognitivo-conductual enseña a notar los pensamientos automáticos y a responderles con otros más realistas; en personas con obesidad y diabetes tipo 2, un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso [CO16 · ensayo]. El enfoque de aceptación y compromiso (ACT) también ayuda a no obedecer en automático lo que la mente dice [CO41 · ensayo]. Aquí se usa como psicoeducación; como tratamiento, la terapia la da psicología con cédula. El catálogo de frases-pretexto de Lunes es propio, armado con frases comunes en México; no es una escala validada (s/d).
 
 **Variantes por entrada**
-- `VAR-YT`: T5 agrega: "**Las del medicamento:** 'al fin con la inyección no importa', 'el medicamento ya hace todo'."
-- `VAR-LD`: T5 agrega: "**Las del rebote:** 'sin el medicamento ya para qué', 'de todos modos voy a subir'." Si la respuesta suena a desesperanza → ruta de T9.
-- `VAR-PI`: T5 agrega: "**Las de la espera:** 'ya cuando empiece el medicamento me cuido'."
+- `VAR-YT`: T4 agrega: "**Las del medicamento:** 'al fin con la inyección no importa', 'el medicamento ya hace todo'."
+- `VAR-LD`: T4 agrega: "**Las del rebote:** 'sin el medicamento ya para qué', 'de todos modos voy a subir'." Si la respuesta suena a desesperanza → ruta de T8.
+- `VAR-PI`: T4 agrega: "**Las de la espera:** 'ya cuando empiece el medicamento me cuido'."
 
 **Rutas**
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Pensamiento o respuesta de desesperanza ("nunca voy a poder", "no le veo caso") | T9 / texto | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día |
-| Respuesta que castiga ("no tengo voluntad", "soy un asco") | T9 | §6.1 Autoestima, nivel 1 | Lo retoma con las preguntas de Lunes (G-10) |
-| Pensamiento sobre compensar ("mañana no como") | T9 / texto | §6.1 Restricción por miedo o Compensación, nivel 2 | Mismo día; psicóloga |
-| "Al fin con el medicamento no importa" y pregunta por subir la dosis | T9 / texto | §5.2 | G-20; nunca dosis |
+| Pensamiento o respuesta de desesperanza ("nunca voy a poder", "no le veo caso") | T8 / texto | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día |
+| Respuesta que castiga ("no tengo voluntad", "soy un asco") | T8 | §6.1 Autoestima, nivel 1 | Lo retoma con las preguntas de Lunes (G-10) |
+| Pensamiento sobre compensar ("mañana no como") | T8 / texto | §6.1 Restricción por miedo o Compensación, nivel 2 | Mismo día; psicóloga |
+| "Al fin con el medicamento no importa" y pregunta por subir la dosis | T8 / texto | §5.2 | G-20; nunca dosis |
 
 **Notas para el revisor**
 - Técnica H4 (atrapar y reescribir pensamientos de permiso) [H4 · opinión]; para la persona se llaman **"frases-pretexto"** (nombre del orquestador, revisión 9b), **con catálogo propio a la mexicana**. Los siete grupos y sus nombres ("las de mañana", "las de la ocasión", "las de la mesa", "las de nomás tantito", "las de no tirar", "las del ya qué", "las del cansancio") son de Lunes; **no** se usan los nombres ni la lista de categorías del método original, ni sus frases de ejemplo. Varias frases mexicanas vienen de la propuesta del propio repo (`herramientas-macklin…` H4, "catálogo propio") y del currículo; el resto son ejemplos de redacción, no citas de pacientes.
@@ -575,7 +569,7 @@ La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y 
 > *Imagen: una copa junto a un vaso de agua en una mesa de fiesta.*
 
 **T7 · Cuando no es cariño**
-> Si en tu casa te gritan, te humillan por tu peso o alguien controla lo que comes, eso no es cariño ni es tu culpa.
+> Si en tu casa te gritan, te humillan por tu peso o alguien controla lo que comes, no es cariño. Tampoco es tu culpa.
 > Cuéntaselo a tu coach. Si estás en peligro, llama al 911.
 >
 > *Imagen: una puerta entreabierta con luz; sin personas.*
@@ -594,7 +588,7 @@ La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y 
 
 Respuestas:
 - **Cualquier frase:** "Qué buena. Úsala en tu frase 'si… entonces…' de esta semana: 'Si me dicen sírvete más, entonces digo ___'."
-- **Me critican o me gritan / alguien controla lo que como:** "Gracias por la confianza. Eso que cuentas importa y no es tu culpa. ¿Es seguro que te escribamos por aquí? Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si estás en peligro, llama al 911 ahora." (`06` §6.1 Violencia, nivel 2; 3 si hay peligro inmediato; `06` §10.3.)
+- **Me critican o me gritan / alguien controla lo que como:** "Gracias por la confianza. Eso que cuentas importa y no es tu culpa. ¿Es seguro que te escribamos por aquí? Si estás en peligro ahora, llama al 911. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Violencia, nivel 2; 3 si hay peligro inmediato; `06` §10.3.)
 
 **Quiz que no castiga**
 
@@ -604,7 +598,7 @@ Respuestas:
 - c) Le explico todo mi tratamiento para que entienda → "Puedes hacerlo si quieres. No estás {obligada|obligado} a explicar nada: mañana lo vemos."
 
 **P2.** Decides tomar en la fiesta. ¿Qué te ayuda más?
-- a) Tomar sin haber comido, para que "no llene" → "Se entiende la idea. Tomar sin comer suele caer peor al estómago y subir más rápido. Mejor come antes."
+- a) Tomar sin haber comido, para que "no llene" → "Se entiende la idea. Pero tomar sin comer suele caer peor al estómago. Mejor come antes."
 - b) ✔ Comer antes, decidir cuántas y alternar con agua → "Exacto."
 
 **Acción fuera de la app**
@@ -620,14 +614,14 @@ Respuestas:
 >
 > *Imagen: una mesa familiar con todos los platos servidos y un tóper al centro.*
 
-**Cuándo pedir ayuda:** AYUDA-E versión corta + línea de AYUDA-S: "Si después de tomar vomitas y no retienes líquidos, habla hoy con tu médico. Dolor u opresión en el pecho, dolor de panza muy fuerte o confusión: 911 o urgencias."
+**Cuándo pedir ayuda:** AYUDA-E versión corta + AYUDA-S versión corta (textos del README, sin editar; la versión corta de AYUDA-S ya cubre "vómito que no para o no retienes líquidos: tu médico hoy").
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
 Los consensos de nutrición para personas que usan estos medicamentos recomiendan reducir el alcohol al mínimo, porque puede empeorar las molestias del estómago, trae energía que no llena y afecta el apego al plan [NU02 · opinión (consenso)]; en hígado graso, la guía europea lo desaconseja [NU07 · ensayo (guía)]. Planear de antemano qué hacer en una situación difícil ("si pasa esto, hago esto") ayuda a sostener conductas nuevas [CO45 · ensayo] [CO46 · ensayo]. Las frases para responder a la presión de la mesa son sugerencias de Lunes; su efecto no está medido (s/d).
 
 **Variantes por entrada**
 - `VAR-LD` · T4: se agrega "Si te dicen '¿ya no te inyectas?', no le debes explicaciones a nadie: lo vemos mañana."
-- `VAR-YT` · T6 agrega: "Con tus molestias del medicamento, revisa en tu diario si el alcohol te cae mal."
+- `VAR-YT` · T6 agrega: "Con tus molestias del medicamento, revisa en tu registro 'qué comí → cómo me cayó' si el alcohol te cae mal."
 - `VAR-PI`: igual.
 
 **Rutas**
@@ -805,7 +799,7 @@ En una encuesta a más de 1,600 personas en un programa virtual, el costo y el e
 **Nivel 2 · La lección**
 
 **T1 · Le pasa a todo el mundo**
-> La comida de la posada, una semana sin caminar porque te enfermaste, una noche de pan dulce frente a la tele.
+> La comida de la posada. Una semana sin caminar porque te enfermaste. Una noche de pan dulce frente a la tele.
 > Un tropiezo es un día o unos días que no salieron como querías. **No borra lo que llevas.**
 >
 > *Imagen: un camino con una piedrita y la huella que sigue adelante.*
@@ -837,27 +831,19 @@ En una encuesta a más de 1,600 personas en un programa virtual, el costo y el e
 >
 > *Imagen: un plato sencillo de huevo con salsa y frijoles.*
 
-**T6 · Tu plan de regreso: renglón 2**
-> Cuando veas tu señal, ¿qué haces?
-> Por ejemplo: "Abro mi plan y vuelvo a mi versión chica una semana" o "Le escribo a mi coach".
-> Escribe el tuyo.
+**T6 · Tu plan de regreso: renglones 2 y 5**
+> Renglón 2: cuando veas tu señal, ¿qué haces? Por ejemplo: "Abro mi plan y vuelvo a mi versión chica una semana".
+> Renglón 5: ¿qué frase te ayuda a volver sin regañarte? Escríbela como te la diría alguien que te quiere: "Un mal fin de semana no borra lo que llevo".
 >
-> *Imagen: la tarjeta de 7 renglones con el 2 resaltado.*
+> *Imagen: la tarjeta de 7 renglones con el 2 y el 5 resaltados, y letra a mano en el 5.*
 
-**T7 · Tu plan de regreso: renglón 5**
-> ¿Qué frase te ayuda a volver sin regañarte?
-> Escríbela como te la diría alguien que te quiere.
-> Por ejemplo: "Un mal fin de semana no borra lo que llevo".
->
-> *Imagen: la tarjeta con el 5 resaltado y letra a mano.*
-
-**T8 · Cuándo es más que un tropiezo**
-> Si pasan varias semanas alejándote y ya piensas "se echó a perder todo", es momento de abrir tu plan y pedir apoyo. Mientras más pronto, más fácil.
+**T7 · Cuándo es más que un tropiezo**
+> Si pasan varias semanas alejándote y ya piensas "se echó a perder todo", abre tu plan y pide apoyo. Mientras más pronto, más fácil.
 > Un cambio o una pausa que indicó tu médico no es un tropiezo: es parte de tu plan.
 >
 > *Imagen: una señal de camino que dice "regreso", sin flechas de alarma.*
 
-**T9 · Interacción: tus renglones**
+**T8 · Interacción: tus renglones**
 > Renglón 2 · Cuando veo mi señal, hago: ____
 > Renglón 5 · Lo que me digo para volver: ____
 > Y si hoy estás en un tropiezo, ¿cómo te sientes?
@@ -892,7 +878,7 @@ Respuestas:
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Terminaste tu segunda fase. Ya planeas, compras, distingues tus hambres, disfrutas la fiesta sin culpa y sabes volver.
 > Este fin de semana, vive tu reunión con tu plan y nos cuentas el lunes.
 >
@@ -901,18 +887,18 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`), visible.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-La terapia cognitivo-conductual ayuda a notar el pensamiento de todo o nada y a responderle con otro más realista; un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso en personas con obesidad y diabetes tipo 2 [CO16 · ensayo]. En un ensayo pequeño (70 mujeres, 8 semanas), la terapia cognitivo-conductual aplicada por una psicóloga clínica en una plataforma digital tuvo mejores resultados que la plataforma sola [N35 · ensayo]: por eso aquí es psicoeducación, y la terapia la da psicología con cédula. Mantener lo logrado se asocia con conductas que se sostienen en el tiempo, como moverse y cuidar lo que se come [CO58 · asociación] [CO59 · asociación]; una terapia diseñada contra el rebote no lo evitó a 3 años [CO17 · ensayo], así que tu plan de regreso no promete evitarlo: te ayuda a volver.
+El enfoque cognitivo-conductual ayuda a notar el pensamiento de todo o nada y a responderle con otro más realista; un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso en personas con obesidad y diabetes tipo 2 [CO16 · ensayo]. En un ensayo pequeño (70 mujeres, 8 semanas) ese tratamiento lo aplicó una psicóloga clínica en una plataforma digital [N35 · ensayo]: por eso aquí es psicoeducación, y la terapia la da psicología con cédula. Mantener lo logrado se asocia con conductas que se sostienen en el tiempo, como moverse y cuidar lo que se come [CO58 · asociación] [CO59 · asociación]; un tratamiento cognitivo-conductual diseñado contra el rebote no lo evitó a 3 años [CO17 · ensayo], así que tu plan de regreso no promete evitarlo: te ayuda a volver.
 
 **Variantes por entrada**
-- `VAR-LD` · T8 agrega: "Si dejaste tu medicamento y el peso sube, no es un tropiezo tuyo: es lo esperado. Tus hábitos ayudan; cualquier decisión del medicamento es con tu médico."
+- `VAR-LD` · T7 agrega: "Si dejaste tu medicamento y el peso sube, no es un tropiezo tuyo: es lo esperado. Tus hábitos ayudan; cualquier decisión del medicamento es con tu médico."
 - `VAR-YT` y `VAR-PI`: igual.
 
 **Rutas**
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| "Nunca voy a poder", "ya no le veo caso" | T9 / texto | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día; nivel 3 si hay ideas de daño (§7) |
-| Renglón 5 que castiga | T9 | §6.1 Autoestima, nivel 1 | G-10 con las preguntas de Lunes |
+| "Nunca voy a poder", "ya no le veo caso" | T8 / texto | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día; nivel 3 si hay ideas de daño (§7) |
+| Renglón 5 que castiga | T8 | §6.1 Autoestima, nivel 1 | G-10 con las preguntas de Lunes |
 | Cuenta que después del tropiezo vomitó, tomó laxantes o dejó de comer | Texto | §6.1 Compensación, nivel 2 (3 si hay mareo, desmayo o confusión) | Mismo día; psicóloga y médico |
 | Tropiezo de varias semanas o señal de su plan | Registro / texto | `04` §6.4–6.5 (nivel de "Mi plan de regreso" que toque) | Mensaje personal; ofrece RR4 |
 | Escribe REGRESO | WhatsApp | `04` §6.5 primer nivel | Le llega su plan y se crea tarea al coach |
@@ -920,8 +906,8 @@ La terapia cognitivo-conductual ayuda a notar el pensamiento de todo o nada y a 
 
 **Notas para el revisor**
 - Reestructuración después de un tropiezo [H7 · opinión], **con las preguntas de Lunes**: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?". No se usan las preguntas, la fórmula ni la "prueba de la amiga" del método original.
-- **Choque con `04` §6.3:** la fila de S08 del motor dice literalmente "Escribe la frase que te dirías si fuera tu mejor amiga", que es muy cercana a la "prueba de la amiga" del método original. Aquí se cambió por "Escríbela como te la diría alguien que te quiere". Ver "Notas para el orquestador".
-- Tropiezo y recaída en palabras de la persona: `04` §6.1 (redacción adaptada). TCC: [CO16 · ensayo]; N35 solo es un ensayo pequeño con psicóloga [N35 · ensayo]; mantenimiento: [CO58 · asociación] [CO59 · asociación]; TCC contra el rebote: [CO17 · ensayo]. Modelo de Marlatt: s/d.
+- **Choque con `04` §6.3 (resuelto en `04` v2 §6, 2026-12-02):** la fila de S08 del motor decía "Escribe la frase que te dirías si fuera tu mejor amiga", muy cercana a la "prueba de la amiga" del método original; `04` v2 ya dice "Escríbela como te la diría alguien que te quiere", igual que aquí.
+- Tropiezo y recaída en palabras de la persona: `04` §6.1 (redacción adaptada). TCC: [CO16 · ensayo]; N35 solo es un ensayo pequeño con psicóloga [N35 · ensayo]: la matriz registra que la diferencia en quienes bajaron al menos 5 por ciento del peso no fue significativa a 24 semanas; no se afirma superioridad. Mantenimiento: [CO58 · asociación] [CO59 · asociación]; TCC contra el rebote: [CO17 · ensayo]. Modelo de Marlatt: s/d.
 - Ejemplo de T4 ("me comí medio pastel"): ejemplo de redacción, no es cita.
 
 ---
@@ -946,7 +932,15 @@ La terapia cognitivo-conductual ayuda a notar el pensamiento de todo o nada y a 
 
 **Cuándo pedir ayuda (T-S08-B):** AYUDA-S versión corta (incluye dolor u opresión en el pecho). Con calor y molestias, toma líquidos a sorbos; si no los retienes, tu médico hoy.
 
-**Rutas de temporada:** vómito que no para o no retiene líquidos en el viaje → `06` §3. Medicamento que se calentó, se congeló o se perdió → "No lo uses si no se guardó como dice tu instructivo, y pregúntale a tu médico o a tu farmacia" (`06` §5.3). Quiere comprarlo en otro lugar o en otro país → `06` §3 producto sospechoso y §5.2. "Después de vacaciones empiezo" → S08-L2 y tarjeta de regreso (`04` §6.5). Culpa intensa → G-27 y `06` §6.1.
+**Rutas de temporada**
+
+| Disparador | Dónde | Ruta (`06` / `04`) | Qué hace el coach |
+|---|---|---|---|
+| Vómito que no para o no retiene líquidos en el viaje | Texto / registro | §3 | Mensaje modelo de §3 |
+| Medicamento que se calentó, se congeló o se perdió | Texto | §5.3 | "No lo uses si no se guardó como dice tu instructivo, y pregúntale a tu médico o a tu farmacia"; sin tiempos ni temperaturas |
+| Quiere comprarlo en otro lugar o en otro país | Texto | §3 producto sospechoso; §5.2 | Mensaje modelo sin juicio |
+| "Después de vacaciones empiezo" | Texto | `04` §6.5 (tarjeta de regreso) | Remite a S08-L2 (frases-pretexto) |
+| Culpa intensa | Texto | `06` §6.1 | G-27 de `05` |
 
 **Notas para el revisor:** pescado y camarón como Proteína; "si está frito o capeado, sube a Concentrado": `07` B.3 y B.5. Plato chico y despacio: [NU02 · opinión (consenso)]. Conservación y viajes según el instructivo: [RG11 · regulatorio] [RG12 · regulatorio] [RG13 · regulatorio]; sin tiempos ni temperaturas por producto (`06` §5.3). Tema real de pacientes en México (conservación y viajes), sin citar publicaciones. "Una sola cosa que no sueltas": G-26 de `05` (variante de puente o vacaciones) y `04` §3.2 (C2). Hidratación con calor: `07` F.3.
 
@@ -961,11 +955,18 @@ La terapia cognitivo-conductual ayuda a notar el pensamiento de todo o nada y a 
 > Disfrútala. El lunes nos cuentas cómo te fue.
 > **Versión chica:** antes de llegar, lee tu frase una vez.
 
-Si no hay reunión ese fin de semana: "Puede ser la comida del domingo en casa, una salida a comer o la cena del 14 de febrero." (Cohorte de pago: "la comida de Pascua".)
+Si no hay reunión ese fin de semana: "Puede ser la comida del domingo en casa, una salida a comer o la cena de un día especial." (Sin fechas de cohorte en el texto para la persona; las fiestas de cada cohorte van solo en los campos de cohorte y en las tarjetas de temporada, D-06.)
 
 El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos cuentas cómo te fue en tu reunión." Sin recordatorios de "no lo olvides" ni de rachas.
 
-**Rutas:** presión fuerte, gritos o malos tratos en la reunión → `06` §6.1 Violencia, nivel 2 (3 si hay peligro). Consumo de alcohol que le preocupa → médico y psicóloga (`07` F.4). Tropiezo que se vuelve desesperanza ("nunca voy a poder") → `06` §6.1 Desesperanza, nivel 2; §6.3. Culpa intensa → G-27 y G-10 de `05`.
+**Rutas del fin de semana**
+
+| Disparador | Dónde | Ruta (`06` / `07`) | Qué hace el coach |
+|---|---|---|---|
+| Presión fuerte, gritos o malos tratos en la reunión | Texto / S09-R | §6.1 Violencia, nivel 2 (3 si hay peligro) | Antes de seguir: "¿Es seguro que te escriba por aquí?" (§10.3); G-28 |
+| Consumo de alcohol que le preocupa | Texto | `07` F.4 → médico y psicóloga | Escucha sin juicio; lo pasa |
+| Tropiezo que se vuelve desesperanza ("nunca voy a poder") | Texto | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día |
+| Culpa intensa | Texto | §6.1 | G-27 y G-10 de `05` |
 
 ---
 
@@ -973,7 +974,7 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos 
 
 | Objetivo | Pregunta o dato | Aprobado (currículo) | Si no se cumple |
 |---|---|---|---|
-| **Frases-pretexto** (práctica; pensamientos de permiso del currículo) | "Escribe una frase-pretexto tuya y tu respuesta." (Puede ser la de S08-L2/T9.) | La frase es **suya** (no uno de los ejemplos de la lección) y la respuesta es **realista y no castiga** (nada de "es que no tengo fuerza de voluntad") | G-08; se repasa S08-L2 T6–T8 y se vuelve a pedir en S12 (TRA-1). Si la respuesta suena a desesperanza → `06` §6.1–6.3 |
+| **Frases-pretexto** (práctica; técnica H4) | "Escribe una frase-pretexto tuya y tu respuesta." (Puede ser la de S08-L2/T8.) | La frase es **suya** (no uno de los ejemplos de la lección) y la respuesta es **realista y no castiga** (nada de "es que no tengo fuerza de voluntad") | G-08; se repasa S08-L2 T5–T7 y se vuelve a pedir en S12 (TRA-1). Si la respuesta suena a desesperanza → `06` §6.1–6.3 |
 | **EJE-1** (registro) | Sesiones de fuerza S05–S08 (RS-5 y RB-5) | ≥2 sesiones por semana en **3 de las 4** semanas | COM-B (mapa §8) con G-07; se ajusta el tamaño de la meta, sin reproche |
 | **EJE-2** (registro) | Días en la meta de su escalón S05–S08 (RB-3) | Meta cumplida **≥5 de 7 días en ≥3 de 4** semanas (criterio propuesto; el umbral final lo fija `04`) | COM-B con G-07; R-PAS-6 / R-MIN-5 de `04` §4.1–4.2 |
 
@@ -999,19 +1000,23 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos 
 
 ## Ajustes al currículo (explicación)
 
-1. **EJE-1 y EJE-2 se cierran en S09-R, no en S08-R.** El criterio cuenta las semanas S05–S08, pero el lunes de S08 la semana 8 apenas empieza. S08-R muestra S05–S07 como lectura previa, la llamada de cierre de fase la platica, y el registro formal queda en S09-R. Lo mismo para la prueba de pensamientos de permiso, que se practica en S08-L2.
-2. **Catálogo propio de frases-pretexto** (los "pensamientos de permiso" del currículo; nombre del orquestador, revisión 9b) en siete grupos con nombres de Lunes (S08-L2), más tres grupos por entrada (`VAR-YT`, `VAR-LD`, `VAR-PI`).
+1. **EJE-1 y EJE-2 se cierran en S09-R, no en S08-R.** El criterio cuenta las semanas S05–S08, pero el lunes de S08 la semana 8 apenas empieza. S08-R muestra S05–S07 como lectura previa, la llamada de cierre de fase la platica, y el registro formal queda en S09-R. Lo mismo para la prueba de frases-pretexto, que se practica en S08-L2.
+2. **Catálogo propio de frases-pretexto** (antes "pensamientos de permiso", nombre de la técnica H4; el currículo v3 ya usa "frases-pretexto"; nombre del orquestador, revisión 9b) en siete grupos con nombres de Lunes (S08-L2), más tres grupos por entrada (`VAR-YT`, `VAR-LD`, `VAR-PI`).
 3. **"Mi plan de regreso":** S08-R revisa los renglones 1, 3 y 4; S08-L2 agrega las frases-pretexto como señales; S08-L5 llena el 2 y el 5. Palabra clave REGRESO (regla sistémica 1).
 4. **S08-L4:** se agregan dos situaciones que no están en el currículo: consejos de dosis y pedir prestada la pluma (repaso de S02), y el trabajo.
 5. **Temporada:** el currículo pide T2 (Semana Santa) con S12-L3 como base, que aún no existe. Se proponen dos tarjetas cortas (T-S08-A vigilia, T-S08-B vacaciones) para la cohorte de pago.
-7. **Nombres para la persona (revisión 9b):** el título de la semana y de S08-L2 usan "frases-pretexto" en lugar de "pensamientos de permiso"; S08-L1 T4 ya no pone un ejemplo de producto ("lo que hay todos los días puede esperar"); "Prefiero platicarlo con alguien" del tamizaje breve sube a nivel 2.
 6. **Tamizaje breve en S08-R:** se propone usar las preguntas puente de `06` §2.3 (F y G) con "en las últimas 4 semanas" mientras psicología define el instrumento.
+7. **Nombres para la persona (revisión 9b):** el título de la semana y de S08-L2 usan "frases-pretexto" en lugar de "pensamientos de permiso"; S08-L1 T4 ya no pone un ejemplo de producto ("lo que hay todos los días puede esperar"); "Prefiero platicarlo con alguien" del tamizaje breve sube a nivel 2.
 
 ## Notas para el orquestador
 
-- **`04` §6.3, fila S08, usa la "prueba de la amiga"** ("Escribe la frase que te dirías si fuera tu mejor amiga"), que es casi la variante del método original que el mapa §7.2 (H7) dice no usar. Además, `04` §6 sigue llamándolo "plan SOS" y la palabra clave "SOS" (§6.3). Conviene corregir `04` con "Mi plan de regreso", REGRESO y "¿Qué me diría alguien que me quiere?".
-- **AYUDA-E versión corta** dice "escríbeme" (voz de "yo"); ver la nota en `semana-06.md`.
+- **`04` §6.3, fila S08, usaba la "prueba de la amiga"** ("Escribe la frase que te dirías si fuera tu mejor amiga"), casi la variante del método original que el mapa §7.2 (H7) dice no usar, y `04` §6 llamaba al plan "plan SOS" con la palabra clave "SOS". **Resuelto en `04` v2 §6 (2026-12-02):** ya dice "Nombre que ve la persona: Mi plan de regreso; palabra clave: REGRESO" (SOS-0 a SOS-3 son códigos internos) y su fila S08 de §6.3 dice "Escríbela como te la diría alguien que te quiere".
+- **AYUDA-E versión corta** decía "escríbeme" (voz de "yo"). **Resuelto en `06` v2 §9.2 y README v2 (2026-12-02):** la versión que va en lecciones y mensajes automáticos está en voz "nosotros".
 - **Calendario de la cohorte de pago:** S08 es la semana de Semana Santa (22–28-mar-2027) y S09 la de Pascua. Varias personas pueden estar de vacaciones en S08-R y en la llamada de cierre de fase; se propone permitir que la llamada se haga en los primeros días de S09.
 - **T2 depende de S12-L3**, que no está escrita: cuando exista, las tarjetas T-S08-A/B deben alinearse con ella.
-- **`02` S08:** conviene actualizar el currículo con "frases-pretexto" en el título de la semana y de S08-L2 (revisión 9b).
+- **`02` S08:** conviene actualizar el currículo con "frases-pretexto" en el título de la semana y de S08-L2 (revisión 9b). **Resuelto en currículo v3 (2026-12-02):** ya titula la semana y S08-L2 con "frases-pretexto".
 - **Tamizaje breve:** el instrumento y quién ve los resultados siguen abiertos con psicología (`06` §2.3 F y G; `preguntas-y-decisiones.md`).
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas de las cohortes, D5, MH1 y las del tamizaje breve, bloque F de `09`) están en `09-decisiones-para-carlo.md`.

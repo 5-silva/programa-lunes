@@ -1,6 +1,6 @@
 # Semana 11 · Tu movimiento y tu comida, a tu manera
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: S11-L4 y L5, y la revisión del plan de cada persona; médico: S11-R plan de fuerza, L1, L2, L3; psicóloga: rutas de L5) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: S11-L4 y L5, y la revisión del plan de cada persona; médico: S11-R plan de fuerza, L1, L2, L3; psicóloga: rutas de L5) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`. Sistema de comida (Plato de 4: Proteína, Fresco, Rendidor, Concentrado) y movimiento en `../07-nutricion-y-movimiento.md`. Guiones del coach en `../05-acompanamiento-humano.md`.
 >
@@ -12,7 +12,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Semana aligerada:** la acción principal es una (el plan de 3 días). El registro detallado de 1 día es opcional.
 >
-> **Cohorte cero:** S11-R y L1 lun 1-mar-2027 · L2 mar 2 · L3 mié 3 · L4 jue 4 · L5 vie 5 · fin de semana 6–7-mar (prueba 3 de 4, con alguien). **Cohorte de pago** (S01 = 1-feb-2027): S11 = 12-abr.
+> **Cohorte cero:** S11-R y L1 lun 1-mar-2027 · L2 mar 2 · L3 mié 3 · L4 jue 4 · L5 vie 5 · fin de semana 6–7-mar (prueba 3 de 4, con alguien). **Cohorte de pago** (propuesta A-0 de `09`; S01 = 1-feb-2027): S11 = 12-abr.
 
 ## Índice
 
@@ -177,9 +177,13 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Preguntas de esta semana
 
 **Lo que el coach no hace:** no arma ni firma el plan de comida (lo revisa la nutrióloga); no sube a nadie de ruta M; no autoriza ejercicio en M3; no responde dudas de dosis.
 
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
 ### Paso 6 · Lección del lunes
 
 > "Listo tu plan. Ahora tu lección: 'Tus pruebas: lo que vas descubriendo'."
+
+**Variantes por entrada:** ninguna además de las de ruta M (R3b.2, R3b.4); `VAR-LD` sigue el plan de fuerza igual.
 
 ### Rutas de S11-R
 
@@ -196,7 +200,7 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Preguntas de esta semana
 
 ### Notas para el revisor (S11-R)
 
-- Fuerza 2–3 veces por semana, progresiva, grandes grupos musculares: [EJ13 · ensayo] (guía OMS) [NU02 · opinión (consenso)]. Regla de subida y niveles: `07` H.5 (parámetros habituales, **opinión**, s/d de fuente específica). Descanso entre sesiones: [NU04 · opinión (buena práctica de guía)].
+- Fuerza 2–3 veces por semana, progresiva, grandes grupos musculares: [EJ13 · ensayo] (guía OMS) [NU02 · opinión (consenso)]. Regla de subida y niveles: `07` H.5 (parámetros habituales, **opinión**, s/d de fuente específica). Descanso entre sesiones: parámetro habitual de `07` H.5 (opinión; la cita a NU04 la confirma el médico al revisar `07`).
 - La fuerza evita casi la mitad de la pérdida de masa libre de grasa durante la dieta: [EJ23 · ensayo].
 - Señales de alarma con el ejercicio: `07` H.5, `06` §3 (incluye dolor de pecho y falta de aire, regla 7).
 - Plan por ruta: currículo S11 (M1 niveles 2–3; M2 niveles 1–2 adaptados; M3 criterio alterno).
@@ -366,9 +370,9 @@ El ejercicio mejora la calidad de vida y la motivación propia en personas con o
 > *Imagen: una línea plana con un letrero "mantener también cuenta".*
 
 **T5 · Si algo duele**
-> Molestia leve en el músculo al día siguiente: es normal.
+> Molestia leve en el músculo al otro día es normal.
 > Dolor fuerte en una articulación: para, usa la versión adaptada y avísale a tu coach.
-> **Dolor u opresión en el pecho, falta de aire que no se quita, desmayo o mareo fuerte: para y llama al 911.**
+> **Dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte: para y llama al 911.**
 >
 > *Imagen: una rodilla con un círculo amarillo suave y una señal de alto.*
 
@@ -534,6 +538,8 @@ Respuesta: "Listo. Lo guardamos junto a tu frase si-entonces." El plan B se guar
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
 Los fines de semana y las vacaciones rompen la rutina y se relacionan con cambios en los hábitos [CO40 · asociación]; tener un plan concreto para esos días ayuda a que el hábito no se pierda [CO46 · ensayo]. La guía mexicana de obesidad recomienda reducir el tiempo sentado y sumar actividad según las preferencias de cada persona [NU04 · opinión (buena práctica de guía)]. Algo de movimiento es mejor que nada, y se puede sumar en ratos cortos [EJ13 · ensayo].
 
+**Variantes por entrada:** todas iguales.
+
 **Variantes por ruta**
 - **M2:** T3 se agrega: "Revisa con tu coach el 'ojo con' de tu ruta antes de un deporte nuevo."
 - **M3** sin visto bueno · T3 se cambia: "En familia, la caminata a tu ritmo es tu deporte por ahora." T2 sin "bailar en la fiesta" si no tiene visto bueno para esfuerzo mayor.
@@ -579,7 +585,7 @@ Los fines de semana y las vacaciones rompen la rutina y se relacionan con cambio
 > *Imagen: una mesa de cocina mexicana con frijoles de olla, tortillas y un plato servido.*
 
 **T2 · Tus listas: lo que te cae bien**
-> Mira tu registro de "qué comí, cómo me cayó".
+> Mira tu registro "qué comí → cómo me cayó".
 > En **"Me cae bien"** van las comidas que te han caído bien varias veces.
 > En **"Para probar distinto"**, las que te cayeron pesadas: no se prohíben, se prueban de otra forma.
 >
@@ -806,7 +812,14 @@ Registrar lo que se come se asocia con mejores resultados en programas de peso, 
 - Ruta **M3** sin visto bueno: caminata con alguien.
 - Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911."
 
-**Rutas:** iguales a las de S09 y S10 (dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3; baja de azúcar con insulina o sulfonilureas → `06` §3; articulación → médico; vergüenza → G-31).
+**Rutas** (iguales a las de S09 y S10)
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte | Registro de la prueba, chat | §3: urgencias o 911 | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
+| Con insulina o sulfonilureas: sudor, temblor o confusión | Registro de la prueba, chat | §3 (posible baja de azúcar) | Mensaje de §3 |
+| Dolor de articulación o lesión | Registro de la prueba, chat | Médico; `07` H.9 | Prepara la pregunta para su médico; ajusta la siguiente prueba |
+| Le dio vergüenza ir o se sintió {observada\|observado} | Calificación de la prueba, chat | §6.1 Imagen corporal, nivel 1 | G-31 de `05` |
 
 ---
 
@@ -823,13 +836,17 @@ Registrar lo que se come se asocia con mejores resultados en programas de peso, 
 ## Ajustes al currículo (explicación)
 
 1. **NUT-7 dentro de S11-L4:** el currículo pone las listas en S11-L4 junto con el plan. Se hicieron dos interacciones en la misma lección: primero las listas (T3), luego el plan (T7), porque el plan se arma con lo de "Me cae bien".
-2. **Acción principal = plan de comidas de 3 días** (currículo). El catálogo de `04` §3.2 pone "probar 1 actividad nueva" como acción estándar de S11; la prueba de actividad queda como acción de fin de semana (prueba 3 de 4), que es lo que dice el currículo. Conviene alinear `04` §3.2.
+2. **Acción principal = plan de comidas de 3 días** (currículo). `04` v2 §3.2 ya pone el plan de 3 días como acción estándar de S11 y la prueba de actividad en la columna "Fin de semana" (resuelto 2026-12-02); aquí la prueba de actividad queda como acción de fin de semana (prueba 3 de 4), que es lo que dice el currículo.
 3. **S11-L3:** se le agregó el "plan B de fin de semana" de `04` §3.3 como pieza del programa que enseña la lección.
 4. **Plan de fuerza en el ritual (S11-R):** el currículo dice que se arma con el coach en el ritual; aquí el sistema propone nivel y ejercicios según la ruta, la persona elige días y momento, y el coach confirma.
 
 ## Notas para el orquestador
 
-- **Choque entre archivos:** `05` §2.2 (fila S11) dice lista "me cae bien / me cae mal / depende"; debe ser "Me cae bien" / "Para probar distinto" (`07` F.8 y decisión del orquestador).
-- **Choque entre archivos:** `04` §3.2 (fila S11) pone como acción estándar "Probar 1 actividad nueva; 1 día de registro detallado; escribir su plan de 3 días". El currículo pone una sola acción principal (el plan de 3 días) y deja lo demás como "si te da tiempo" y fin de semana.
+- **Choque entre archivos (resuelto en `05` v2 §2.2, 2026-12-02):** `05` §2.2 (fila S11) decía lista "me cae bien / me cae mal / depende"; `05` v2 ya dice "Me cae bien" / "Para probar distinto" (NUT-7; `07` F.8 y decisión del orquestador).
+- **Choque entre archivos (resuelto en `04` v2 §3.2, 2026-12-02):** `04` §3.2 (fila S11) ponía como acción estándar "Probar 1 actividad nueva; 1 día de registro detallado; escribir su plan de 3 días"; `04` v2 ya pone el plan de 3 días como acción estándar y deja la prueba de actividad en "Fin de semana", igual que el currículo.
 - **Plantilla "Mi plan de 3 días":** no existe aún como archivo en `07`; aquí se describe su contenido mínimo. La nutrióloga debería aprobarla antes de S11 de la cohorte cero (1-mar-2027).
 - **Carga de la nutrióloga en S11:** revisar 6–8 planes de 3 días en ≤72 h hábiles en la cohorte cero; con la cohorte de pago (12-abr) se suman más. Ver `08`.
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D4-B, D5, MH1) están en `09-decisiones-para-carlo.md`.

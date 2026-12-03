@@ -1,6 +1,6 @@
 # Semana 12 · Días difíciles, cambios en el tratamiento y lo que sigue
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S12-R rúbrica, S12-L1, L2, L3; psicóloga con cédula: S12-R tamizaje breve y ánimo, L3, L4, L5) · Fecha: 2026-11-25
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S12-R rúbrica, S12-L1, L2, L3; psicóloga con cédula: S12-R tamizaje breve y ánimo, L3, L4, L5) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-25)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`; Mi plan de regreso en `../04-motor-de-habitos.md` §6; guiones del coach en `../05-acompanamiento-humano.md` (llamada de cierre §2.3; G-17, G-18, G-32, G-33).
 >
@@ -17,7 +17,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 - S12-R · Tu lunes de cierre (tablero S00 vs S12, tamizaje breve, rúbrica final)
 - S12-L1 · Qué pasa cuando se deja el medicamento
 - S12-L2 · Si tu médico cambia o pausa tu tratamiento: tu plan
-- S12-L3 · Tu plan para los días difíciles (versión final de Mi plan de regreso, con "Si algo cambia")
+- S12-L3 · Mi plan de regreso: tus días difíciles y "si algo cambia" (versión final, con el renglón 6)
 - S12-L4 · Lo que ya es tuyo
 - S12-L5 · Lo que sigue
 - Llamada de cierre del núcleo
@@ -40,7 +40,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Duración | ~15 min (lleva tamizaje y mediciones; la rúbrica puede pasarse a la llamada) |
 | Revisa | Psicóloga (tamizaje, ánimo, tono del tablero) · médico (rúbrica, tablero) |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | **El tablero S00 vs S12** (`04` §2.11), el tamizaje breve (`06` §2.1 punto 5) y la agenda de la **llamada de cierre** |
+| Pieza del programa | **El tablero S00 vs S12** (`04` §2.11), el tamizaje breve (`06` §2.1 punto 5), el registro de sueño 7 días (`04` RS-4, misma pregunta que S10) y la agenda de la **llamada de cierre** |
 | Cohorte cero | Lun 8-mar-2027 |
 
 **Nivel 1 · Una línea**
@@ -72,7 +72,7 @@ Mismo formulario web seguro, mismo texto de entrada, mismas preguntas puente (G1
 
 Pantalla al terminar (todas): "Gracias por contestar. Lo lee una persona del equipo." Si alguna respuesta abrió ruta de nivel 2: "Gracias por confiarlo. Le pasa a mucha gente y tiene ayuda. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. Nivel 3: pantalla de crisis de `06` §7.5 antes que cualquier otra cosa. **Una ruta abierta en el tamizaje pasa a consolidación como derivación activa** (no se cierra porque termina el núcleo).
 
-**R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4), fuerza (RS-5), medicamento (RS-6) y **carga del registro (RS-8, toca en S12)**, con texto y rutas de `04` §2.6. RS-7 no se repite esta semana (lo cubre el tamizaje). Si RS-8 sale de 4 o más, se ofrece achicar el registro para consolidación (`04` §2.7).
+**R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4; esta semana se activa además el registro de 7 noches, con las mismas dos preguntas de S10, para el tablero), fuerza (RS-5), medicamento (RS-6) y **carga del registro (RS-8, toca en S12)**, con texto y rutas de `04` §2.6. RS-7 no se repite esta semana (lo cubre el tamizaje). Si RS-8 sale de 4 o más, se ofrece achicar el registro para consolidación (`04` §2.7).
 
 **R1.6 · Cintura y calidad de vida (tercera medición)**
 > Hoy medimos otra vez tu cintura, como en tu semana 0 y tu semana 9, y contestas las preguntas de calidad de vida.
@@ -88,7 +88,7 @@ Igual que S09-R/R1.6 y R1.7 (mismas opciones, incluida **Prefiero no medirme**, 
 >
 > *Imagen: dos columnas, "semana 0" y "semana 12", con las mismas siete filas e íconos; sin flechas de color ni números grandes.*
 
-Reglas: el peso aparece **solo como línea**, sin "bajaste X"; la cintura como dos medidas sin restar; nada se celebra por números. Si la persona eligió no pesarse o no medirse, esas filas no aparecen.
+Reglas: el peso aparece **solo como línea**, sin "bajaste X"; la cintura como dos medidas sin restar; nada se celebra por números. Si la persona eligió no pesarse o no medirse, esas filas no aparecen. La fila de sueño compara S10 y S12 (7 días cada uno; los de S12 se completan durante la semana y se ven en la llamada de cierre); si la persona no lo completó, se muestra solo RS-4.
 
 **R1.8 · Cuéntalo con tus palabras (teach-back de PRO-6)**
 > Si le contaras a alguien de confianza cómo te fue en estas 12 semanas, sin hablar de kilos, ¿qué le dirías?
@@ -135,9 +135,14 @@ Aplica si no escribió su plan de comidas (ni de 1 día). Mismas tres preguntas 
 >
 > *Imagen: la tarjeta de 7 renglones de Mi plan de regreso, con el 6 resaltado.*
 
+**R3.1b · Tu sueño, 7 noches (RS-4, como en S10)**
+> Además, esta semana contestas 7 noches las dos preguntas de sueño de tu semana 10 (cuántas horas dormiste y cómo despertaste). Con eso se completa la fila de sueño de tu tablero en tu llamada de cierre.
+>
+> *Imagen: siete lunas chicas en fila, como en S10.*
+
 **R3.2 · Elige el tamaño**
 > - Completa: Mi plan de regreso con sus 7 renglones
-> - Chica: 4 renglones (mi señal, qué hago, a quién aviso, si algo cambia)
+> - Chica: 4 renglones (mi señal, mi primera acción chiquita, si algo cambia, cuándo es más que un tropiezo)
 > **La chica cuenta igual** en **{nombre de constancia}**.
 > Si te da tiempo: relee y ajusta tu para qué, y piensa cómo quieres celebrar tus 12 semanas.
 
@@ -173,6 +178,9 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 
 > "Listo tu plan. Ahora tu lección: 'Qué pasa cuando se deja el medicamento'."
 
+**Cuándo pedir ayuda (cierre del ritual):** AYUDA-E versión corta (lección, voz "nosotros"), tal cual el README:
+> Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias.
+
 ### Rutas de S12-R
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
@@ -190,6 +198,7 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 
 - Tamizaje breve en semanas 4, 8 y 12 y cada vez que cambie el tratamiento: `06` §2.1 punto 5 (calendario propuesto, s/d). Preguntas puente: `06` §2.3, usadas igual que en S04-R.
 - Tablero S00 vs S12 y qué nunca muestra: `04` §2.11; PRO-6 [CO54 · ensayo].
+- Sueño 7 días: `04` v2 §2.2 fila S12 y RS-4; `08` v2 §4 fila S12 (PC-03 cerrado). Misma pregunta que S10; la fila de sueño del tablero compara S10 y S12.
 - Cintura y calidad de vida en S12: PRO-2, PRO-5; procedimiento de cintura **s/d** (lo define el médico).
 - EJE-2 final: criterio del currículo S12; margen lo fija `04`.
 - Rúbrica 4/4 [informe-programa-noom §5 · opinión]; teach-back [CO62 · asociación].
@@ -232,8 +241,8 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 > *Imagen: el ícono del escudo de S01-L2, con una perilla de volumen que sube.*
 
 **T3 · El peso tiende a volver**
-> En los estudios, al dejarlo, la mayoría de las personas recuperó gran parte del peso que había bajado en los meses siguientes.
-> No pasa igual en todas.
+> En los estudios, al dejarlo, se recuperó en promedio gran parte del peso que se había bajado, en los meses siguientes.
+> No pasa igual en todas las personas.
 > Saberlo no es para asustarte: es para planear.
 >
 > *Imagen: una curva que baja, se aplana y empieza a subir suave; sin números.*
@@ -241,7 +250,7 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 **T4 · No es tu culpa**
 > Si al dejarlo el peso regresa, no es que hiciste algo mal ni que "no te esforzaste".
 > Es lo que pasa con una enfermedad crónica cuando se quita su tratamiento, como pasa con la presión alta.
-> No es tu culpa, y hay cosas que sí dependen de ti.
+> No es tu culpa, y hay cosas concretas que sí dependen de ti.
 >
 > *Imagen: los tres frascos de consultorio de S01-L1: "presión", "diabetes", "obesidad".*
 
@@ -327,7 +336,7 @@ En ensayos en los que las personas pasaron del medicamento a un placebo, el peso
 | Ideas de daño | Cualquier texto | §7, nivel 3 | Protocolo de crisis |
 
 **Notas para el revisor**
-- Rebote al suspender: [CO04 · ensayo] (STEP 4), [CO06 · ensayo] (SURMOUNT-4), [CO05 · ensayo] (extensión de STEP 1, retirada no aleatorizada), [ME36 · ensayo], [ME38 · ensayo] (metaanálisis; ME38 con datos reconstruidos). **No** se dan fracciones, kilos ni meses a la persona; "gran parte" y "en los meses siguientes" resumen sin cifra. El médico valida si se puede decir "la mayoría".
+- Rebote al suspender: [CO04 · ensayo] (STEP 4), [CO06 · ensayo] (SURMOUNT-4), [CO05 · ensayo] (extensión de STEP 1, retirada no aleatorizada), [ME36 · ensayo], [ME38 · ensayo] (metaanálisis; ME38 con datos reconstruidos). **No** se dan fracciones, kilos ni meses a la persona; "gran parte" y "en los meses siguientes" resumen sin cifra. T3 dice "en promedio" porque las fuentes dan promedios (2/3 del peso a un año), no la proporción de personas (rev-6 #7); si el médico aprueba decir "la mayoría", se cambia y se anota aquí.
 - Sin "reeducación": [ME40 · opinión] (ciencia básica, N5); `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md` conclusión del apartado de rebote.
 - Ejercicio y mantenimiento (T5 y Nivel 3): [EJ02 · ensayo]. Texto de T5 fijado por el revisor: "En un estudio, quienes siguieron haciendo ejercicio después de dejar el medicamento sostuvieron más su peso." Limitación de [EJ02 · ensayo]: un solo ensayo, con liraglutida, y la etapa sin tratamiento no fue aleatorizada (revisión de S12, consolidación y módulos).
 - Comparación con la presión alta: analogía de enfermedad crónica; la valida el médico.
@@ -430,7 +439,7 @@ Respuesta: "Listo. Tus 3 piezas fuertes van en el renglón 6 de Mi plan de regre
 
 **T8 · Cierre**
 > Un cambio indicado por tu médico no te saca del camino: tu plan se acomoda, y tus piezas fuertes te sostienen.
-> Mañana: tu plan para los días difíciles.
+> Mañana: terminas Mi plan de regreso, con "si algo cambia".
 >
 > *Imagen: el camino con la curva de T1 y unos tenis.*
 
@@ -463,12 +472,12 @@ Después de suspender un tratamiento para la obesidad en la vida real, lo que pa
 
 ---
 
-## S12-L3 · Tu plan para los días difíciles
+## S12-L3 · Mi plan de regreso: tus días difíciles y "si algo cambia"
 
 | Campo | Valor |
 |---|---|
 | ID | S12-L3 |
-| Título | Tu plan para los días difíciles |
+| Título | Mi plan de regreso: tus días difíciles y "si algo cambia" |
 | Verbos | Volver · Hacer |
 | Objetivos | TRA-1, TRA-4 |
 | Duración | ~5 min (+~20 min de la acción principal) |
@@ -480,7 +489,7 @@ Después de suspender un tratamiento para la obesidad en la vida real, lo que pa
 **Nivel 1 · Una línea**
 "Hoy terminas Mi plan de regreso: tus señales, qué haces, a quién avisas y qué harás si el costo, el abasto, un viaje o un cambio de tu médico mueven tu tratamiento."
 
-*Variante discreta (vista previa):* "Hoy terminas tu plan para los días difíciles: tus señales, qué haces y a quién avisas."
+*Variante discreta (vista previa):* "Hoy terminas Mi plan de regreso: tus señales, qué haces y a quién avisas."
 
 **Nivel 2 · La lección**
 
@@ -558,12 +567,12 @@ Respuesta al guardar: "Listo. Tu plan queda en tu tablero y como tarjeta en What
 **Acción fuera de la app**
 - **Qué:** termina tu plan con sus 7 renglones (acción principal de la semana).
 - **Cuándo y dónde:** hoy o mañana, unos 20 minutos, antes de tu llamada de cierre.
-- **Versión chica:** 4 renglones: mi señal, qué hago, a quién aviso, si algo cambia.
+- **Versión chica:** 4 renglones: mi señal (1), mi primera acción chiquita (4), si algo cambia (6) y cuándo es más que un tropiezo (7).
 
 **Cierre**
 
 **T8 · Cierre**
-> Ya tienes tu plan para los días difíciles. Tropezar es parte del camino; volver es lo que se aprende aquí.
+> Ya tienes Mi plan de regreso completo. Tropezar es parte del camino; volver es lo que se aprende aquí.
 > Mañana: lo que ya es tuyo.
 >
 > *Imagen: la tarjeta de Mi plan de regreso completa, con una palomita.*
@@ -594,6 +603,7 @@ Lo que más se relaciona con mantener el peso son conductas como cuidar lo que s
 - Costo, molestias y abasto como razones de abandono: [CO10 · asociación]; costo de bolsillo: [CO08 · asociación]. Productos falsos: [RG01 · regulatorio]. "No lo compres en redes ni sin receta": `06` §5.3 ("Dónde comprar").
 - Viaje: solo "según tu instructivo" (`06` §5.3); el tiempo fuera del refrigerador y la temperatura dependen de cada producto y **no se dicen aquí**.
 - Plantilla de 7 renglones, cierre fijo y palabra clave: `04` §6.2; nombre "Mi plan de regreso" y palabra clave **REGRESO** (regla sistémica 1). Los niveles SOS-0 a SOS-3 de `04` §6.5 son internos; la persona no los ve.
+- Versión chica de la acción (aquí y en S12-R/R3.2): renglones 1, 4, 6 y 7, igual que `04` v2 §3.2 fila S12 (decisión D-10 de `decisiones-de-ejecucion.md`, 2026-12-02; rev-6 #6).
 
 ---
 
@@ -865,7 +875,7 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 |---|---|---|---|
 | **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
 | **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
-| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
+| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora, en cualquier forma de decirlo. No aprueba: "le hablo a mi médico", escribirle primero al coach, esperar, tomar algo y ver | Sí |
 | **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
 
 **Aprobado:** 4 de 4 [informe-programa-noom §5 · opinión]. Meta del programa: ≥80 % de las personas (propuesta; la fija `08`).
@@ -922,7 +932,7 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 
 ## Ajustes al currículo (explicación)
 
-1. **S12-L3 · Mi plan de regreso, versión final:** el currículo pide "plan de días difíciles y 'si algo cambia'". Se hizo **un solo plan**, el de 7 renglones de `04` §6.2, con el renglón 6 "Si algo cambia" desglosado en costo, abasto, viaje y cambio o pausa. Así la persona no tiene dos planes que se parecen.
+1. **S12-L3 · Mi plan de regreso, versión final (resuelto en currículo v3, 2026-12-01; PC-01 cerrado con rev-6 #1):** el currículo v3 ya titula la lección "Mi plan de regreso: tus días difíciles y 'si algo cambia'" y pide un solo plan de 7 renglones (`04` §6.2), con el renglón 6 "Si algo cambia" desglosado en costo, abasto, viaje y cambio o pausa. La lección usa ese título en el índice, el encabezado, la tabla, la variante discreta y los cierres de S12-L2 y S12-L3. Ya no hay diferencia con el currículo.
 2. **EJE-5 se cierra en el fin de semana o en S13-R:** la prueba 4 es el fin de semana de S12, después de la llamada; la elección final se registra en el fin de semana o en el primer ritual de consolidación.
 3. **Rúbrica final:** mismos escenarios que S04, copiados tal cual (currículo: "los 4 escenarios de S04"; indicación del orquestador).
 4. **RS-7 en S12-R:** no se repite porque el tamizaje breve cubre la conducta alimentaria (igual que en S04-R).
@@ -933,3 +943,9 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 - **Rúbrica:** S04, S12 y S24 usan los mismos 4 escenarios (indicación del orquestador). Si `semana-04.md` cambia su tabla, hay que copiarla otra vez aquí.
 - **Cohorte cero:** la llamada de cierre de 6–8 personas cae entre el 10 y el 12-mar-2027; conviene agendarla en S11 para que quepa.
 - **Lunes 15-mar-2027 es día festivo** (natalicio de Benito Juárez, se recorre al tercer lunes de marzo): S13-R de la cohorte cero cae en festivo. Propuesta: el ritual se libera igual y el mensaje del coach llega el martes.
+
+---
+
+**Qué hice, qué decidí, qué falta.** Versión 2 (2026-12-02): se aplicaron las correcciones de `revisiones/rev-6-lecciones-s12-consolidacion-modulos.md` que tocan este archivo (#1, #2, #6, #7, #8, #10, #21): título de S12-L3 "Mi plan de regreso: tus días difíciles y 'si algo cambia'" igual al currículo v3 (PC-01 cerrado), registro de sueño de 7 días en S12-R, versión chica de Mi plan de regreso con los renglones 1, 4, 6 y 7 (D-10), T3 de S12-L1 "en promedio", frase fija de `limites.md` §4 completa y bloque de ayuda al cierre del ritual. Las decisiones las tomó el orquestador (D-10) o vienen del currículo v3; nada se decidió aquí por cuenta propia.
+
+**Decisiones para Carlo:** C3 (mínimo de pruebas para EJE-5), A-0 (fechas de las cohortes) y D5 (entrada "lo dejé"). Todas en `09-decisiones-para-carlo.md`.

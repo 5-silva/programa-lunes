@@ -1,6 +1,6 @@
 # Semana 7 · Planear, comprar y leer etiquetas
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: S07-R paso 3, S07-L1 a L4 y tarjeta de temporada; médico: S07-L5; psicóloga con cédula: S07-R pasos 1–2) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: S07-R paso 3, S07-L1 a L4 y tarjeta de temporada; médico: S07-L5; psicóloga con cédula: S07-R pasos 1–2) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md` y en las reglas sistémicas del orquestador (2026-11-24). Rutas en `../06-seguridad-clinica.md`; registro en `../04-motor-de-habitos.md` (§2.10 registro de ejercicio); comida, despensa, etiquetas y ejercicio en `../07-nutricion-y-movimiento.md` (B.5, C, D.1, E.2, G.3, G.5, G.6, H.7).
 >
@@ -181,6 +181,8 @@ Variante M3 (sin visto bueno): "Tu caminata sigue como ya la haces. Esta semana 
 
 **Si el presupuesto no alcanza** (variante del currículo para las tres entradas): en R3.4 se ofrece "¿Quieres la versión económica de la lista?" → la nutrióloga la arma (`07` G.6, presupuesto; sin precios).
 
+**Variantes por entrada:** iguales para las tres (currículo S07); presupuesto bajo → versión económica; ruta M3 en R3.8.
+
 ### Paso 4 · Tu frase si-entonces
 
 **R4.1 · Ejemplos**
@@ -220,6 +222,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S06). **E
 | La lista solo tiene "light", nada de Rendidor, o quiere "comer cada vez menos" | R3.4 | §4 "poco apetito"; §6.1 si es por miedo | Avisa a la nutrióloga; pregunta con cuidado |
 | RS-6 "No pude" | R1.6 | `04` §2.6 | Según `04` |
 | Ruta M3 y quiere hacer más | R3.8 | `04` §4.0 | Pregunta del visto bueno |
+| Dolor u opresión en el pecho, o falta de aire al caminar o en la fuerza | Registro o chat | §3 → urgencias o 911 | Mensaje modelo; aviso al médico responsable ≤1 h; pasa a M3 tras la atención (`04` §4.0) |
 
 ### Notas para el revisor (S07-R)
 
@@ -241,7 +244,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S06). **E
 | Duración | ~5 min |
 | Revisa | Nutrióloga |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | "Tus 5 favoritos" (`07` G.3) y el plan base con recetas de la nutrióloga (`07` C y E) |
+| Pieza del programa | "Tu menú de 5 favoritos" (`07` G.3) y el plan base con recetas de la nutrióloga (`07` C y E) |
 | Cohorte cero | Lun 1-feb-2027 |
 
 **Nivel 1 · Una línea**
@@ -291,7 +294,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S06). **E
 >
 > *Imagen: un huevo en sartén y unas tortillas en el comal.*
 
-**T7 · Interacción: tus 5 favoritos**
+**T7 · Interacción: tu menú de 5 favoritos**
 > Escribe tus 5 comidas favoritas de casa y marca si sirven para un día normal o de poca hambre.
 > 1 ____ · 2 ____ · 3 ____ · 4 ____ · 5 ____
 > Y tu plan B para un día sin tiempo: ____
@@ -326,7 +329,7 @@ Si escribe "no como casi nada", "no tengo qué comer" o "no me alcanza": respues
 > *Imagen: la hoja de plan semanal ya con tres comidas escritas.*
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Hacer planes concretos de "cuándo, dónde y qué" ayuda a comer de forma más saludable, según un metaanálisis de estudios sobre planes "si… entonces…" [CO45 · ensayo]. Las guías de nutrición para obesidad recomiendan un plan de alimentación que la persona pueda sostener y que lo prescriba un profesional de nutrición [NU04 · ensayo (guía)] [NU05 · ensayo (guía)]; no hay un solo patrón de comida que sea mejor para todos [NU45 · ensayo]. Por eso el plan base de Lunes es una propuesta que la nutrióloga ajusta.
+Hacer planes concretos de "cuándo, dónde y qué" ayuda a comer de forma más saludable, según un metaanálisis de estudios sobre planes "si… entonces…" [CO45 · ensayo]. Las guías de nutrición para obesidad recomiendan un plan de alimentación que la persona pueda sostener y que lo prescriba un profesional de nutrición [NU04 · ensayo (guía; recomendación condicional, certeza muy baja)] [NU05 · ensayo (guía)]; no hay un solo patrón de comida que sea mejor para todos [NU45 · ensayo]. Por eso el plan base de Lunes es una propuesta que la nutrióloga ajusta.
 
 **Variantes por entrada:** iguales para las tres. `VAR-YT` y `VAR-PI` con poca hambre: T4 se refuerza con "Ten siempre tu versión chica con proteína". `VAR-LD`: T4 agrega "Con más hambre, la mitad del plato con Fresco te ayuda a sentirte satisfecho".
 
@@ -341,7 +344,7 @@ Hacer planes concretos de "cuándo, dónde y qué" ayuda a comer de forma más s
 
 **Notas para el revisor**
 - Planes concretos: [CO45 · ensayo]. Plan prescrito por profesional de nutrición: recomendación condicional de certeza muy baja en [NU04 · ensayo (guía)] (ver `preguntas-y-decisiones.md`, "Fuerza de NU04"); [NU05 · ensayo (guía)]. Patrones de dieta parecidos entre sí: [NU45 · ensayo].
-- "Tus 5 favoritos", plan B y día de poca hambre: `07` G.3 y B.7 (diseño propio). Recetas: `07` E.2 (recetas 2, 4, 5 y 6 en los ejemplos).
+- "Tu menú de 5 favoritos", plan B y día de poca hambre: `07` G.3 y B.7 (diseño propio). Recetas: `07` E.2 (recetas 2, 4, 5 y 6 en los ejemplos).
 - NUT-3 se comprueba en S11; aquí solo borrador (currículo).
 
 ---
@@ -450,7 +453,7 @@ Respuestas:
 > *Imagen: una bolsa del mandado llena, con huevo y verdura asomándose.*
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Con estos medicamentos, el reto principal suele ser comer suficiente proteína con poca hambre, por eso las sociedades de nutrición proponen tener a la mano alimentos con proteína y comidas sencillas [NU01 · opinión (consenso)]. La guía mexicana de obesidad recomienda un plan de alimentación con alimentos accesibles y culturalmente adecuados [NU04 · ensayo (guía)]. Qué alimentos dan más proteína por peso gastado en México no está medido en las fuentes del repo (s/d); la nutrióloga ajusta la lista al presupuesto de cada persona.
+Con estos medicamentos, el reto principal suele ser comer suficiente proteína con poca hambre, por eso las sociedades de nutrición proponen tener a la mano alimentos con proteína y comidas sencillas [NU01 · opinión (consenso)]. La guía mexicana de obesidad recomienda un plan de alimentación con alimentos accesibles y culturalmente adecuados [NU04 · ensayo (guía)]. Qué alimentos dan más proteína por peso gastado en México: no encontramos estudios que lo midan (s/d); la nutrióloga ajusta la lista al presupuesto de cada persona.
 
 **Variantes por entrada:** iguales para las tres. Presupuesto bajo: la nutrióloga ofrece la versión económica (`07` G.6). `VAR-LD`: T3 agrega "Con más hambre, que el Fresco llene medio plato te ayuda a sentirte satisfecho".
 
@@ -569,7 +572,7 @@ Respuesta: "Listo. Tu coach la revisa y te dice qué ya quedó." Si la persona m
 > *Imagen: un carrito con dos productos y una palomita.*
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-En México, el etiquetado frontal de advertencia viene de la norma oficial NOM-051. Su texto no está en las fuentes del repo, así que los detalles (qué sellos existen, cuándo se ponen y qué dicen las leyendas) **se verifican con la norma vigente** antes de publicar. La guía mexicana de obesidad menciona los sellos como parte de la política de prevención [NU04 · ensayo (guía)]. En un ensayo de un programa breve de hábitos, la guía incluía consejos de etiquetas, pero el efecto de leer etiquetas por sí solo no está medido en el repo (s/d) [CO30 · ensayo].
+En México, el etiquetado frontal de advertencia viene de la norma oficial NOM-051. Aquí no damos cifras ni umbrales: lo que importa es comparar dos productos parecidos con los mismos pasos. La guía mexicana de obesidad menciona los sellos como parte de la política de prevención [NU04 · ensayo (guía)]. En un ensayo de un programa breve de hábitos la guía incluía consejos de etiquetas [CO30 · ensayo], pero no encontramos estudios que midan el efecto de leer etiquetas por sí solo (s/d).
 
 **Variantes por entrada:** iguales para las tres.
 
@@ -778,8 +781,9 @@ Con estos medicamentos, los consensos de nutrición recomiendan porciones chicas
 > *Imagen: un resumen sencillo con minutos y días de fuerza, sin colores de semáforo.*
 
 **T7 · Para el ejercicio y avisa si…**
-> **Para y llama al 911 o ve a urgencias** si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte que no se quita.
-> Con insulina o pastillas para el azúcar, sudor frío o temblor: el plan de tu médico.
+> **Para.** Dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo: 911 o urgencias.
+> Desmayo o mareo que no se quita: 911.
+> Con insulina o pastillas para el azúcar, sudor frío o temblor: el plan de tu médico. Sin plan o sin mejora, 911.
 >
 > *Imagen: un ícono de pecho con "911" y una banca para sentarse.*
 
@@ -809,9 +813,9 @@ Respuestas:
 - c) Que si no llego a cierta cantidad no sirvió → "Se entiende querer un número. Moverte siempre suma, marque lo que marque el aparato."
 
 **P2.** Caminas y puedes platicar, pero no cantar. ¿Qué tan fuerte es, más o menos?
-- a) 1, casi nada → "Un 1 es casi reposo. Si puedes hablar pero no cantar, ya es un esfuerzo moderado."
+- a) 1, casi nada → "Se entiende dudar. Un 1 es casi reposo; si puedes hablar pero no cantar, ya es un esfuerzo moderado."
 - b) ✔ Alrededor de 5 → "Exacto."
-- c) 10, lo máximo → "Un 10 sería no poder ni hablar. Lo que describes es moderado, alrededor de 5."
+- c) 10, lo máximo → "Se entiende: se siente fuerte. Pero un 10 sería no poder ni hablar; lo que describes es moderado, alrededor de 5."
 
 **Acción fuera de la app**
 - **Qué:** registra cada sesión de ejercicio de esta semana con sus 3 datos.
@@ -820,8 +824,9 @@ Respuestas:
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Ya planeas, compras con lista, lees etiquetas, comes fuera a tu modo y registras tu ejercicio.
+> Lunes no es urgencias: si algo se siente grave, primero 911 o urgencias.
 > Este fin de semana, si te da tiempo, cocina algo para tu semana. El lunes, tu lunes.
 >
 > *Imagen: cinco tarjetas de la semana apiladas con una palomita.*
@@ -829,7 +834,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S versión corta (incluye dolor u opresión en el pecho).
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas son no está medido en las fuentes del repo (s/d). Un metaanálisis encontró que el ejercicio casi no cambia cuánto se come ni el apetito, aunque la mayoría de los estudios eran de calidad baja [EJ17 · ensayo]. La Organización Mundial de la Salud recomienda de 150 a 300 minutos a la semana de actividad moderada y fuerza al menos 2 días [EJ13 · ensayo (guía)]. Antes de subir el esfuerzo se revisan las condiciones de cada persona; el dolor de pecho o la falta de aire con el esfuerzo son señales para detenerse y buscar atención [EJ27 · opinión (consenso)].
+Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas son: no encontramos estudios que lo midan (s/d). Un metaanálisis encontró que el ejercicio casi no cambia cuánto se come ni el apetito, aunque la mayoría de los estudios eran de calidad baja [EJ17 · ensayo]. La Organización Mundial de la Salud recomienda de 150 a 300 minutos a la semana de actividad moderada y fuerza al menos 2 días [EJ13 · ensayo (guía)]. Antes de subir el esfuerzo se revisan las condiciones de cada persona; el dolor de pecho o la falta de aire con el esfuerzo son señales para detenerse y buscar atención [EJ27 · opinión (consenso)].
 
 **Variantes por entrada:** iguales para las tres.
 **Variantes por ruta de movimiento:**
@@ -865,7 +870,13 @@ Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas 
 >
 > *Imagen: un tamal en su hoja junto a una taza de café con leche.*
 
-**Rutas de temporada:** náusea o agruras después de los tamales → `06` §4 (y §3 si no retiene líquidos o hay dolor fuerte). Culpa intensa → G-27 de `05` y `06` §6.1. "Ya mañana empiezo" → se adelanta la idea de S08-L2 (frases-pretexto) con la tarjeta de regreso (`04` §6.5).
+**Rutas de temporada**
+
+| Disparador | Dónde | Ruta (`06` / `05` / `04`) | Qué hace el coach |
+|---|---|---|---|
+| Náusea o agruras después de los tamales | Texto / registro | §4 (§3 si no retiene líquidos o hay dolor fuerte) | Mensaje modelo si aplica; si no, `07` F.1 |
+| Culpa intensa | Texto | `06` §6.1 | G-27 de `05` |
+| "Ya mañana empiezo" | Texto | `04` §6.5 (tarjeta de regreso) | Adelanta la idea de S08-L2 (frases-pretexto) |
 
 **Notas para el revisor:** desarmar el tamal: `07` B.3 y B.5; plato chico, despacio y proteína primero con GLP-1: [NU02 · opinión (consenso)] [NU01 · opinión (consenso)]; lo que se bebe no llena: [NU54 · ensayo]. Comida de celebración sin culpa: [H10 · opinión]; `limites.md` §4.
 
@@ -882,7 +893,12 @@ El currículo marca la cocina como opcional: **no suma ni resta** a {nombre de c
 
 El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Tu ritual estará listo a las {hora}." Sin recordatorios de "no lo olvides" ni de rachas.
 
-**Rutas:** se quema o se corta en la cocina con algo serio → urgencias (primeros auxilios generales, s/d). Cocinar para la familia le pesa o la familia critica lo que come → nivel 1 (coach en S08-R; se retoma en S08-L3).
+**Rutas del fin de semana**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Se quema o se corta en la cocina con algo serio | Texto | Urgencias (primeros auxilios generales, s/d) | Mensaje de urgencias; sin indicaciones médicas por chat |
+| Cocinar para la familia le pesa o la familia critica lo que come | Texto | Nivel 1 | Lo retoma en S08-R; se trabaja en S08-L3 |
 
 ---
 
@@ -919,5 +935,9 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Tu r
 
 - **NOM-051 sigue sin estar en el repo:** antes de publicar S07-L3 alguien debe verificar con el texto oficial qué sellos y leyendas hay y cómo se nombran.
 - **Rangos de esfuerzo en S07-L5 T3:** se quitaron (sin fuente). Si el médico quiere dar un rango por ruta M1/M2, que lo valide y se agrega.
-- **EJE-4 en `02`:** el currículo pone EJE-4 solo en S07; con eso basta para la matriz, pero el registro de ejercicio después es opcional (`04` §2.10). Conviene que `08` decida si se mide después.
+- **EJE-4 en `02`:** el currículo pone EJE-4 solo en S07; con eso basta para la matriz, pero el registro de ejercicio después es opcional (`04` §2.10). EJE-4 se comprueba en S08-R con la prueba de dominio; después, `08` v2 §3.4 (fila "Minutos de actividad aeróbica por semana") sigue los minutos de forma descriptiva con RB-3 o con el registro de ejercicio, que es opcional desde S08 (`04` §2.10). **Resuelto en `08` v2 §3.4 (2026-12-02); cierra PC-17.**
 - **Calendario:** S07-R cae en día de descanso obligatorio en las dos cohortes (Día de la Constitución, 1-feb-2027; natalicio de Benito Juárez, 15-mar-2027).
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas de las cohortes, D5, MH1) están en `09-decisiones-para-carlo.md`.

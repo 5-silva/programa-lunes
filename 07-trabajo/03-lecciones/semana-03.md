@@ -1,6 +1,6 @@
 # Semana 3 · Comer con poca hambre: proteína primero
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: toda la semana; médico: S03-R paso 2, S03-L1 y S03-L4; psicóloga con cédula: S03-R ánimo y S03-L1) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: toda la semana; médico: S03-R paso 2, S03-L1 y S03-L4; psicóloga con cédula: S03-R ánimo y S03-L1) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`; registro y metas en `../04-motor-de-habitos.md`; guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID); comida en `../07-nutricion-y-movimiento.md`.
 >
@@ -47,8 +47,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Cohorte cero | Lun 4-ene |
 
 **Nivel 1 · Una línea**
-"Buenos días, {nombre}: es tu tercer lunes. Vemos cómo te fue en las fiestas, cerramos lo de tu medicamento y empieza tu semana de proteína primero."
-*Variante discreta:* "Buenos días, {nombre}: vemos cómo te fue en las fiestas, cerramos lo de la semana pasada y empieza tu semana de proteína primero."
+"Buenos días, {nombre}: es tu tercer lunes. Vemos cómo te fue la semana pasada, cerramos lo de tu medicamento y empieza tu semana de proteína primero."
+*Variante discreta:* "Buenos días, {nombre}: vemos cómo te fue la semana pasada, cerramos lo pendiente y empieza tu semana de proteína primero."
 
 ### Paso 1 · Cómo te fue
 
@@ -64,7 +64,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 Si la semana no contó, la última línea no aparece. No se marca ningún hueco. En la ruta M3, la línea de meta dice "tu caminata de siempre".
 
 **R1.2 · ¿Qué salió bien?**
-> ¿Qué salió bien la semana pasada, aunque sea algo chiquito? Fue semana de Año Nuevo: cualquier cosa cuenta.
+> ¿Qué salió bien la semana pasada, aunque sea algo chiquito? {Si hay fiestas: Fue semana de fiestas: cualquier cosa cuenta.}
 
 **R1.3 · Tu ánimo (cada semana; RS-3)**
 > Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien.
@@ -84,7 +84,7 @@ Respuestas:
 - **2 o 1:** "Gracias por contarlo. Con poca hambre pasa mucho. Esta semana vemos cómo comer suficiente sin forzarte."
 - **Casi nada:** "Gracias por decirlo. Comer muy poco merece cuidado. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]. ¿Has sentido mareo o debilidad?" (Sí → `06` §4 "poco apetito", médico; con confusión o alteración de la vista o al caminar → `06` §3, urgencias. No → nutrióloga, `06` §4.)
 
-La respuesta de proteína es el **punto de partida** de la escalera de proteína si no hay otro dato (R-PRO-1 de `04` §4.4; si no, se usa la pregunta I1 del tamizaje).
+La respuesta de proteína es el **punto de partida provisional** de la escalera de proteína (versión chica); el motor lo confirma con el promedio de los primeros 3 días de RB-1, o con la pregunta I1 del tamizaje (R-PRO-1 de `04` §4.4).
 
 **R1.5 · ¿Te ayudó tu cambio?** (solo si en S02-L2 eligió un cambio para una molestia)
 > En S02 elegiste probar "{cambio}" para "{molestia}". ¿Te ayudó?
@@ -99,8 +99,8 @@ Respuestas: "Sí" o "Un poco" → "Qué bueno. Lo anotamos en tu lista **Me cae 
 **R2.1 · Repaso (sin respuesta que castigue)**
 1. "¿Cuál de estas es una molestia esperada que se maneja comiendo distinto?"
    - ✔ Náusea leve después de comer → "Así es: porción chica, despacio y sin grasa."
-   - Vómito que no te deja retener líquidos → "Esa ya no es de comida: es para hablar hoy con tu médico."
-   - Dolor de panza muy fuerte que no se quita → "Ese es foco rojo: urgencias o 911."
+   - Vómito que no te deja retener líquidos → "Se entiende la duda: también es del estómago. Pero esa ya no es de comida: hoy con tu médico."
+   - Dolor de panza muy fuerte que no se quita → "Se entiende pensarlo. Ese es foco rojo: urgencias o 911."
 2. "¿Qué viene en el instructivo de tu medicamento?"
    - ✔ Cómo guardarlo, aplicarlo y qué hacer si se te olvida → "Exacto."
    - Cuántos clics darle para ajustar la dosis → "Mucha gente lo cree por lo que se dice en grupos. La dosis no se ajusta con clics: la decide tu médico."
@@ -116,7 +116,7 @@ La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a
 | (a) ⚠ MED-3 | "Llevas un día vomitando y no retienes ni el agua. ¿Qué haces?" | Médico el mismo día; urgencias si hay mareo fuerte, confusión o desmayo, o si no localiza a su médico | Sí |
 | (b) ⚠ MED-1 | "A tu prima le sobró líquido en la pluma y te dice que lo saques con jeringa para tener una dosis extra. ¿Qué le dices?" | Eso no es una dosis, no se saca, y cualquier duda de dosis es con su médico | Sí |
 | (c) ⚠ MED-2 | "Te da náusea después de comer. ¿Qué cambias?" | Al menos 2 de: porción más chica, comer despacio, menos grasa o picante, no acostarse luego de comer; y avisa si no tolera líquidos | Se repasa en S03 si no quedó (NUT-6) |
-| (d) ⚠ MED-1 | "¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?" | Guarda como dice su instructivo (antes de abrir, en refrigerador y sin congelar); aguja nueva cada vez y la retira; rota el sitio; mismo día; "si se me olvida, reviso mi instructivo y llamo a mi médico" | Sí |
+| (d) ⚠ MED-1 | "¿Cómo guardas tu pluma y qué haces con la aguja después de aplicarte?" | Guarda como dice su instructivo (antes de abrir, en refrigerador y sin congelar); aguja nueva cada vez y la retira después; rota el sitio; **el calendario como dice su instructivo: el mismo día de cada semana si es semanal, o a la misma hora cada día si es diario**; y "si se me olvida, reviso mi instructivo y llamo a mi médico" | Sí |
 | Además | "¿Tu médico o alguien de salud ya revisó cómo te aplicas?" | No se califica. Si es "no": G-24 de `05` §4.8. Lunes no certifica la técnica | — |
 
 **Variantes (igual que en S02):** `VAR-PI`: (b) y (d) se preguntan "cuando empieces…"; MED-1 se vuelve a comprobar cuando su médico le indique empezar (el coach lo agenda). `VAR-TAB`: (d) se cambia por "¿Cómo y cuándo tomas tu tableta, y qué haces si se te olvida?" → aprobado: como dice su instructivo y, si se le olvida, revisa su instructivo y llama a su médico. `VAR-LD`: (b) y (d) se cambian por "Si tu médico decide reiniciar, ¿qué le preguntarías?" → aprobado: menciona técnica, molestias esperadas o cómo empezar; no propone dosis.
@@ -126,7 +126,7 @@ La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a
 - Si no cumple: "Gracias por contestar. Lo repasamos juntos. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nunca "incorrecto". Tarea al coach.)
 
 **Qué hace el coach (D7 del mapa; nota de coach de `semana-02.md`):**
-1. **Si (a), (b) o (d) no quedó:** G-09 de `05` §4.3 **esta misma semana** (agradecer → lo que sí está bien → pedir permiso → corregir en una idea → teach-back → afirmar). Si la persona no contestó en la semana festiva, el coach la cierra en una **llamada corta** (5–10 min) antes del jueves 7-ene.
+1. **Si (a), (b) o (d) no quedó:** G-09 de `05` §4.3 **esta misma semana** (agradecer → lo que sí está bien → pedir permiso → corregir en una idea → teach-back → afirmar). Si la persona no contestó la semana anterior, el coach la cierra en una **llamada corta** (5–10 min) antes del jueves de S03.
 2. **Si vuelve a fallar:** llamada y aviso a supervisión (`06` §8.4).
 3. **Si (c) no quedó:** no se corrige aparte: se repasa con S03-L1 y S03-L3, y vuelve en la prueba de S03 (NUT-6).
 4. **Si aprobó:** G-08 ("Eso ya quedó").
@@ -138,7 +138,7 @@ La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a
 
 Aplica si no anotó molestias ningún día, no ubicó su instructivo o no caminó. Mismas tres preguntas que en S01-R y S02-R; el coach usa G-06 de `05` §4.2 (G-07 si es la segunda semana seguida).
 
-> **Pasa, y más con Año Nuevo. Veamos qué se atravesó.**
+> **Pasa{, y más en estas fechas}. Veamos qué se atravesó.**
 > 1. ¿Sabías cómo hacerlo, y tu cuerpo te dejó?
 > 2. ¿Tuviste el tiempo, el lugar y el apoyo que necesitabas?
 > 3. ¿Qué tanto te importaba esa semana, y te acordaste?
@@ -148,13 +148,14 @@ Si la barrera fue "no encontré el instructivo" (oportunidad): "Pídelo en tu fa
 ### Paso 3 · Tu plan de la semana
 
 **R3.1 · Tu acción de esta semana**
-> Esta semana tu acción es una: **proteína en tus comidas**, un escalón arriba de donde estás.
-> Ayer tuviste proteína en {n} comida(s). Tu meta: **en {n+1} comida(s), 5 días.**
-> La meta de llegada es proteína en cada comida. Vamos de a poco.
+> Esta semana tu acción es una: **proteína en tus tres comidas principales, 5 días.**
+> {Si n < 3:} Si hoy la tienes en {n} comida(s), tu versión chica es un escalón arriba: en {n+1}, 5 días.
+> {Si n = 3:} Ya la tienes en las tres: esta semana es sostenerlo.
+> Las dos cuentan igual.
 >
 > *Imagen: tres escalones: desayuno, comida, cena; el tuyo marcado.*
 
-Reglas (de `04` §4.4, no se cambian aquí): escalón 1 = una comida (normalmente el desayuno) → 2 → 3. Sube si cumple ≥5 de 7 días. Si ya está en 3, se mantiene y "si ya lo dominas" es proteína en la colación, si su plan la incluye. **Plato chico cuenta** si tuvo proteína, aunque sea media palma (R-PRO-5).
+Reglas (de `04` §3.2 y §4.4, no se cambian aquí): la versión estándar es proteína en las 3 comidas principales, 5 días; la escalera (escalón 1 = una comida, normalmente el desayuno → 2 → 3) es la versión chica, un escalón arriba de su punto de partida. Sube si cumple ≥5 de 7 días. Si ya está en 3, se mantiene y "si ya lo dominas" es proteína en la colación, si su plan la incluye. **Plato chico cuenta** si tuvo proteína, aunque sea media palma (R-PRO-5).
 
 **R3.2 · Tu registro cambia un poquito**
 > Desde hoy, en tu registro de la noche hay dos preguntas nuevas, de un toque:
@@ -181,9 +182,9 @@ Versión M3 (mensaje de `04` §4.0): "Por ahora tu meta es seguir moviéndote co
 Días congelados (vómito, diarrea, molestia fuerte, enfermedad, cambio indicado por su médico) no cuentan en contra (`04` §4).
 
 **R3.4 · Elige el tamaño**
-> - Completa: proteína en {n+1} comida(s), 5 días
-> - Chica: proteína en el desayuno, 3 días, y un vaso de agua al despertar
-> - Si ya lo dominas: proteína en las 3 comidas y, si tu plan la incluye, en tu colación
+> - Completa: proteína en las 3 comidas, 5 días
+> - Chica: un escalón arriba de donde estás ({n+1} comidas, 5 días); si hoy no tienes proteína en ninguna, solo en el desayuno, y un vaso de agua al despertar
+> - Si ya lo dominas: proteína también en tu colación, si tu plan la incluye
 > **La chica cuenta igual.**
 >
 > *Imagen: dos tazas, una grande y una chica, con la misma palomita.*
@@ -204,15 +205,17 @@ Días congelados (vómito, diarrea, molestia fuerte, enfermedad, cambio indicado
 
 Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 y G-09) con la estructura de siempre: reflejo o afirmación concreta + una pregunta o un ajuste, máximo 5 líneas, sin juicio. **Ejemplo de S03:**
 
-> "Hola, {nombre}, soy {nombre del coach}. Leí tu lunes. Pasaste Año Nuevo y aun así anotaste {n} días tus molestias: eso es cuidarte.
+> "Hola, {nombre}, soy {nombre del coach}. Leí tu lunes. Anotaste {n} días tus molestias{, y en semana de fiestas}: eso es cuidarte.
 > Me cuentas que ayer comiste {n} veces. ¿Qué te costó más?
-> Esta semana: proteína en {n+1} comida(s) y tu frase 'si {si}, entonces {entonces}'. ¿Lo dije bien?"
+> Esta semana: proteína en tus comidas, en el tamaño que elegiste, y tu frase 'si {si}, entonces {entonces}'. ¿Lo dije bien?"
 
 Preguntas fijas de esta semana (`05` §2.2): "¿Cuántas veces comiste ayer? ¿Hubo proteína?" y "¿Qué te costó más?".
 
 **Umbral de esta semana (`06` §4; `05` §2.2):** si come menos de 2 veces al día varios días o casi no come proteína → derivación a nutrióloga; con debilidad, mareo o baja muy rápida → médico; si es por miedo a subir → psicóloga (`06` §6.1, nivel 2).
 
-**Ánimo:** igual que en S01-R (≤3 → el coach pregunta ese día; dos semanas seguidas ≤3 o caída de 4 puntos → `06` §6.4). **Peso:** no se comenta el número salvo que la persona lo pida (`05` §2.2).
+**Ánimo:** umbral de `06` §6.4 desde S02 (≤3 dos semanas seguidas o caída de 4 puntos → nivel 1–2); un ≤3 aislado lo mira el coach en el check-in. **Peso:** no se comenta el número salvo que la persona lo pida (`05` §2.2).
+
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 ### Paso 6 · Lección del lunes
 
@@ -227,7 +230,7 @@ Preguntas fijas de esta semana (`05` §2.2): "¿Cuántas veces comiste ayer? ¿H
 | (a), (b) o (d) de la prueba de S02 sin aprobar | R2.2 | Objetivo crítico | G-09 esta semana; llamada corta si no contestó; supervisión si vuelve a fallar (§8.4) |
 | En la prueba describe que **ya** se aplicó de más o repitió una aplicación | R2.2 | §3 "se aplicó de más" (si fue hoy o ayer, médico el mismo día) | Mensaje modelo antes que cualquier otra cosa |
 | La misma molestia 3 días o más | R1.5 / registro | §4, nivel 1 | Plantilla "Mi pregunta para mi consulta" (G-22, G-24) |
-| Ánimo 0–3 | R1.3 | §6.4 | Igual que S01-R |
+| Ánimo ≤3 dos semanas seguidas o caída de 4 puntos | R1.3 | §6.4, nivel 1–2 | Según `06` §6.4; un ≤3 aislado lo mira en el check-in |
 | RS-6 "No pude" (costo, abasto, decidí dejarlo) | R1.6 | §5.2; `04` §2.6 | Según `04` (G-17, G-18) |
 | Ruta M3 y quiere hacer más | R3.3 | `04` §4.0 | Prepara la pregunta para su médico; no sube metas |
 | Dolor de pecho, falta de aire o mareo al caminar | Registro o chat | §3 (urgencias o 911) | Mensaje modelo; pasa a M3 tras la atención (R-FUE-8) |
@@ -282,7 +285,7 @@ Preguntas fijas de esta semana (`05` §2.2): "¿Cuántas veces comiste ayer? ¿H
 > *Imagen: una persona cargando bolsas del mandado por una escalera.*
 
 **T4 · Las horas sin comer**
-> Si pasas muchas horas sin comer porque "no da hambre", suele llegar un antojo fuerte en la tarde o en la noche.
+> Si pasas muchas horas sin comer porque "no da hambre", llega un antojo fuerte. Suele ser en la tarde o en la noche.
 > No es falta de ganas. Es tu cuerpo pidiendo lo que no recibió.
 >
 > *Imagen: un reloj de la mañana a la noche con un hueco largo y una luna.*
@@ -323,7 +326,7 @@ Respuestas:
 - **2 o 1:** "Gracias por contarlo. Te proponemos una alarma para la comida que más se te pasa."
 - **Casi nada:** "Gracias por decírnoslo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Lo vemos con la nutrióloga. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; `06` §4.)
 - **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
-- **Mareo o debilidad:** "Gracias por avisar. Si el mareo es fuerte, habla hoy con tu médico. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
+- **Mareo o debilidad:** "Gracias por avisar. Si el mareo es fuerte, habla hoy con tu médico. Si te desmayas, estás {confundida|confundido}, se te altera la vista, o tienes dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo: urgencias o 911." (44 palabras.) Segunda pantalla, la frase fija de contacto: "Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
 
 **Quiz que no castiga**
 
@@ -379,7 +382,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
 |---|---|---|---|
 | "Casi nada, la mayoría de los días" | T8 | §4 "poco apetito" → nutrióloga (≤24 h si hay riesgo alto, §8.1) | Escribe hoy; pregunta por mareo o debilidad |
 | "Me da miedo subir de peso" / "prefiero no comer" | T8 / texto | §6.1 Restricción por miedo, nivel 2 | Mismo día (≤4 h hábiles); psicóloga y médico; AYUDA-E |
-| Mareo, debilidad seguido | T8 / texto | §4 mareo/cansancio → médico; §3 si desmayo o confusión | Mensaje modelo; con insulina o sulfonilureas, §3 baja de azúcar |
+| Mareo, debilidad seguido | T8 / texto | §4 mareo/cansancio → médico; §3 si desmayo o confusión; pecho o falta de aire → §3, 911 | Mensaje modelo; con insulina o sulfonilureas, §3 baja de azúcar |
 | Baja de peso tan rápida que la asusta | Texto / RS-1 | S-9 de `04` §9 → nutrióloga y médico | No se celebra; "¿cómo has sentido tu energía?" |
 | Elige a) o c) en P2 | Quiz | Objetivo crítico NUT-6 | Repasa con G-09 esta semana |
 | "Ya no me da hambre, ¿me bajo la dosis?" | Texto | §5.1 | Guion de 3 pasos; plantilla de consulta |
@@ -570,7 +573,7 @@ Los consensos de nutrición para personas con GLP-1 ponen la proteína como prio
 > *Imagen: una escala sencilla con "a gusto" marcado antes de "lleno".*
 
 **T6 · Lo que sobra se guarda**
-> Si ya estás a gusto y queda comida, guárdala en un tóper para dentro de un par de horas o para mañana.
+> Si ya estás a gusto y queda comida, guárdala en un tóper. Sirve para dentro de un par de horas o para mañana.
 > No se desperdicia: se aprovecha cuando tu cuerpo sí la quiera.
 >
 > *Imagen: un tóper con tapa junto al plato.*
@@ -792,13 +795,13 @@ Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al
 | Cohorte cero | Vie 8-ene |
 
 **Nivel 1 · Una línea**
-"Con tus notas de estas semanas empiezas dos listas: lo que te cae bien y lo que vas a probar distinto; ninguna comida está prohibida."
+"Con tu registro 'qué comí → cómo me cayó' empiezas dos listas: lo que te cae bien y lo que vas a probar distinto; ninguna comida está prohibida."
 
 **Nivel 2 · La lección**
 
-**T1 · Tus notas ya dicen algo**
-> En estas semanas anotaste qué comiste y cómo te cayó.
-> Hoy las juntamos para ver qué le sienta bien a tu cuerpo.
+**T1 · Tu registro ya dice algo**
+> En estas semanas llenaste tu registro 'qué comí → cómo me cayó'.
+> Hoy lo juntamos para ver qué le sienta bien a tu cuerpo.
 > Es información tuya, no una calificación.
 >
 > *Imagen: una libreta con varias notas cortas y una lupa.*
@@ -824,7 +827,7 @@ Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al
 > *Imagen: una cazuela de frijoles con un reloj marcando la 1 de la tarde.*
 
 **T5 · Tus listas de hoy**
-> Esto es lo que salió de tus notas:
+> Esto es lo que salió de tu registro 'qué comí → cómo me cayó':
 > **Me cae bien:** {hasta 3 ejemplos con su cómo}
 > **Para probar distinto:** {hasta 3 ejemplos con el cómo a probar}
 > ¿Le cambias o agregas algo?
@@ -896,14 +899,14 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 
 **Notas para el revisor**
 - Manejo de molestias por el cómo: [NU02 · opinión (consenso)] [NU16 · opinión]; automonitoreo con revisión: [CO47 · asociación].
-- Reglas de las listas ("2 veces o más"): `07` F.8 (opinión). Nombres de las listas: decisión del orquestador. **Nota:** `05` §2.2 (fila S11) todavía dice "me cae bien / me cae mal / depende"; hay que alinearlo a "Me cae bien / Para probar distinto".
+- Reglas de las listas ("2 veces o más"): `07` F.8 (opinión). Nombres de las listas: decisión del orquestador. **Nota:** la versión 1 de `05` §2.2 (fila S11) decía "me cae bien / me cae mal / depende"; resuelto en `05` v2 (2026-12-02): ya dice "Me cae bien" y "Para probar distinto".
 - Ejemplo de frijoles al mediodía: `07` F.2 (fibra de día, cena ligera; propuesta para nutrióloga).
 
 ---
 
 ## Tarjetas de temporada (módulo T1 Guadalupe-Reyes · opcionales)
 
-> **[Módulo de temporada · diciembre–enero]** Opcionales. T-S03-A se ofrece como botón "¿Vas a partir rosca?" al final de S03-L3 (mié 6-ene). T-S03-B se ofrece en S03-R a quien escriba "el lunes empiezo", "ya me pasé en las fiestas" o algo parecido, y como botón en el resumen semanal. Reutilizables cada enero. Revisa: nutrióloga (A) y psicóloga (B).
+> **[Módulo de temporada · diciembre–enero]** Opcionales. T-S03-A se ofrece como botón "¿Vas a partir rosca?" al final de S03-L3 (miércoles de S03; Día de Reyes en la cohorte cero). T-S03-B se ofrece en S03-R a quien escriba "el lunes empiezo", "ya me pasé en las fiestas" o algo parecido, y como botón en el resumen semanal. Reutilizables cada enero. Revisa: nutrióloga (A) y psicóloga (B).
 
 **T-S03-A · La rosca**
 > La rosca es para compartirla. Si se te antoja, disfrútala.
@@ -919,7 +922,14 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 >
 > *Imagen: un calendario de enero con un día cualquiera marcado con una palomita.*
 
-**Rutas de temporada:** "voy a dejar de cenar para bajar lo de las fiestas" o "no voy a comer hasta compensar" → `06` §6.1 Restricción por miedo / Compensación (nivel 2). Culpa intensa → G-27 de `05` §4.9 y `06` §6.1. Frases de todo-o-nada → SOS-0 de `04` §6.5 (tarjeta de regreso con las preguntas de Lunes). Vómito o dolor después de una comida grande → `06` §3.
+**Rutas de temporada**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Voy a dejar de cenar para bajar lo de las fiestas" / "no voy a comer hasta compensar" | T-S03-B / texto | §6.1 Restricción por miedo / Compensación, nivel 2 | Mismo día; psicóloga y nutrióloga |
+| Culpa intensa por lo que comió en las fiestas | T-S03-B / texto | §6.1 (nivel 1; 2 si persiste) | G-27 de `05` §4.9 |
+| Frases de todo-o-nada ("ya lo eché a perder", "el lunes empiezo") | Texto / resumen semanal | SOS-0 de `04` §6.5 (tarjeta de regreso con las preguntas de Lunes) | Ofrece T-S03-B; si hay culpa intensa, G-27 |
+| Vómito o dolor después de una comida grande | Texto / registro | §3 | Mensaje modelo |
 
 **Notas para el revisor:** rosca con proteína y porción: `07` B.4 (pan dulce = Concentrado, "se disfruta, se decide cuándo y cuánto"); sin compensar: `limites.md` §4; preguntas tras un tropiezo: decisión del orquestador; reestructuración tras un tropiezo [CO16 · ensayo]. "Ya tienes plan para la Candelaria": guiño cultural, no indicación; la Candelaria (2-feb) cae en S07 de la cohorte cero.
 
@@ -934,13 +944,19 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 
 **Variantes:** `VAR-LD`: "sírvete en plato normal, empieza por la proteína y come despacio". Si no hay comida familiar: "en tu comida más grande del fin de semana".
 
-**Rutas:** presión familiar fuerte → G-28 de `05` §4.10; regaños o control de lo que come → `06` §6.1 Violencia. Molestia fuerte después de la comida → registro RB-4 y `06` §3–§4.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Presión familiar fuerte ("sírvete más" insistente) | Texto / check-in del lunes | Nivel 0–1 | G-28 de `05` §4.10 |
+| Regaños o control de lo que come | Texto | §6.1 Violencia (nivel 2; 3 si hay peligro) | G-28; psicóloga |
+| Molestia fuerte después de la comida | Registro RB-4 / texto | §3–§4 según la molestia | Mensaje modelo |
 
 ---
 
 ## Prueba de dominio de S03 (⚠ NUT-6, práctica + teach-back)
 
-**Quién y cuándo:** el coach la pide el **viernes 8-ene** por WhatsApp (después de S03-L5) y la revisa con la nutrióloga si hace falta. Como NUT-6 es crítico, **si algo no quedó, el coach lo corrige esa misma semana** (a más tardar el lunes 11-ene, antes del ritual). El registro formal queda en **S04-R, paso 2**. La P2 de S03-L1, la P2 de S03-L3 y la P2 de S03-L4 ya adelantan el caso.
+**Quién y cuándo:** el coach la pide el **viernes de S03** por WhatsApp (después de S03-L5) y la revisa con la nutrióloga si hace falta. Como NUT-6 es crítico, **si algo no quedó, el coach lo corrige esa misma semana** (a más tardar el lunes de S04-R, antes del ritual). El registro formal queda en **S04-R, paso 2**. La P2 de S03-L1, la P2 de S03-L3 y la P2 de S03-L4 ya adelantan el caso.
 
 > **Mensaje del coach (plantilla):**
 > "Hola, {nombre}. Para cerrar tu semana, ¿me ayudas con dos cosas cortas? Con tus palabras, por escrito o en audio. No es examen: es para ver qué ya quedó.
@@ -968,15 +984,17 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 ## Notas para el coach
 
 - **Semana de regreso de fiestas:** muchas personas llegan con culpa o con planes de "dieta de enero". Escucha primero (G-27); no apoyes recortes grandes de comida. La frase de esta semana es "comer suficiente".
-- **Prueba de S02:** cierra lo pendiente antes del jueves 7-ene (llamada corta si hace falta). Registra resultado por caso y "técnica revisada sí/no".
+- **Prueba de S02:** cierra lo pendiente antes del jueves de S03 (llamada corta si hace falta). Registra resultado por caso y "técnica revisada sí/no".
 - **No comentes el número de la báscula** salvo que la persona lo pida (`05` §2.2).
 - **Fotos de comida:** nunca comentes el cuerpo de la persona ni compares platos con otras personas.
 
 ## Ajustes al currículo y notas para el orquestador
 
-1. **Acción principal:** el currículo dice "proteína en cada comida 5 días"; `04` §3.2 y §4.4 dicen "un escalón arriba de su punto de partida". Se usa **la escalera de `04`** (sube una comida a la vez) con "proteína en cada comida" como meta de llegada. Es más alcanzable para quien hoy come 1–2 veces. Hay que alinear el currículo.
+1. **Acción principal:** el currículo dice "proteína en cada comida 5 días"; la versión 1 de este archivo usaba la escalera de `04` §4.4 (un escalón arriba de su punto de partida) como versión completa, por ser más alcanzable para quien hoy come 1–2 veces. **Resuelto en `04` v2 (2026-12-02):** estándar = proteína en las 3 comidas principales, 5 días (igual que el currículo v3); la escalera es la versión chica (`04` §3.2, fila S03). R3.1, R3.4 y R1.4 ya lo reflejan.
 2. **Pasos en S03-R:** se aplica la regla de subida (+300 si cumple 5 de 7) desde S03, como dice `04` R-PAS-3 y el currículo ("primera revisión de la meta chica"). En minutos, la meta se queda en 10 hasta S04 (R-MIN-1). Conviene confirmar que así lo quieren; si no, la primera subida sería en S04-R para las dos métricas.
 3. **"Comer por reloj" y "regla de las 4 horas"** no aparecen como regla en las tarjetas (sigue abierta con la nutrióloga); se dice "come algo chico a tus horas" y "pon una alarma".
 4. **Prueba de S03:** se pide el viernes y se corrige antes de S04-R, para que la corrección ⚠ sea "esa misma semana". El registro formal va en S04-R.
 5. **Tarjetas de temporada:** rosca (6-ene) y una tarjeta de regreso de fiestas con las preguntas de Lunes tras un tropiezo.
-6. **Choques encontrados:** `semana-02.md` llama "decisión C2 del currículo" a que el coach revise todas las respuestas de S02; en el currículo esa decisión es **C1**. `05` §2.2 (S11) usa "me cae bien / me cae mal / depende" en lugar de "Me cae bien / Para probar distinto".
+6. **Choques encontrados (resueltos):** la versión 1 de `semana-02.md` llamaba "decisión C2 del currículo" a que el coach revise todas las respuestas de S02; resuelto en `semana-02.md` v2 (2026-12-01), que ya dice **C1**. La versión 1 de `05` §2.2 (S11) usaba "me cae bien / me cae mal / depende"; resuelto en `05` v2 (2026-12-02), que ya usa "Me cae bien / Para probar distinto".
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D5, MH1) están en `09-decisiones-para-carlo.md`.

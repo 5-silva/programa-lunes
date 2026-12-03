@@ -1,6 +1,6 @@
 # Lecciones de Lunes: formato y convenciones
 
-Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
+Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-02 (versión 3: excepción de piezas cortas en la regla 3; versión 2: 2026-12-01, con cambios de la revisión de la segunda corrida)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Ninguna lección se manda a una persona hasta que la apruebe quien dice su encabezado.
 >
@@ -40,7 +40,7 @@ Un archivo por semana del núcleo: `semana-XX.md`, con dos dígitos. Consolidaci
 
 1. **Encabezado** (tabla): ID, título, verbo(s), objetivos del mapa, duración, quién revisa, estado, pieza del programa que enseña, fecha en la cohorte cero.
 2. **Nivel 1 · Una línea:** el mensaje de WhatsApp de una frase (lo que recibe quien no abre la lección). Si dice "Lunes", "peso", "medicamento" u "obesidad", lleva debajo su **variante discreta** (regla 3).
-3. **Nivel 2 · La lección:** 5 a 9 tarjetas, una idea por tarjeta, **máximo 50 palabras** de enunciado por tarjeta (sin contar la nota de imagen). En las tarjetas de interacción las opciones no cuentan para el tope, pero son **máximo 7**.
+3. **Nivel 2 · La lección:** 5 a 9 tarjetas, una idea por tarjeta, **máximo 50 palabras** de enunciado por tarjeta (sin contar la nota de imagen). En las tarjetas de interacción las opciones no cuentan para el tope, pero son **máximo 7**. Excepción (módulos de regreso RR y de temporada T): piezas cortas de 3 o 4 tarjetas, de acción o de reenganche, o que reutilizan tarjetas del núcleo; cada archivo declara cuáles en sus notas para el orquestador.
 4. **Interacción:** al menos una (elegir, escribir, mandar audio). Las opciones **sensibles** se marcan `(sensible → ruta)` y nunca llevan a la misma pantalla que las demás (`06` §6.4).
 5. **Quiz que no castiga:** 1–3 preguntas.
 6. **Acción fuera de la app:** qué, cuándo y dónde + **versión chica** para días difíciles.

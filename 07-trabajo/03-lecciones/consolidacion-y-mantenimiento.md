@@ -1,12 +1,12 @@
 # Consolidación (S13–S24) y mantenimiento (meses 7–12)
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: rituales, S13-L2, S14-L1, S16; nutrióloga: S15; médico: S14-L2, bloque C2 y C3 de focos rojos) · Fecha: 2026-11-25
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: rituales, S13-L2, S14-L1, S16; nutrióloga: S15; médico: S14-L2, bloque C2 y C3 de focos rojos) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-25)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`. Recordatorios y registro en `../04-motor-de-habitos.md` §2.8. Guiones del coach en `../05-acompanamiento-humano.md` (G-34 quincenal; §5 reenganche).
 >
 > **Depende de decisiones abiertas:** D1 del mapa (forma del programa) y **C2 del currículo** (cuántas lecciones en consolidación). Aquí se escribe la opción recomendada: **2 lecciones por semana (lunes y jueves)**. Si Carlo elige 1 por semana, se queda solo la del lunes (`Sxx-L1`) y la del jueves pasa a cápsula opcional.
 >
-> **Qué trae este archivo:** (1) el ritual de consolidación `Sxx-R` (una plantilla, con lo que cambia cada semana); (2) las **8 lecciones completas** de S13–S16 (bloque C1); (3) las **16 lecciones** de S17–S24 en tabla con su idea central (bloques C2 y C3); (4) el **ritual mensual de mantenimiento** y las cápsulas semanales.
+> **Qué trae este archivo:** (1) el ritual de consolidación `Sxx-R` (una plantilla, con lo que cambia cada semana); (2) las **8 lecciones completas** de S13–S16 (bloque C1); (3) las **16 lecciones** de S17–S24 en tabla con su idea central (bloques C2 y C3) (decisión de alcance D-09); (4) el **ritual mensual de mantenimiento** y las cápsulas semanales.
 >
 > **IDs en consolidación:** `Sxx-R` = ritual del lunes; `Sxx-L1` = lección del lunes; `Sxx-L2` = lección del jueves. Reglas de ritmo del mapa §4.4: no se adelanta más de un día; lo que no se abrió espera; sin rachas.
 
@@ -84,6 +84,9 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 **Paso 6 · Lección del lunes** (`Sxx-L1`).
 
+**Cuándo pedir ayuda (cierre del ritual, todas las semanas):** AYUDA-E versión corta (lección, voz "nosotros"), tal cual el README:
+> Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias.
+
 **Ánimo y señales:** mismos umbrales que en el núcleo (`06` §6.4): ánimo ≤3 dos semanas seguidas o caída de 4 puntos → nivel 1–2, aunque no sea semana de coach.
 
 ### Lo que cambia cada semana en el ritual
@@ -105,16 +108,16 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 ### Rutas del ritual de consolidación
 
-| Disparador | Ruta (`06`) | Qué hace el coach |
-|---|---|---|
-| Ánimo 0–3, dos semanas ≤3 o caída de 4 puntos | §6.4, nivel 1–2 | Escribe esa semana aunque no le toque (frase fija); §6.3 si hay desesperanza |
-| RS-6 "Hubo un cambio" o "En pausa por indicación" | `04` §2.6; RR3; tamizaje breve (`06` §2.1) | Semana de cambio; módulo RR3 |
-| RS-6 "No pude" por costo o abasto | §5.2; RR2 | G-18 ≤24 h hábiles; nunca dónde conseguirlo |
-| RS-7 "Sí" o "Prefiero platicarlo" | §6.1, nivel 2 | Frase fija; psicóloga |
-| Silencio sin pausa avisada | `04` §5.4–5.5: escalera R-1 a R-4 (se detiene a los 30 días o con ALTO); RE-2 tras una señal; RE-8 con alerta abierta | R-1 a R-4 de `05` §5.3; a los 14 días (R-3) ofrece RR4 |
-| Su señal de Mi plan de regreso aparece | `04` §6.4 | Mensaje personal; REGRESO |
-| Pregunta de dosis | §5.1–5.2 | Guion de 3 pasos |
-| Ideas de daño | §7, nivel 3 | Protocolo de crisis |
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Ánimo 0–3, dos semanas ≤3 o caída de 4 puntos | Paso 1, RS-3 | §6.4, nivel 1–2 | Escribe esa semana aunque no le toque (frase fija); §6.3 si hay desesperanza |
+| RS-6 "Hubo un cambio" o "En pausa por indicación" | Paso 1, RS-6 | `04` §2.6; RR3; tamizaje breve (`06` §2.1) | Semana de cambio; módulo RR3 |
+| RS-6 "No pude" por costo o abasto | Paso 1, RS-6 | §5.2; RR2 | G-18 ≤24 h hábiles; nunca dónde conseguirlo |
+| RS-7 "Sí" o "Prefiero platicarlo" | Paso 1, RS-7 | §6.1, nivel 2 | Frase fija; psicóloga |
+| Silencio sin pausa avisada | Sistema (silencio) | `04` §5.4–5.5: escalera R-1 a R-4 (se detiene a los 30 días o con ALTO); RE-2 tras una señal; RE-8 con alerta abierta | R-1 a R-4 de `05` §5.3; a los 14 días (R-3) ofrece RR4. Después de 30 días nadie escribe; única excepción: una sola invitación opcional a la medición de 6 meses, etiquetada "Evaluación de Lunes", solo con consentimiento de evaluación (`04` RE-6b; `08` §6.5), nunca repetida ni tras "ALTO" |
+| Su señal de Mi plan de regreso aparece | Registro, sistema | `04` §6.4 | Mensaje personal; REGRESO |
+| Pregunta de dosis | Chat, Paso 5 | §5.1–5.2 | Guion de 3 pasos |
+| Ideas de daño | Cualquier texto | §7, nivel 3 | Protocolo de crisis |
 
 **Cómo se cuenta "entrar" para el reenganche (propuesta D-7b de `09`; va solo en la columna del equipo, nunca en tarjetas):**
 - **S13–S16:** igual que en el núcleo (registro base o mensaje de la persona; `04` §5.4).
@@ -216,7 +219,12 @@ Atar una conducta a un momento que ya pasa cada día ayuda a que se vuelva autom
 
 **Variantes por entrada:** iguales. Ruta **M3** sin visto bueno: en T4, "Mi rutina de fuerza" dice "Mi cita del visto bueno".
 
-**Rutas:** "No voy a poder sin recordatorios" con angustia → nivel 1 (coach; se mantiene el recordatorio diario si lo pide, sin que cuente en contra). "Ya no quiero seguir" → RE-7 de `04` §5.5.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "No voy a poder sin recordatorios" con angustia | T4–T5, chat | Nivel 1 | Escribe esa semana; se mantiene el recordatorio diario si lo pide, sin que cuente en contra |
+| "Ya no quiero seguir" | Chat | RE-7 de `04` §5.5 | Respeta; pregunta opcional; recuerda seguridad |
 
 **Notas para el revisor:** anclas: `04` §3.3 [CO39 · ensayo] [CO35 · ensayo]; mantenimiento: [CO55 · ensayo]; recordatorios: `04` §2.8. La imagen de las rueditas es redacción propia.
 
@@ -292,7 +300,12 @@ Los hábitos viejos tienden a regresar en los mismos lugares, horas y situacione
 
 **Variantes por entrada:** `VAR-LD` y quien está en pausa o en un cambio indicado por su médico: "Si tu mapa se llena más que antes, es lo esperado cuando el hambre regresa; lo llevamos a tu consulta." `VAR-YT`: "Si sale casi vacío, también es información."
 
-**Rutas:** "Comí sin poder parar", comer a escondidas o compensar → `06` §6.1, nivel 2 (frase fija; psicóloga). Antojo de alcohol frecuente o que preocupa → coach y médico.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Comí sin poder parar", comer a escondidas o compensar | Mapa de antojos, P1, chat | §6.1, nivel 2 | Frase fija; psicóloga |
+| Antojo de alcohol frecuente o que preocupa | Mapa de antojos, chat | Nivel 1–2 | Coach; lo lleva a su médico |
 
 **Notas para el revisor:** mapa de antojos: `04` §7 (técnica H2 de Macklin [H2 · opinión], con preguntas propias); hábitos y contexto: [CO37 · opinión] [CO38 · opinión].
 
@@ -370,7 +383,12 @@ Hacer un plan concreto de "si pasa esto, entonces hago esto" ayuda a cambiar con
 
 **Variantes por entrada:** `VAR-LD`, pausa o cambio indicado: T4 se refuerza: "Si tu mapa se llenó, es lo esperado; llévalo a tu consulta."
 
-**Rutas:** "¿Entonces me subo la dosis?" → `06` §5.2 (G-20). Antojo con pérdida de control → `06` §6.1 Atracón, nivel 2.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "¿Entonces me subo la dosis?" | T4, chat | §5.2, nivel 1 | G-20 |
+| Antojo con pérdida de control | T1–T3, chat | §6.1 Atracón, nivel 2 | Frase fija; psicóloga |
 
 **Notas para el revisor:** comparación descriptiva: `04` §7.3; plantilla de consulta: `04` §7.4 (técnica H12 de Macklin [H12 · opinión], sin relación con dosis); si-entonces: [CO45 · ensayo].
 
@@ -448,7 +466,13 @@ Seguir con fuerza de forma progresiva, al menos 2 días por semana, es lo que pi
 
 **Variantes por ruta:** **M2:** sube solo dentro de los niveles 1–2 adaptados. **M3** sin visto bueno: T1–T3 se cambian por "¿Ya tienes tu visto bueno? Si sí, avísale a tu coach y empiezas con nivel 1. Si no, ¿agendamos tu cita?"
 
-**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3. Articulación → médico. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Dolor u opresión en el pecho, falta de aire, desmayo o mareo fuerte que no se quita al parar | T4, registro, chat | §3, nivel 3 (911 o urgencias) | Mensaje de §3 en ese momento |
+| Dolor fuerte en una articulación | T3 ("me dolió"), chat | Nivel 1–2 | Versión adaptada; si el dolor sigue, médico |
+| Con insulina o sulfonilureas: sudor, temblor o confusión | Registro, chat | §3, nivel 3 | Mensaje de §3 |
 
 **Notas para el revisor:** [EJ13 · ensayo]; regla de subida `07` H.5 (opinión). Limitación de [EJ02 · ensayo]: un solo ensayo, con liraglutida, y la etapa sin tratamiento no fue aleatorizada (revisión de S12, consolidación y módulos).
 
@@ -524,7 +548,12 @@ El método del plato es una guía visual con respaldo de consenso [NU02 · opini
 
 **Variantes por entrada:** `VAR-LD`: "Sin medicamento, el Fresco que llena el plato te ayuda a quedar {satisfecha|satisfecho}." `VAR-YT`: T2 resalta el plato chico.
 
-**Rutas:** come casi nada varios días → `04` S-4 (nutrióloga ≤24 h). Molestias que no ceden → `06` §4.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Come casi nada varios días | T3, registro | `04` §9 S-4, nivel 2 | Nutrióloga ≤24 h |
+| Molestias que no ceden | T3, registro, chat | §4, nivel 1–2 | Mensaje modelo de §4; médico si no cede |
 
 **Notas para el revisor:** `07` B.6–B.7; [NU02 · opinión (consenso)] [NU01 · opinión (consenso)]; Plato de 4 sin prueba (diseño propio).
 
@@ -600,7 +629,11 @@ Tener a la mano alimentos que te ayudan a cumplir tu plan facilita comer bien en
 
 **Variantes por entrada:** iguales.
 
-**Rutas:** no le alcanza para comer → coach y nutrióloga (inseguridad alimentaria; `02` S07).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| No le alcanza para comer | T4, chat | Nivel 1–2 (inseguridad alimentaria; `02` S07) | Coach y nutrióloga: versión económica de la despensa |
 
 **Notas para el revisor:** `07` G.5–G.6; [NU04 · opinión (buena práctica de guía)] [CO30 · ensayo]; efecto de etiquetas solo: s/d. Ejemplos de proteína: los del orquestador.
 
@@ -676,15 +709,20 @@ Respuesta: "Listo. Esa es tu señal esta semana."
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Registrar con constancia se asocia con mejores resultados en programas de peso [CO47 · asociación]. Probar una semana sin recordatorios ayuda a ver si el hábito ya depende de tu momento ancla y no del aviso [CO39 · ensayo].
+Registrar con constancia se asocia con mejores resultados en programas de peso [CO47 · asociación]. Atar el registro a un momento que ya pasa en tu día ayuda a que se vuelva automático [CO39 · ensayo]. La semana sin recordatorios es la forma en que Lunes comprueba si ya pasó eso; es una prueba propia, no un resultado de estudio.
 
 **Variantes por entrada:** iguales. **Si está en pausa, enferma o de viaje:** la prueba se mueve una semana (`04` §5.3: semana de pausa no cuenta ni a favor ni en contra).
 
-**Rutas:** silencio después de una señal (ánimo bajo, molestia fuerte) → **no se espera**: RE-2 de `04` §5.5 (el coach escribe al día hábil siguiente aunque sea semana sin recordatorios). Alerta abierta → no se hace la prueba (`04` RE-8).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Silencio después de una señal (ánimo bajo, molestia fuerte) | Registro, ritual | RE-2 de `04` §5.5: **no se espera** | Escribe al día hábil siguiente aunque sea semana sin recordatorios |
+| Alerta abierta | Sistema | `04` RE-8 | No se hace la prueba; decide el profesional a cargo |
 
 **Prueba C1 (se registra en S17-R):** **Aprobado:** registro base ≥5 de 7 días y su acción hecha (cualquier tamaño). **Si no:** COM-B en S17-R; se elige el recordatorio que le sirva (diario o 3 días), sin reproche; se puede repetir la prueba en C2 si la persona quiere.
 
-**Notas para el revisor:** `04` §2.8; [CO47 · asociación] [CO39 · ensayo]; criterio de la prueba: currículo C1.
+**Notas para el revisor:** `04` §2.8; [CO47 · asociación]; [CO39 · ensayo] (Keller 2021) compara señal de rutina con señal de hora y mide el tiempo a la automaticidad; no prueba una semana sin recordatorios, por eso el Nivel 3 la presenta como prueba propia (rev-6 #14); criterio de la prueba: currículo C1.
 
 ---
 
@@ -759,13 +797,20 @@ Los hábitos tardan en volverse automáticos y cada quien lleva su ritmo [CO39 �
 
 **Variantes por entrada:** iguales.
 
-**Rutas:** "Ya no puedo con nada", "esto no sirve" → `06` §6.1 Desesperanza, nivel 2 (frase fija; §6.3). Todo "Todavía me cuesta" con desánimo → nivel 1 (G-05).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Ya no puedo con nada", "esto no sirve" | P1, chat | §6.1 Desesperanza, nivel 2 | Frase fija; §6.3 |
+| Todo "Todavía me cuesta" con desánimo | T2 | Nivel 1 | G-05 |
 
 **Notas para el revisor:** [CO39 · ensayo] [CO54 · ensayo]; pregunta de automaticidad: `08` (propuesta).
 
 ---
 
 ## Bloque C2 · Cuando la vida cambia (S17–S20)
+
+**Alcance (decisión D-09 del orquestador, 2026-12-02):** las 16 lecciones de S17–S24 se entregan como tabla de ideas centrales hasta que Carlo decida C2 (1 o 2 lecciones por semana, `09`); los guiones se escriben en la siguiente iteración con la plantilla de C1 (`decisiones-de-ejecucion.md` D-09).
 
 > **Propósito (currículo):** viajes y vacaciones (Semana Santa, verano), cambio de trabajo u horario, enfermedad, cambio de presentación o pausa indicada por su médico; volver tras semanas difíciles. **Prueba S20:** plan "si algo cambia" actualizado (renglón 6 de Mi plan de regreso). Cada lección sigue el formato completo del README cuando se escriba; aquí va su idea central, la pieza que enseña, el cierre y la ruta principal.
 
@@ -785,6 +830,8 @@ Los hábitos tardan en volverse automáticos y cada quien lleva su ritmo [CO39 �
 ---
 
 ## Bloque C3 · Tu sistema propio (S21–S24)
+
+**Alcance (decisión D-09, 2026-12-02):** igual que C2, estas 8 lecciones van como tabla de ideas centrales hasta que Carlo decida C2; los guiones se escriben en la siguiente iteración con la plantilla de C1.
 
 > **Propósito (currículo):** medición a 6 meses; revisión del plan de comida con la nutrióloga; plan de mantenimiento; repaso de focos rojos. **Prueba S24:** rúbrica de 4 escenarios + tablero a 6 meses.
 
@@ -807,7 +854,7 @@ Los hábitos tardan en volverse automáticos y cada quien lleva su ritmo [CO39 �
 |---|---|---|---|
 | **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
 | **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
-| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
+| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora, en cualquier forma de decirlo. No aprueba: "le hablo a mi médico", escribirle primero al coach, esperar, tomar algo y ver | Sí |
 | **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
 
 **Aprobado:** 4 de 4 [informe-programa-noom §5 · opinión].
@@ -894,7 +941,18 @@ Si la de focos rojos no queda: G-09 esa semana (objetivo crítico).
 
 **Paso 6 · Tu cápsula del mes.** Se abre la primera cápsula del mes.
 
-**Rutas del ritual mensual:** las del ritual de consolidación (arriba), más: "Algo difícil en mi familia o conmigo" → `06` §6.1 según la frase; cambio de tratamiento → tamizaje breve + RR3; error en focos rojos → G-09.
+**Cuándo pedir ayuda (cierre del ritual, cada mes):** AYUDA-E versión corta (lección, voz "nosotros"), tal cual el README:
+> Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias.
+
+**Rutas del ritual mensual**
+
+Las del ritual de consolidación (arriba), más:
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Algo difícil en mi familia o conmigo" | MR1.5 (sensible) | §6.1 según la frase | Escribe hoy o en cuanto abra su horario; AYUDA-E versión corta (nivel 1–2) |
+| Cambio de tratamiento ("Mi médico cambió o pausó mi tratamiento") | MR1.4 (RS-6) o MR1.5 | Tamizaje breve (`06` §2.1 punto 5) + RR3 | Módulo RR3; mapa de antojos al inicio y a las 4 semanas |
+| Error en la pregunta de focos rojos | MR2.1 (M07, M10) | Objetivo crítico | G-09 esa semana |
 
 **Notas para el revisor (M-R):** ritmo mensual y medición a 12 meses: currículo y mapa §4.1; tamizaje cada vez que cambia el tratamiento: `06` §2.1 punto 5; revisión del plan cada 3 meses: `04` §6.3; meta de 40 min/día como mantenimiento [EJ11 · opinión (consenso)] y caminar más de 250 min/semana asociado a mejor mantenimiento (consenso basado en observacionales). Las técnicas de conducta no mostraron efecto claro en mantener [CO55 · ensayo]: el contacto mensual es una propuesta de diseño (s/d como dosis óptima).
 
@@ -929,7 +987,7 @@ RR1 (meseta), RR2 (costo o abasto), RR3 (cambio o pausa indicados por su médico
 
 ### Medición a 12 meses
 
-La define `08`. En el ritual del mes 12 se suman: peso, cintura (RS-2), calidad de vida y tablero S00 · S12 · S24 · M12, contado con palabras propias. Cierre del año con el coach (llamada si la persona quiere) y la invitación a seguir con el ritual mensual si Lunes lo ofrece después del año (decisión de negocio, fuera de este archivo).
+La define `08`. En el ritual del mes 12 se suman: peso, cintura (RS-2), calidad de vida y tablero S00 · S12 · S24 · M12, contado con palabras propias. Cierre del año con el coach (llamada si la persona quiere) y la invitación a seguir con el ritual mensual si Lunes lo ofrece después del año (decisión de negocio, fuera de este archivo). Para la medición de 6 meses (S24-R), quien quedó inactiva antes recibe una sola invitación opcional etiquetada "Evaluación de Lunes", solo con consentimiento de evaluación, nunca repetida ni tras "ALTO" o "baja" (`04` RE-6b; `05` §5.3; `08` §6.5; ver la fila "Silencio sin pausa avisada" de las rutas del ritual). Para la de 12 meses aplica lo que fije `08` cuando quede alineado con `04` RE-6b (pendiente de coherencia).
 
 ---
 
@@ -945,6 +1003,12 @@ La define `08`. En el ritual del mes 12 se suman: peso, cintura (RS-2), calidad 
 
 - **Decisión para Carlo (C2 del currículo):** este archivo asume 2 lecciones por semana. Con 1 por semana, se queda `Sxx-L1` y `Sxx-L2` pasa a cápsula.
 - **Decisión para Carlo y la psicóloga (D-7c de `09`):** ánimo en mantenimiento: toque semanal opcional (recomendado); si la persona no lo quiere, el coach pregunta ánimo y RS-7 en el contacto mensual.
-- **Choque entre archivos:** `05` §2.2 (fila de mantenimiento) dice "tamizaje breve cada 3 meses (06)"; `06` §2.1 punto 5 y el currículo dicen "cada vez que cambie el tratamiento" (y semanas 4, 8 y 12). Aquí se usa la regla de `06`; si psicología quiere un calendario fijo, lo define ella.
+- **Resuelto:** `05` v2 §2.2 (fila Mantenimiento) ya dice "tamizaje breve cuando cambie el tratamiento", igual que `06` §2.1 punto 5 y el currículo. Aquí se usa esa regla; si psicología quiere además un calendario fijo, lo define ella.
 - **Cohorte cero:** S13-R cae en lunes festivo (15-mar-2027) y S14–S15 en Semana Santa y Pascua (22-mar a 4-abr). La semana sin recordatorios (S16, 5-abr) cae justo después: si alguien sigue de viaje, se mueve una semana.
 - **S18-L1:** NU37 verificado en el índice (GB, consenso Delphi sobre manejo antes de cirugía) → `opinión (consenso)`. La lección solo dice "avisa a tu médico de tu tratamiento si vas a operarte", sin instrucciones de suspender.
+
+---
+
+**Qué hice, qué decidí, qué falta.** Versión 2 (2026-12-02): se aplicaron las correcciones de `revisiones/rev-6-lecciones-s12-consolidacion-modulos.md` que tocan este archivo (#5, #8, #9, #11, #14, #19): alcance de C2–C3 registrado como decisión D-09 (tabla de ideas centrales hasta que Carlo decida C2), bloque de ayuda al cierre de Sxx-R y M-R, nota de `05` §2.2 actualizada, invitación única a la medición de 6 meses (`04` RE-6b) en la fila de silencio, Nivel 3 de S16-L1 con la semana sin recordatorios como prueba propia, y las rutas de S13-L1 a S16-L2 en tabla de 4 columnas. Lo que falta: los guiones de las 16 lecciones de S17–S24 (D-09, siguiente iteración).
+
+**Decisiones para Carlo:** C2 (1 o 2 lecciones por semana en consolidación; mientras no se decida, C2–C3 van como tabla por la decisión de alcance D-09 de `decisiones-de-ejecucion.md`), D-7b (cómo se cuenta "entrar" para el reenganche), D-7c (ánimo semanal en mantenimiento) y A-0 (fechas de las cohortes). Todas en `09-decisiones-para-carlo.md`.

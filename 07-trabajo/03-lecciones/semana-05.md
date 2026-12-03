@@ -1,6 +1,6 @@
 # Semana 5 · Tu Plato de 4 y tus números
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: toda la semana; médico: S05-L5 y rutas de movimiento de S05-R; psicóloga con cédula: reglas de exclusión y suspensión del registro detallado, S05-L4) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrióloga con cédula: toda la semana; médico: S05-L5 y rutas de movimiento de S05-R; psicóloga con cédula: reglas de exclusión y suspensión del registro detallado, S05-L4) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`; registro detallado (RD) y metas en `../04-motor-de-habitos.md` §2.9 y §4; guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID); sistema de comida en `../07-nutricion-y-movimiento.md` §B, §D y §G.2–G.4; fuerza en §H.5.
 >
@@ -84,7 +84,7 @@ Respuestas: "Me dolió una articulación" → "Gracias por decirlo. ¿Dónde? Es
    - Descanso y sigo → "Se entiende no querer exagerar. Esto no espera: 911 o urgencias."
 2. "¿Qué te dice más de cómo vas?"
    - ✔ La dirección de varias semanas → "Exacto."
-   - La pesada de hoy → "Un dato solo dice poco; mira varias semanas."
+   - La pesada de hoy → "Se entiende mirarla. Un dato solo dice poco; mira varias semanas."
 
 *R2.1-1 repasa MED-3 ⚠: si elige la segunda opción, tarea al coach (G-09) esta semana.*
 
@@ -119,7 +119,7 @@ Si fue "no supe hacer un ejercicio" (capacidad): tarjeta "Para saber más" de S0
 
 **R3.1 · Tu acción de esta semana**
 > Esta semana tu acción es **conocer de cerca lo que comes**: 3 días de registro detallado, dos entre semana y uno de fin de semana.
-> Son unos 5 minutos al día. Mandas foto o 3 palabras, con la medida de tu mano.
+> Son unos 10 minutos al día. Mandas foto o 3 palabras, con la medida de tu mano.
 > No cambies nada: queremos ver tu día real.
 >
 > *Imagen: un celular con la foto de un plato y "pollo, una palma; 2 tortillas".*
@@ -149,9 +149,9 @@ Versión M3:
 Si "Ya me lo dio": "¡Qué bien! Tu coach lo anota y desde el lunes armamos tu plan." (El coach confirma qué le indicó su médico y cambia la ruta a M2 o M1; `04` §4.0.)
 
 **R3.4 · Elige el tamaño**
-> - Completa: 3 días de registro detallado (2 entre semana y 1 de fin de semana)
-> - Chica: 1 día de registro, solo con fotos
-> - Si ya lo dominas: tus 3 días y, antes de que te lo devuelva tu nutrióloga, lees tú tu registro: ¿de dónde vino tu proteína?
+> - Completa: 3 días de registro detallado (2 entre semana y 1 de fin de semana) y tus 2 sesiones de fuerza
+> - Chica: 1 día de registro, solo con fotos, y 1 sesión de fuerza
+> - Si ya lo dominas: tus 3 días, lees tú tu registro antes de que te lo devuelva tu nutrióloga y, si te toca, subes un escalón de fuerza
 > **La chica cuenta igual.**
 >
 > *Imagen: tres días marcados en un calendario, uno de ellos sábado.*
@@ -178,7 +178,9 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08, G-09). **Ejemplo de S05:**
 
 Preguntas fijas de esta semana (`05` §2.2): "¿De dónde vino tu proteína?" (cuando vuelva el registro) y "¿Cómo te sentiste registrando?".
 
-**Ánimo:** igual que en S01-R. **Peso:** no se comenta el número salvo que la persona lo pida.
+**Ánimo:** umbral de `06` §6.4 desde S02 (≤3 dos semanas seguidas o caída de 4 puntos → nivel 1–2); un ≤3 aislado lo mira el coach en el check-in. **Peso:** no se comenta el número salvo que la persona lo pida.
+
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 ### Paso 6 · Lección del lunes
 
@@ -193,7 +195,7 @@ Preguntas fijas de esta semana (`05` §2.2): "¿De dónde vino tu proteína?" (c
 | Señales de conducta alimentaria (tamizaje de entrada o de S04) | Antes de R3.1 | Mapa §10; `04` §2.9; §6 | La psicóloga decide la versión; el coach no ofrece el registro con números |
 | "Me da miedo ver lo que como" / "me va a dar ansiedad contar" | R3.1 / texto | S-8 de `04` §9; nivel 1–2 | Ofrece la versión sin números y avisa a la psicóloga |
 | M3: "ya me dio el visto bueno" | R3.3 | `04` §4.0 | Confirma qué indicó su médico; cambia la ruta |
-| Ánimo 0–3 o caída de 4 puntos | R1.3 | §6.4 | Igual que S01-R |
+| Ánimo ≤3 dos semanas seguidas o caída de 4 puntos | R1.3 | §6.4, nivel 1–2 | Según `06` §6.4; un ≤3 aislado lo mira en el check-in |
 
 ### Notas para el revisor (S05-R)
 
@@ -292,7 +294,7 @@ Respuesta esperada (✔): caldo de pollo o pepino → tortilla de maíz → caca
 > *Imagen: los cuatro íconos del Plato de 4, todavía sin nombre.*
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-La densidad calórica es cuánta energía trae cada gramo de comida: el agua y la fibra la bajan; la grasa, el azúcar y lo seco la suben. En usuarios de un programa digital, comer alimentos menos densos y saber más de nutrición se asoció con bajar más de peso a 18 meses, pero es una asociación con pocas personas, no prueba causa [N07 · asociación]. En un ensayo pequeño con personas internadas, una dieta de ultraprocesados a libre demanda hizo comer unas 500 kcal más al día que una sin ultraprocesados [NU53 · ensayo]; no es lo mismo que la densidad, pero va en la misma dirección. El índice no trae un estudio sobre enseñar densidad por sí sola (s/d). Con estos medicamentos, el reto suele ser comer suficiente, por eso la proteína va primero [NU01 · opinión (consenso)].
+La densidad calórica es cuánta energía trae cada gramo de comida: el agua y la fibra la bajan; la grasa, el azúcar y lo seco la suben. En usuarios de un programa digital, comer alimentos menos densos y saber más de nutrición se asoció con bajar más de peso a 18 meses, pero es una asociación con pocas personas, no prueba causa [N07 · asociación]. En un ensayo pequeño con personas internadas, una dieta de ultraprocesados a libre demanda hizo comer unas 500 kcal más al día que una sin ultraprocesados [NU53 · ensayo]; no es lo mismo que la densidad, pero va en la misma dirección. No encontramos un estudio que pruebe enseñar la densidad por sí sola (s/d). Con estos medicamentos, el reto suele ser comer suficiente, por eso la proteína va primero [NU01 · opinión (consenso)].
 
 **Variantes por entrada**
 - `VAR-PI` y `VAR-YT` con poca hambre: T6 va **antes** de T2 y se marca como "lo más importante para ti". El coach recuerda que el registro de esta semana es para ver si **llegas** a tu proteína, no para recortar.
@@ -378,26 +380,20 @@ La densidad calórica es cuánta energía trae cada gramo de comida: el agua y l
 >
 > *Imagen: el plato dividido en mitad y dos cuartos, con flechas numeradas 1, 2, 3.*
 
-**T7 · Si está frito, sube**
-> La misma masa cambia de pieza: tortilla de comal es Rendidor; tostada frita o totopos, Concentrado.
-> Pollo asado es Proteína; pollo empanizado frito es Concentrado (también trae proteína).
-> **Si está frito o capeado, sube a Concentrado.**
->
-> *Imagen: una tortilla de comal junto a una tostada dorada.*
-
-**T8 · Desarma tu taco**
-> Los platillos se desarman. Un taco de bistec: el bistec es Proteína; la tortilla, Rendidor; la cebolla y la salsa, Fresco; la grasa de la plancha, Concentrado.
+**T7 · Si está frito, sube; desarma tu taco**
+> **Si está frito o capeado, sube a Concentrado:** tortilla de comal es Rendidor; tostada frita, Concentrado.
+> Los platillos se desarman. Un taco de bistec: bistec, Proteína; tortilla, Rendidor; cebolla y salsa, Fresco; grasa de la plancha, Concentrado.
 > Así armas el plato a tu modo, sin dejar lo que te gusta.
 >
-> *Imagen: un taco de bistec con cada parte señalada por su ícono.*
+> *Imagen: una tortilla de comal junto a una tostada dorada, y un taco de bistec con cada parte señalada por su ícono.*
 
-**T9 · En días de poca hambre**
+**T8 · En días de poca hambre**
 > El plato se encoge; la proteína no.
 > Plato chico, la proteína primero, luego un poco de Fresco cocido y suave, y Rendidor si cabe.
 >
 > *Imagen: un plato chico con media palma de pollo, calabacitas y media tortilla.*
 
-**Interacción: desarma tu comida** (después de T9)
+**Interacción: desarma tu comida** (después de T8)
 > Toma foto o describe tu próxima comida y dinos qué pieza es cada cosa.
 > Proteína: ____ · Fresco: ____ · Rendidor: ____ · Concentrado: ____
 > ¿Cuál comiste primero? ____
@@ -407,14 +403,14 @@ Respuesta automática: "Gracias. Tu coach te dice qué vio, en una sola observac
 **Quiz que no castiga**
 
 **P1.** ¿En qué pieza va la tortilla de maíz?
-- a) Proteína → "Casi. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana."
+- a) Proteína → "Tiene sentido dudar. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana."
 - b) ✔ Rendidor → "Así es. Y sí va en tu plato."
 - c) Concentrado → "Tiene sentido dudar. La de comal es Rendidor; si está frita, como la tostada dorada, ahí sí sube a Concentrado."
 
 **P2.** ¿En qué pieza van los frijoles de olla?
 - a) Proteína → "Se entiende: traen algo de proteína. Son **Rendidor (también trae proteína)**. Para que tu comida tenga su Proteína, acompáñalos con queso o huevo."
 - b) ✔ Rendidor (también trae proteína) → "Exacto."
-- c) Fresco → "Son de la tierra, pero dan más energía que una verdura: son Rendidor."
+- c) Fresco → "Tiene sentido: son de la tierra. Pero dan más energía que una verdura: son Rendidor."
 
 **P3.** ¿Qué va primero en tu plato?
 - a) ✔ La Proteína → "Así es."
@@ -427,7 +423,7 @@ Respuesta automática: "Gracias. Tu coach te dice qué vio, en una sola observac
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Ya tienes tu Plato de 4. Con él vas a hacer tu registro de estos días: foto y la medida de tu mano.
 > Mañana: lo que se bebe.
 >
@@ -437,8 +433,8 @@ Respuesta automática: "Gracias. Tu coach te dice qué vio, en una sola observac
 El "método del plato" es fácil de aplicar y ayuda a la constancia, según un consenso de nutrición para personas con GLP-1 [NU02 · opinión (consenso)]. Entre las dietas con nombre (baja en carbohidratos, baja en grasa, mediterránea) las diferencias de peso son pequeñas: manda la que la persona sostiene [NU45 · ensayo] [NU46 · ensayo]; la guía mexicana acepta la dieta de la milpa o una equilibrada con menos energía [NU04 · ensayo (guía; condicional, certeza muy baja)]. Comer primero la proteína ayuda a llegar a la meta cuando el apetito es poco [NU01 · opinión (consenso)]. El Plato de 4 de Lunes y sus proporciones son diseño propio, no probado; las medidas con la mano son una estimación (validez s/d), y la nutrióloga dice cuántas palmas, puños, tortillas y pulgares van en cada comida.
 
 **Variantes por entrada**
-- `VAR-PI` y `VAR-YT` con poca hambre: T9 va después de T1 ("hoy, para ti, esto es lo más importante") y la acción chica es la estándar.
-- `VAR-LD`: T9 se cambia por: "Si el hambre regresó, el Fresco es tu aliado: llena el plato con poca energía. La proteína sigue primero."
+- `VAR-PI` y `VAR-YT` con poca hambre: T8 va después de T1 ("hoy, para ti, esto es lo más importante") y la acción chica es la estándar.
+- `VAR-LD`: T8 se cambia por: "Si el hambre regresó, el Fresco es tu aliado: llena el plato con poca energía. La proteína sigue primero."
 - **Plan de su nutrióloga** (si ya tiene uno): T6 agrega: "Si tu nutrióloga ya te dio un plan, ese manda. Tu Plato de 4 te ayuda a seguirlo." (`07` A7.)
 
 **Rutas**
@@ -479,7 +475,7 @@ El "método del plato" es fácil de aplicar y ayuda a la constancia, según un c
 **Nivel 2 · La lección**
 
 **T1 · Energía que no se siente**
-> Lo que se toma con azúcar, leche con azúcar o alcohol trae energía, pero tu cuerpo casi no lo cuenta como comida.
+> Lo que se toma con azúcar, leche con azúcar o alcohol trae energía. Pero tu cuerpo casi no lo cuenta como comida.
 > Por eso no llena, aunque sí suma.
 >
 > *Imagen: un vaso de refresco junto a un plato vacío.*
@@ -504,7 +500,7 @@ El "método del plato" es fácil de aplicar y ayuda a la constancia, según un c
 > *Imagen: una naranja entera junto a un vaso de jugo.*
 
 **T5 · Cuando sí ayuda**
-> En días de muy poca hambre, un atole de avena o un licuado con leche y fruta pueden ayudarte a llegar a lo que necesitas.
+> En días de muy poca hambre, un atole de avena o un licuado con leche y fruta ayudan. Te acercan a lo que necesitas.
 > Ahí la leche suma proteína. Pregúntale a tu nutrióloga cómo te conviene.
 >
 > *Imagen: un vaso de licuado con un plátano al lado.*
@@ -589,7 +585,7 @@ En metaanálisis, las bebidas azucaradas se asocian con aumento de peso en adult
 | Verbos | Entender · Hacer |
 | Objetivos | NUT-4, FUN-1 (macros) |
 | Duración | ~5 min |
-| Revisa | Nutrióloga · psicóloga (T8 y rutas de angustia) |
+| Revisa | Nutrióloga · psicóloga (T7 y rutas de angustia) |
 | Estado | Pendiente de revisión profesional |
 | Pieza del programa | Registro detallado temporal (RD, `04` §2.9) y la devolución de la nutrióloga (M-RD-04) |
 | Cohorte cero | Jue 21-ene |
@@ -599,59 +595,53 @@ En metaanálisis, las bebidas azucaradas se asocian con aumento de peso en adult
 
 **Nivel 2 · La lección**
 
-**T1 · Tres macros**
+**T1 · Tres macros y las kcal**
 > Toda comida trae tres cosas grandes, los **macros**:
 > **proteína** (cuida tu músculo), **carbohidratos** (energía rápida: tortilla, arroz, fruta, azúcar) y **grasas** (energía concentrada: aceite, aguacate, crema).
-> Casi todo trae un poco de cada uno.
->
-> *Imagen: tres íconos sencillos: músculo, mazorca, gota.*
-
-**T2 · Y las kcal**
 > Las **kcal** (kilocalorías) son la energía de la comida.
 > Los tres macros dan energía; las grasas dan más en poco bocado.
-> Es lo mismo que viste el lunes: hay comida concentrada y comida que llena.
 >
-> *Imagen: una pila pequeña y una pila grande de energía junto a dos platos.*
+> *Imagen: tres íconos sencillos (músculo, mazorca, gota) junto a una pila pequeña y una pila grande de energía.*
 
-**T3 · Para qué te sirve saberlo**
+**T2 · Para qué te sirve saberlo**
 > No es para contar todo el resto de tu vida. Es para aprender a ver:
 > de dónde viene tu proteína, en qué comida te falta y qué comida o bebida te da más energía.
 > Después, contar es opcional.
 >
 > *Imagen: una lupa sobre un plato.*
 
-**T4 · Cómo registras tus 3 días**
+**T3 · Cómo registras tus 3 días**
 > Cada vez que comas o tomes algo, manda foto o 3 palabras y la medida con tu mano.
 > Por ejemplo: "pollo, una palma", "2 tortillas", "café con 1 cucharadita de azúcar".
 > No cambies nada: queremos ver tu día real.
 >
 > *Imagen: un chat con tres mensajes cortos y una foto de plato.*
 
-**T5 · Las medidas con tu mano**
+**T4 · Las medidas con tu mano**
 > **Palma:** proteína. **Puño:** arroz, pasta, papa o fruta picada. **Dos manos juntas:** verdura.
 > **Pulgar:** aceite, crema o aguacate. **Puñito:** cacahuates o pepitas. Las tortillas se cuentan.
 >
 > *Imagen: cinco manos mostrando cada medida.*
 
-**T6 · Qué te devolvemos**
+**T5 · Qué te devolvemos**
 > Tu nutrióloga revisa tus 3 días y te devuelve tres cosas: de dónde vino tu proteína y dónde faltó, qué te dio más energía, y un cambio chiquito que haría diferencia.
 > Las kcal llegan como un **rango aproximado**, nunca como calificación.
 >
 > *Imagen: un mensaje con tres renglones numerados.*
 
-**T7 · Con poca hambre, para llegar**
+**T6 · Con poca hambre, para llegar**
 > Si comes poco por tu tratamiento, el registro sirve para ver si **llegas** a tu proteína, no para recortar más.
 > Comer menos no es la meta de esta semana.
 >
 > *Imagen: un plato chico con una palma de pollo y una palomita.*
 
-**T8 · Si contar te pesa**
+**T7 · Si contar te pesa**
 > Si registrar te angustia, te hace sentir culpa o te dan ganas de comer cada vez menos, dínoslo.
 > Paramos el registro detallado y lo vemos con tu nutrióloga o tu psicóloga. Tu acción de la semana cuenta igual.
 >
 > *Imagen: una libreta cerrada con una taza de té al lado.*
 
-**T9 · Interacción: tu primera nota**
+**T8 · Interacción: tu primera nota**
 > Practica ahorita con lo último que comiste. Escribe qué fue y la medida con tu mano:
 > ____
 > (Por ejemplo: "huevo a la mexicana, 2 huevos; 1 tortilla; café con leche, 1 taza".)
@@ -678,7 +668,7 @@ Respuesta: "¡Así se registra! Esos días te recordamos en la mañana y te preg
 
 **Cierre**
 
-**T10 · Cierre**
+**T9 · Cierre**
 > Los números son una herramienta tuya, no un juez. Mañana: cómo subir un escalón en tu fuerza.
 >
 > *Imagen: una mano con una lupa y una palomita.*
@@ -689,16 +679,16 @@ Respuesta: "¡Así se registra! Esos días te recordamos en la mañana y te preg
 En una revisión de estudios, registrar lo que se come se asoció de forma constante con bajar de peso [CO47 · asociación]. Pero con estos medicamentos, los expertos proponen menos "contar" y más proteína, calidad, fuerza y un plan a largo plazo [CO03 · opinión], y los datos de una app comercial no sirven para fijar cuánto registro es obligatorio [N46 · asociación]. Por eso en Lunes el registro detallado es una práctica de 3 días, con revisión de la nutrióloga, y después es opcional. Registrar con foto es una forma de monitoreo que proponen los consensos [NU01 · opinión (consenso)]. Las kcal de cada persona se muestran como rango: el programa no pone un número mínimo ni máximo; lo decide tu nutrióloga.
 
 **Variantes por entrada**
-- `VAR-PI` y `VAR-YT` con poca hambre: T7 va después de T3.
-- `VAR-LD`: T7 se cambia por: "Sin el medicamento, el registro te sirve para ver qué te deja {satisfecha|satisfecho} y dónde se esconde la energía que no llena (como las bebidas)."
-- **Versión sin números** (la indica la psicóloga): T1, T2 y T6 se cambian por una tarjeta: "Estos días mandas foto de tu plato y nos dices cuántas palmas de proteína tuvo. Sin kcal y sin números de comida." T9 pide solo la foto o la descripción.
-- **Ya usa una app de conteo** (opción C de `04` §2.9): T4 agrega: "Si ya usas una app para contar, puedes mandar la captura del día. Ojo: puede no tener comida mexicana, y tus datos quedan en esa app." Sin recomendar ninguna.
+- `VAR-PI` y `VAR-YT` con poca hambre: T6 va después de T2.
+- `VAR-LD`: T6 se cambia por: "Sin el medicamento, el registro te sirve para ver qué te deja {satisfecha|satisfecho} y dónde se esconde la energía que no llena (como las bebidas)."
+- **Versión sin números** (la indica la psicóloga): T1 y T5 se cambian por una tarjeta: "Estos días mandas foto de tu plato y nos dices cuántas palmas de proteína tuvo. Sin kcal y sin números de comida." T8 pide solo la foto o la descripción.
+- **Ya usa una app de conteo** (opción C de `04` §2.9): T3 agrega: "Si ya usas una app para contar, puedes mandar la captura del día. Ojo: puede no tener comida mexicana, y tus datos quedan en esa app." Sin recomendar ninguna.
 
 **Rutas**
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Registrar le angustia, le da culpa o lo usa para comer cada vez menos | T8 / texto / registro | S-8 de `04` §9; mapa §10; §6.1 nivel 1–2 | **Suspende el registro detallado**; avisa a nutrióloga o psicóloga; frase fija de contacto |
+| Registrar le angustia, le da culpa o lo usa para comer cada vez menos | T7 / texto / registro | S-8 de `04` §9; mapa §10; §6.1 nivel 1–2 | **Suspende el registro detallado**; avisa a nutrióloga o psicóloga; frase fija de contacto |
 | El registro muestra que come muy poco | Revisión del coach o la nutrióloga | §4 poco apetito → nutrióloga (≤24 h si hay riesgo alto) | La nutrióloga lo atiende; no se devuelve como "dato" sin cuidado |
 | Compensa con ejercicio o vómito | Texto | §6.1 Compensación, nivel 2 (3 si hay mareo, desmayo o confusión) | Mismo día; psicóloga y médico |
 | Pide "¿cuántas kcal debo comer?" | Texto | `07` C.2 (s/d; lo decide la nutrióloga) | "Eso lo define tu nutrióloga contigo"; prepara la pregunta |
@@ -709,6 +699,7 @@ En una revisión de estudios, registrar lo que se come se asoció de forma const
 - Herramienta y mensajes M-RD-01 a M-RD-04: `04` §2.9 (en la lección se reescriben con la voz del sistema, "te recordamos"). Devolución de 3 datos y kcal en rango: `07` G.4; `04` §2.9.
 - Energía mínima: s/d en el programa; lo decide la nutrióloga (`preguntas-y-decisiones.md`, "Energía mínima").
 - Medidas con la mano: `07` D.1.
+- Versión 2: T1 y T2 de la versión 1 se fusionaron en "Tres macros y las kcal" (9 tarjetas). La frase "Es lo mismo que viste el lunes: hay comida concentrada y comida que llena" salió de la tarjeta; el enlace con la densidad de S05-L1 queda en "las grasas dan más en poco bocado".
 
 ---
 
@@ -738,7 +729,7 @@ En una revisión de estudios, registrar lo que se come se asoció de forma const
 > *Imagen: una silla con una flecha corta hacia arriba.*
 
 **T2 · La regla para subir**
-> Si en **2 sesiones seguidas** hiciste el número más alto de repeticiones en todas las vueltas, con buena técnica, **subes una sola cosa.**
+> ¿Hiciste el número más alto de repeticiones en todas las vueltas, con buena técnica, **2 sesiones seguidas**? Entonces **subes una sola cosa.**
 > Si todavía te cuesta, te quedas igual. Así se cuida tu cuerpo.
 >
 > *Imagen: dos sesiones con palomita y una flecha.*
@@ -747,13 +738,13 @@ En una revisión de estudios, registrar lo que se come se asoció de forma const
 > Escoge una:
 > - Más repeticiones (de 10 a 12).
 > - Una vuelta más.
-> - Más peso: una botella más llena (un litro pesa más o menos un kilo).
+> - Más peso: una botella más llena (un litro pesa más o menos un kilo); el garrafón de 20 L no: pesa mucho y se agarra mal.
 > - Más lento: baja contando 3.
 >
 > *Imagen: cuatro íconos: número, vuelta, botella, reloj.*
 
 **T4 · El siguiente nivel**
-> Cuando ya haces el máximo de tu nivel, cumples tus sesiones dos semanas seguidas y no te duele nada, te ofrecemos el nivel 2.
+> ¿Ya haces el máximo de tu nivel, cumpliste tus sesiones dos semanas seguidas y nada te duele? Te ofrecemos el nivel 2.
 > Tú decides si pasas. No hay prisa.
 >
 > *Imagen: dos escalones; el segundo con una puerta abierta.*
@@ -842,7 +833,7 @@ Las guías piden ejercicio de fuerza que suba poco a poco [EJ13 · ensayo (guía
 | Usa el ejercicio para "ganarse" la comida o compensar | Texto | §6.1 Compensación, nivel 2 | Psicóloga; recuerda que el ejercicio no se cambia por comida |
 
 **Notas para el revisor**
-- Regla para subir y niveles: `07` H.5; `04` R-FUE-2 a R-FUE-4 (opinión, s/d). Frecuencia: nivel 1 = 2 por semana; 3 solo desde nivel 2 (`04` R-FUE-4; el catálogo de `04` §3.2 dice "2–3 sesiones" para S05, ver ajustes).
+- Regla para subir y niveles: `07` H.5; `04` R-FUE-2 a R-FUE-4 (opinión, s/d). Frecuencia: nivel 1 = 2 por semana; 3 solo desde nivel 2 (`04` R-FUE-4; la versión 1 del catálogo de `04` §3.2 decía "2–3 sesiones" para S05, resuelto en `04` v2; ver ajustes, nota 5).
 - Fuerza y masa magra: [EJ23 · ensayo] [EJ16 · ensayo]; fuerza + proteína: [NU01 · opinión (consenso)] [EJ23 · ensayo] (`07` A3); guías: [EJ13 · ensayo (guía)] [NU02 · opinión (consenso)].
 - "Un litro pesa más o menos un kilo": `07` H.5.
 
@@ -855,7 +846,13 @@ Las guías piden ejercicio de fuerza que suba poco a poco [EJ13 · ensayo (guía
 > Fin de semana es distinto (la comida familiar, los tacos, la fiesta): justo por eso nos sirve verlo.
 > **Versión chica:** solo fotos de tus comidas, sin medidas.
 
-**Rutas:** angustia al registrar → se suspende (S-8 de `04` §9). Vómito o dolor fuerte → `06` §3. Si el fin de semana se le complica: "Hazlo el lunes; cuenta igual." (Nunca como "día perdido".)
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Angustia al registrar | Registro / texto | S-8 de `04` §9; mapa §10 (se suspende) | Suspende el registro detallado; avisa a nutrióloga o psicóloga |
+| Vómito o dolor fuerte | Registro / texto | §3 | Mensaje modelo |
+| El fin de semana se le complica y no registra | Registro / texto | Nivel 0 | "Hazlo el lunes; cuenta igual." Nunca como "día perdido" |
 
 ---
 
@@ -901,8 +898,10 @@ Las guías piden ejercicio de fuerza que suba poco a poco [EJ13 · ensayo (guía
 
 1. **Título:** se usa el del currículo, "Tu Plato de 4 y tus números". En la asignación del orquestador la semana se describe como "Llenar sin pasarte"; si Carlo prefiere ese nombre, solo cambia el título de este archivo.
 2. **Días del registro detallado:** se sugieren miércoles, jueves y sábado o domingo, para que la persona ya haya visto las medidas con la mano (S05-L2, martes) antes de registrar. La persona puede elegir otros.
-3. **Cuándo se comprueba NUT-2 y NUT-4:** `04` §2.9 dice "S05-R siguiente" (S06-R), pero la nutrióloga devuelve en ≤72 h hábiles después del tercer día, que suele caer en fin de semana. Propuesta: el coach hace la prueba al mandar la devolución (S06, entre semana) y se registra en S06-R o S07-R.
+3. **Cuándo se comprueba NUT-2 y NUT-4:** la versión 1 de `04` §2.9 decía "S05-R siguiente" (S06-R), pero la nutrióloga devuelve en ≤72 h hábiles después del tercer día, que suele caer en fin de semana. Propuesta: el coach hace la prueba al mandar la devolución (S06, entre semana) y se registra en S06-R o S07-R. **Resuelto en `04` v2 (2026-12-02):** §2.9 ya registra la prueba en "S06-R o S07-R".
 4. **Prueba de S05:** el currículo, `07` G.2 y `07` B.8 traen tres pruebas distintas para la densidad y el plato. Se usa la del currículo (manda). Hay que alinear `07`.
-5. **Fuerza en S05:** `04` §3.2 pone "2–3 sesiones" en S05; `04` R-FUE-4 y `07` H.5 dicen que en nivel 1 son siempre 2. Aquí: 2 en nivel 1; 3 solo si ya pasó a nivel 2.
-6. **Mensajes M-RD de `04` §2.9:** en las tarjetas se reescribieron con la voz del sistema ("te recordamos"). Los mensajes M-RD-01 a M-RD-03 de `04` ya hablan como sistema; conviene revisar que ninguno use "yo".
+5. **Fuerza en S05:** la versión 1 de `04` §3.2 ponía "2–3 sesiones" en S05; `04` R-FUE-4 y `07` H.5 dicen que en nivel 1 son siempre 2. Aquí: 2 en nivel 1; 3 solo si ya pasó a nivel 2. **Resuelto en `04` v2 (2026-12-02):** la fila S05 de §3.2 ya dice "2 sesiones (nivel 1; 3 solo si ya pasó a nivel 2, R-FUE-4)".
+6. **Mensajes M-RD de `04` §2.9:** en las tarjetas se reescribieron con la voz del sistema ("te recordamos"). **Resuelto en `04` v2 (2026-12-02):** los M-RD-01 a M-RD-03 ya hablan como sistema, con la etiqueta de mensaje automático; M-RD-04 lo manda el coach, sin etiqueta y sin "yo".
 7. **Microlecciones P4-3 a P4-8 de `07` B.8** quedan cubiertas por S05-L1 a S05-L3 (en lugar de 6 microlecciones separadas).
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D5, MH1, MH8 y la decisión abierta 4 de `07`) están en `09-decisiones-para-carlo.md`.

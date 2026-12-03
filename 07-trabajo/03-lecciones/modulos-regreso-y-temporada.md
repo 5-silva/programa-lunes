@@ -1,6 +1,6 @@
 # Módulos de regreso rápido (RR1–RR4) y de temporada (T1–T3)
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: RR1, RR2, RR3, T2; nutrióloga con cédula: RR3-L2, T1, T2, T3; psicóloga con cédula: RR4, todo lo emocional) · Fecha: 2026-11-25
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: RR1, RR2, RR3, T2; nutrióloga con cédula: RR3-L2, T1, T2, T3; psicóloga con cédula: RR4, todo lo emocional) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-25)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`. Guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID). Registro y reenganche en `../04-motor-de-habitos.md`.
 >
@@ -177,7 +177,11 @@ Al bajar de peso, el apetito empuja de regreso más que la baja del gasto de ene
 
 **Variantes por ruta:** **M3** sin visto bueno: la pieza de fuerza se cambia por "mi cita del visto bueno".
 
-**Rutas:** las de `S09-L2`.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Los de `S09-L2` (tarjetas reutilizadas T1–T4 y P1) | T1–T4, P1, chat | Las de `S09-L2` | Lo de `S09-L2` |
 
 **Notas para el revisor:** las de `S09-L2`.
 
@@ -233,7 +237,12 @@ Al bajar de peso, el apetito empuja de regreso más que la baja del gasto de ene
 
 **Variantes por entrada:** las de `S09-L5`.
 
-**Rutas:** las de `S09-L5`; además, después de la consulta → G-25 de `05`.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Los de `S09-L5` (tarjetas reutilizadas T1–T5 y P1) | T1–T5, P1, chat | Las de `S09-L5` | Lo de `S09-L5` |
+| Después de la consulta | T6, chat | Nivel 1 | G-25 de `05` |
 
 **Notas para el revisor:** las de `S09-L5`; la persona puede volver a abrir RR1 cuando quiera.
 
@@ -417,9 +426,15 @@ Una conversación en la que se pregunta antes de informar y se decide en conjunt
 
 **Variantes por entrada:** `VAR-LD`: T2 "Lo dejé desde ____ por ____. ¿Qué opciones tengo?". **Sin médico tratante:** T2 se agrega: "Si hoy no tienes médico, tu coach te ayuda a pensar cómo buscar una consulta" (sin recomendar médicos concretos; `06` §5.2).
 
-**Rutas:** pregunta que propone dosis → `06` §5.1–5.2 (G-20, G-21). Sin médico tratante → `06` §2.3 B3 (Amarillo). Después de la consulta → G-25.
+**Rutas**
 
-**Notas para el revisor:** [CO27 · ensayo]; plantilla de `06` §5.1; ningún texto sugiere dónde conseguir el medicamento ni alternativas.
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Pregunta que propone o pide una dosis | T4, chat | §5.1–5.2, nivel 1 | G-20, G-21: la reescribe con "¿qué opciones tenemos?" |
+| Sin médico tratante | T2 (variante), chat | §2.3 bloque B: B1 si no tiene médico (se orienta a buscar médico), B3 si solo falta la cita (Amarillo) | Ayuda a pensar cómo buscar una consulta; sin recomendar médicos concretos |
+| Después de la consulta | T5, chat | Nivel 1 | G-25 |
+
+**Notas para el revisor:** [CO27 · ensayo]: metaanálisis de 17 ensayos de entrevista motivacional y apego a medicamentos, sobre todo en VIH; se usa por analogía, no hay ensayo en GLP-1. Plantilla de `06` §5.1; ningún texto sugiere dónde conseguir el medicamento ni alternativas.
 
 ### RR2-L3 · Tus hábitos te sostienen
 
@@ -486,7 +501,12 @@ Quienes combinaron medicamento con ejercicio conservaron mejor el resultado al t
 
 **Variantes por ruta:** **M3** sin visto bueno: "fuerza" se cambia por "mi caminata de siempre".
 
-**Rutas:** "Voy a comer muy poco" → nivel 1; `06` §6.1 Restricción por miedo (2). Come casi nada varios días → `04` S-4 (nutrióloga ≤24 h).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Voy a comer muy poco" | P1, chat | Nivel 1; §6.1 Restricción por miedo, nivel 2, si es por miedo a subir | Coach; psicóloga y nutrióloga si es por miedo |
+| Come casi nada varios días | Registro, chat | `04` §9 S-4, nivel 2 | Nutrióloga ≤24 h |
 
 **Notas para el revisor:** [EJ02 · ensayo] [CO58 · asociación] [CO59 · asociación]; "deja que baje": nombre propio del orquestador para la técnica del antojo que sube y baja (S06-L3).
 
@@ -654,7 +674,14 @@ Respuestas: dudas → plantilla de consulta (`06` §5.1); miedo → "Tiene senti
 
 **Variantes por entrada:** `VAR-TAB` (cambio de tableta a pluma o al revés): se agrega "Lee el instructivo de tu nueva presentación; si tienes dudas de cómo aplicarlo o tomarlo, pregúntale a tu médico o a quien te enseñó." **Reinicio indicado por su médico** (venía de `VAR-LD`): T2 "Retomar porque tu médico lo indicó es parte de tu plan"; T3 se cambia por `S02-L1/T1`–`T3` (molestias esperadas al empezar) y repaso de `S02-L3` (focos rojos).
 
-**Rutas:** tamizaje con riesgo → las de S04-R/R1.4. Culpa o desesperanza → `06` §6.1. Molestias que no dejan comer o beber → `06` §3–§4. Quiere cambiar algo más por su cuenta → `06` §5.2.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Respuestas de riesgo en el tamizaje breve | T4 | Las de S04-R/R1.4 (nivel 2; nivel 3 → §7) | Frase fija; derivación con consentimiento |
+| Culpa o desesperanza | T5, chat | §6.1, nivel 1–2 | Frase fija; psicóloga si se repite; §6.3 si hay desesperanza |
+| Molestias que no dejan comer o beber | Registro, chat | §3 si no retiene líquidos; §4 | Mensaje modelo; médico hoy |
+| Quiere cambiar algo más por su cuenta | Chat | §5.2, nivel 1 | G-17 o G-20 |
 
 **Notas para el revisor:** pausa o cambio = apego: `limites.md` §1; `04` §6.1. Tamizaje con cada cambio: `06` §2.1 punto 5. Tarjetas reutilizadas de S12.
 
@@ -725,7 +752,12 @@ En los días de un cambio, las molestias digestivas pueden aumentar; los consens
 
 **Variantes:** si es **pausa** (no cambio), esta pieza se cambia por `S12-L2/T4` (tus piezas fuertes) + `RR2-L3/T3` (si el hambre regresa).
 
-**Rutas:** las de `S02-R` y `S02-L2`; S-2 y S-3 de `04` §9.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Molestias de T4 (leves; que no dejan comer bien; vómito o no retiene líquidos) | T4, registro | Las de `S02-R` y `S02-L2` (mensaje de foco rojo de §3 en la última opción) | Lo de `S02-R`; médico hoy si no retiene líquidos |
+| Señales de registro S-2 y S-3 | Registro | `04` §9 S-2 y S-3 | Según `04` §9 |
 
 **Notas para el revisor:** `07` F.7–F.8 [NU02 · opinión (consenso)] [NU16 · opinión] [NU01 · opinión (consenso)]; nunca se sugiere pedir, adelantar, retrasar ni saltar un cambio (`07` F.7).
 
@@ -779,7 +811,14 @@ Respuesta: "Listo. En 4 semanas te lo pedimos otra vez, para comparar."
 
 **Nivel 3 · A fondo:** el de `S13-L2` (consolidación).
 
-**Rutas:** comer sin poder parar, a escondidas o compensar → `06` §6.1, nivel 2. "¿Entonces me subo?" → `06` §5.2.
+**Variantes por entrada:** iguales.
+
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Comer sin poder parar, a escondidas o compensar | Mapa de antojos, chat | §6.1, nivel 2 | Frase fija; psicóloga |
+| "¿Entonces me subo?" | T3, chat | §5.2, nivel 1 | G-20 |
 
 **Notas para el revisor:** `04` §7.1 (pausa o cambio: al inicio y a las 4 semanas); [CO37 · opinión] [CO38 · opinión].
 
@@ -834,7 +873,14 @@ Respuesta: "Listo. En 4 semanas te lo pedimos otra vez, para comparar."
 
 **Nivel 3 · A fondo:** el de `S12-L2`.
 
-**Rutas:** las de `S12-L2`. A las 4 semanas: si el mapa se llenó mucho o el ánimo bajó → coach (nivel 1) y, si hace falta, nutrióloga o psicóloga.
+**Variantes por entrada:** iguales.
+
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Los de `S12-L2` (tarjeta reutilizada T1 y P1) | T1, P1, chat | Las de `S12-L2` | Lo de `S12-L2` |
+| A las 4 semanas: el mapa se llenó mucho o el ánimo bajó | Mapa de antojos, ritual | Nivel 1; nivel 2 si hace falta | Coach; nutrióloga o psicóloga si hace falta |
 
 **Notas para el revisor:** `04` §6.2 (renglón 6); `S12-L2`.
 
@@ -908,7 +954,9 @@ Respuesta: "Listo. Mañana te llega {lo que eligió}." (Si eligió resumen, RR4-
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Alejarse de los hábitos por un tiempo es común en cualquier tratamiento largo. Lo que más se relaciona con mantener los cambios es retomarlos pronto, sin esperar a "empezar de cero" [CO58 · asociación].
+Alejarse de los hábitos por un tiempo es común en cualquier tratamiento largo. Lo que más se relaciona con mantener son conductas como seguir activo, cuidar lo que se come y vigilar el propio avance [CO58 · asociación]. Volver pronto, con algo chiquito y sin esperar a "empezar de cero", es una regla de Lunes, no un resultado de estudio.
+
+**Variantes por entrada:** iguales; quien dejó el medicamento sin indicación de su médico sigue la ruta `VAR-LD` de la tabla (G-17), sin tarjetas distintas.
 
 **Rutas**
 
@@ -920,7 +968,7 @@ Alejarse de los hábitos por un tiempo es común en cualquier tratamiento largo.
 | Dejó el medicamento sin indicación | T2, chat | §5.2 "Quiero dejarlo"; `VAR-LD` | G-17 |
 | Tenía una alerta abierta antes de irse | Sistema | `04` RE-8 | Decide el profesional a cargo |
 
-**Notas para el revisor:** regreso sin repasar la ausencia: `04` §5.4; opciones de retomar: mapa §4.4 regla 3 y R-3 de `05` §5.3; [CO58 · asociación].
+**Notas para el revisor:** regreso sin repasar la ausencia: `04` §5.4; opciones de retomar: mapa §4.4 regla 3 y R-3 de `05` §5.3. [CO58 · asociación] (Varkevisser 2019) es una revisión de determinantes de mantenimiento: automonitoreo, actividad física, control de lo que se come; respalda solo esa frase del Nivel 3. "Volver pronto, sin esperar a empezar de cero" es regla de diseño de Lunes (`04` §5.4 y §3.1), no resultado de CO58 ni de otro estudio (s/d).
 
 ### RR4-L2 · Lo que ya es tuyo, en resumen
 
@@ -941,7 +989,7 @@ Alejarse de los hábitos por un tiempo es común en cualquier tratamiento largo.
 **Nivel 2 · La lección**
 
 **T1 · Lo que ya hiciste**
-> Antes de irte, llevabas {n} en **{nombre de constancia}**.
+> Llevas {n} en **{nombre de constancia}**: eso no se perdió.
 > Ya sabías: {2–3 cosas según su semana, p. ej. "tus focos rojos", "tu Plato de 4", "tu rutina de fuerza nivel 1"}.
 > Eso sigue siendo tuyo.
 >
@@ -985,11 +1033,18 @@ Respuesta: "Gracias. Lo actualizamos en tu plan para la próxima vez." (renglón
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Después de un tropiezo, revisar lo que te dices y responderte con realismo y sin castigo ayuda a retomar; es una técnica de la terapia cognitivo-conductual, que en Lunes se usa solo como psicoeducación [CO16 · ensayo].
+Después de un tropiezo, revisar lo que te dices y responderte con realismo y sin castigo ayuda a retomar; es una técnica del enfoque cognitivo-conductual, que en Lunes se usa solo como psicoeducación [CO16 · ensayo]. La terapia la da una psicóloga con cédula.
 
-**Rutas:** "Ya lo eché a perder", "nunca voy a poder" con desesperanza → `06` §6.1 (nivel 2; §6.3). Autocrítica fuerte → §6.1 Autoestima (nivel 1).
+**Variantes por entrada:** iguales.
 
-**Notas para el revisor:** preguntas de Lunes (regla 4); [CO16 · ensayo]; resumen por fase: diseño propio.
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| "Ya lo eché a perder", "nunca voy a poder" con desesperanza | T2, T4, chat | §6.1 Desesperanza, nivel 2 | Frase fija; §6.3 |
+| Autocrítica fuerte | T2, chat | §6.1 Autoestima, nivel 1 | G-04 con algo concreto que sí hizo |
+
+**Notas para el revisor:** preguntas de Lunes (regla 4); [CO16 · ensayo]; resumen por fase: diseño propio. Nivel 3 corregido por D-05 (rev-6 #3): se dice "enfoque cognitivo-conductual", y "terapia" solo para decir que la da una psicóloga con cédula.
 
 ### RR4-L3 · Tu primera semana de vuelta
 
@@ -1051,7 +1106,14 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 
 **Nivel 3 · A fondo:** no lleva (pieza de acción).
 
-**Rutas:** las de RR4-L1. Si vuelve a alejarse en las 2 semanas siguientes → RE-2 o RE-1 de `04` §5.5 según haya habido señal.
+**Variantes por entrada:** iguales.
+
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Los de RR4-L1 | T2, chat | Las de RR4-L1 | Lo de RR4-L1 |
+| Vuelve a alejarse en las 2 semanas siguientes | Sistema | RE-2 o RE-1 de `04` §5.5, según haya habido señal | Escalera de `05` §5.3 |
 
 **Notas para el revisor:** metas graduales [CO54 · ensayo]; versión chica: `04` §3.1.
 
@@ -1097,9 +1159,17 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 > ¿Qué fiesta viene y cuál es tu frase si-entonces para ella?
 > "Si ____, entonces ____."
 
-**Rutas de T1:** náusea fuerte o vómito después de la cena → `06` §4 (§3 si no retiene líquidos, hay dolor fuerte o dolor de pecho). Culpa intensa, "comí sin poder parar" → `06` §6.1 (nivel 2; frase fija). Presión familiar fuerte, gritos o control por su peso → `06` §6.1 Violencia (nivel 2). Toma más de lo que quiere → coach y médico (`07` F.4). Antes y después de la fiesta: G-26 y G-27 de `05`; familia que insiste: G-28.
+**Rutas de T1**
 
-**Notas para el revisor:** comida de celebración sin culpa: S08-L1 [CO41 · ensayo]; frases-pretexto: nombre propio del orquestador (antes "pensamientos de permiso"), S08-L2 [CO16 · ensayo]; plato chico y despacio [NU02 · opinión (consenso)] [NU16 · opinión]; sin dieta de castigo: `limites.md` §4. La Candelaria (2-feb) como fecha de tamales: costumbre mexicana, sin fuente (no es afirmación de salud).
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Náusea fuerte o vómito después de la cena | Chat, registro | §4; §3 (nivel 3) si no retiene líquidos, hay dolor fuerte o dolor de pecho | Mensaje modelo de §4; mensaje de §3 si aplica |
+| Culpa intensa, "comí sin poder parar" | Interacción, chat | §6.1, nivel 2 | Frase fija; psicóloga |
+| Presión familiar fuerte, gritos o control por su peso | Chat | §6.1 Violencia, nivel 2 | Frase fija; psicóloga; G-28 si la familia insiste |
+| Toma más de lo que quiere | Chat | Nivel 1–2 (`07` F.4) | Coach y médico |
+| Antes y después de la fiesta | Chat | Nivel 0–1 | G-26 (antes) y G-27 (después) de `05` |
+
+**Notas para el revisor:** comida de celebración sin culpa: S08-L1 [CO41 · ensayo]; frases-pretexto: nombre propio vigente del README, S08-L2 [CO16 · ensayo]; plato chico y despacio [NU02 · opinión (consenso)] [NU16 · opinión]; sin dieta de castigo: `limites.md` §4. La Candelaria (2-feb) como fecha de tamales: costumbre mexicana, sin fuente (no es afirmación de salud).
 
 ---
 
@@ -1227,14 +1297,22 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 
 **T2-SS-B · Playa, calor y alcohol**
 > En la playa o en el pueblo hace calor: agua seguido, sombrero y sombra.
-> El alcohol con calor deshidrata más y puede empeorar las molestias del estómago.
+> El alcohol puede empeorar las molestias del estómago.
 > Si decides tomar: come antes, decide cuántas y alterna con agua.
 >
 > *Imagen: una botella de agua y una copa en una mesa de playa, a la sombra.*
 
-**Rutas de T2:** vómito o diarrea que no te dejan retener líquidos en el viaje → `06` §3 (médico hoy o urgencias del lugar). Dolor de pecho, falta de aire, desmayo o mareo fuerte → 911 o el número de emergencias del lugar. Medicamento que se calentó o congeló → no usarlo; médico o farmacia (`06` §5.3). Se le olvidó o perdió su medicamento → su instructivo y su médico; **nunca** dónde conseguirlo (`06` §5.2). Culpa fuerte al volver → `06` §6.1 (nivel 1; G-27).
+**Rutas de T2**
 
-**Notas para el revisor (T2):** fines de semana y vacaciones rompen la rutina [CO40 · asociación]; plan concreto [CO46 · ensayo]; calor e hidratación [EJ28 · opinión (consenso)], `07` H.9; alcohol y molestias [NU02 · opinión (consenso)]; piezas del Plato de 4: `07` B (lentejas como Rendidor "también trae proteína": la etiqueta existe en `07`; **la nutrióloga confirma** que las lentejas van igual que el frijol). Variación del peso después de un viaje: conocimiento general, s/d.
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Vómito o diarrea que no dejan retener líquidos en el viaje | Chat, registro | §3 | Médico hoy o urgencias del lugar |
+| Dolor u opresión en el pecho, falta de aire, desmayo o mareo fuerte | T2-L3/T3, chat | §3, nivel 3 | 911 o el número de emergencias del lugar |
+| Medicamento que se calentó o se congeló | T2-L2/T4, chat | §5.3 | No usarlo; médico o farmacia |
+| Se le olvidó o perdió su medicamento | Chat | §5.2, nivel 1 | Su instructivo y su médico; **nunca** dónde conseguirlo |
+| Culpa fuerte al volver | T2-L4/T3 | §6.1, nivel 1 | G-27 |
+
+**Notas para el revisor (T2):** fines de semana y vacaciones rompen la rutina [CO40 · asociación]; plan concreto [CO46 · ensayo]; calor e hidratación [EJ28 · opinión (consenso)], `07` H.9; alcohol y molestias [NU02 · opinión (consenso)]; "el alcohol con calor deshidrata más" se quitó de T2-SS-B porque no tiene fuente en el repo (conocimiento general, s/d; rev-6 #16); piezas del Plato de 4: `07` B (lentejas como Rendidor "también trae proteína": la etiqueta existe en `07`; **la nutrióloga confirma** que las lentejas van igual que el frijol). Variación del peso después de un viaje: conocimiento general, s/d.
 
 ---
 
@@ -1319,7 +1397,16 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 
 **Cuándo pedir ayuda (T3-L3):** AYUDA-E versión corta y AYUDA-S versión corta.
 
-**Rutas de T3:** vómito que no para o no retiene líquidos → `06` §3. Dolor de pecho, falta de aire, desmayo o mareo fuerte al bailar → 911. Culpa intensa, "comí sin poder parar" o compensar al día siguiente → `06` §6.1 (nivel 2; frase fija). Presión familiar fuerte, comentarios sobre su cuerpo que le duelen, violencia → `06` §6.1 Violencia (nivel 2; 3 si hay peligro). Alcohol que preocupa → coach y médico. Guiones del coach: G-26, G-27, G-28, G-29.
+**Rutas de T3**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Vómito que no para o no retiene líquidos | T3-L3/T3, chat | §3 | Médico hoy; urgencias si es fuerte |
+| Dolor u opresión en el pecho, falta de aire, desmayo o mareo fuerte al bailar | T3-L2/T3, chat | §3, nivel 3 | 911 |
+| Culpa intensa, "comí sin poder parar" o compensar al día siguiente | T3-L3, chat | §6.1, nivel 2 | Frase fija; psicóloga |
+| Presión familiar fuerte, comentarios sobre su cuerpo que le duelen, violencia | T3-L2, chat | §6.1 Violencia, nivel 2 (3 si hay peligro) | Frase fija; psicóloga; protocolo de crisis si hay peligro |
+| Alcohol que preocupa | T3-L1/T3, chat | Nivel 1–2 | Coach y médico |
+| Antes y después de la fiesta; familia que insiste | Chat | Nivel 0–1 | G-26, G-27, G-28, G-29 de `05` |
 
 **Notas para el revisor (T3):** comida de celebración sin culpa [CO41 · ensayo]; plato y despacio [NU02 · opinión (consenso)] [NU16 · opinión]; alcohol [NU02 · opinión (consenso)]; reestructuración tras un tropiezo con las preguntas de Lunes [CO16 · ensayo]; desarmar platillos: `07` B.5 (la nutrióloga confirma las piezas del pozole). Frases de respuesta: redacción propia.
 
@@ -1332,3 +1419,10 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 - **RR2 y la regla de no sugerir dónde conseguir:** revisado en todas sus piezas; RR2-L4 solo dice "con receta y en farmacia establecida", que es la regla de `06` §5.3, sin nombrar ninguna.
 - **Formato de los módulos de temporada:** T2 y T3 usan tarjetas con Nivel 1, acción y rutas por pieza (como las tarjetas de temporada de S01–S02), no lecciones con quiz, porque son opcionales y cortas. Si Carlo quiere quiz en todas, se agrega.
 - **Choque menor:** el currículo pone T2 con "S12-L3" como base; para la cohorte de pago, Semana Santa cae en S08–S09, **antes** de S12. Por eso T2-L2 se escribió completa aquí y no remite a S12-L3.
+- **Piezas de 4 tarjetas:** RR3-L3 y RR3-L4 (reutilizan una tarjeta de S12-L2 como T1) y RR4-L1 y RR4-L3 (piezas cortas de reenganche y de acción, ~3 min) tienen 4 tarjetas en vez de las 5 del formato general; el README (regla 3 de "Partes de cada lección", excepción para módulos RR y T) lo admite desde su versión 3. No se les agregó contenido para llegar a 5 (rev-6 #17 y #24).
+
+---
+
+**Qué hice, qué decidí, qué falta.** Versión 2 (2026-12-02): se aplicaron las correcciones de `revisiones/rev-6-lecciones-s12-consolidacion-modulos.md` que tocan este archivo (#3, #4, #12, #13, #15, #16, #17, #18, #19): Nivel 3 de RR4-L2 sin la palabra "terapia" fuera de "la da una psicóloga con cédula" (D-05), Nivel 3 de RR4-L1 con CO58 limitado a lo que la fuente dice, RR4-L2/T1 sin sonar a contador perdido, "frases-pretexto" sin el nombre anterior, población de CO27 en notas, T2-SS-B sin la afirmación sin fuente, formato corto de cuatro piezas declarado, "Variantes por entrada" en las cinco piezas que no la traían y todas las rutas en prosa pasadas a tabla de 4 columnas. Nada se decidió aquí por cuenta propia: D-05 es del orquestador y lo demás sigue las fuentes.
+
+**Decisiones para Carlo:** D5 (entrada "lo dejé o estoy en pausa": qué recibe en RR1–RR4) y A-0 (fechas de las cohortes, que fijan en qué semana caen Semana Santa y las fiestas). Todas en `09-decisiones-para-carlo.md`.

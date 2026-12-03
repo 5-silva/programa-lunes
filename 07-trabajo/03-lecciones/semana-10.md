@@ -1,6 +1,6 @@
 # Semana 10 · Sueño, estrés y ánimo
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana; médico: S10-L1 y S10-L5) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana; médico: S10-L1 y S10-L5) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`. Guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID).
 >
@@ -12,7 +12,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Esto no es terapia.** Es psicoeducación y acompañamiento conductual. La terapia la da psicología con cédula; aquí se explica cuándo y cómo llegar a ella.
 >
-> **Cohorte cero:** S10-R y L1 lun 22-feb-2027 · L2 mar 23 · L3 mié 24 · L4 jue 25 · L5 vie 26 · fin de semana 27–28-feb (prueba 2 de 4). **Cohorte de pago** (S01 = 1-feb-2027): S10 = 5-abr, la semana después de Pascua.
+> **Cohorte cero:** S10-R y L1 lun 22-feb-2027 · L2 mar 23 · L3 mié 24 · L4 jue 25 · L5 vie 26 · fin de semana 27–28-feb (prueba 2 de 4). **Cohorte de pago** (propuesta A-0 de `09`; S01 = 1-feb-2027): S10 = 5-abr, la semana después de Pascua.
 
 ## Índice
 
@@ -170,9 +170,13 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Pregunta de esta semana 
 
 **Lo que el coach no hace:** no interpreta el ánimo como diagnóstico, no da terapia, no dice "échale ganas" ni "piensa positivo", no responde dudas de dosis (usa `06` §5.1).
 
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
 ### Paso 6 · Lección del lunes
 
 > "Listo tu plan. Ahora tu lección: 'Dormir poco despierta el antojo'."
+
+**Variantes por entrada:** ninguna; el registro de sueño y ánimo es igual para las tres entradas.
 
 ### Rutas de S10-R
 
@@ -303,7 +307,7 @@ Esta pregunta **no tiene respuesta esperada**. Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Las guías de 24 horas recomiendan ver juntos el sueño, el movimiento y el tiempo sentado, y procurar un sueño suficiente y regular [EJ14 · ensayo]. La relación entre dormir poco y tener más apetito se describe en estudios que no están en nuestra base de evidencia, así que aquí se dice con cuidado: "suele" (s/d). La apnea del sueño es común en personas con obesidad y la diagnostica y trata un médico; en ensayos con personas con obesidad y apnea, el tratamiento con uno de estos medicamentos la mejoró [ME32 · ensayo]. Con estos medicamentos, el alcohol puede empeorar las molestias del estómago [NU02 · opinión (consenso)].
+Las guías de 24 horas recomiendan ver juntos el sueño, el movimiento y el tiempo sentado, y procurar un sueño suficiente y regular [EJ14 · ensayo]. La relación entre dormir poco y tener más apetito la describen estudios que no revisamos aquí, así que se dice con cuidado: "suele" (s/d). La apnea del sueño es común en personas con obesidad y la diagnostica y trata un médico; en ensayos con personas con obesidad y apnea, el tratamiento con uno de estos medicamentos la mejoró [ME32 · ensayo]. Con estos medicamentos, el alcohol puede empeorar las molestias del estómago [NU02 · opinión (consenso)].
 
 **Variantes por entrada**
 - `VAR-YT` y `VAR-PI`: sin cambios.
@@ -432,7 +436,7 @@ Respuesta: "Listo. Tu lista queda en tu tablero y en Mi plan de regreso. Cuando 
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Comer por emoción es común y no es un fracaso. Las intervenciones de terapia cognitivo-conductual, que da psicología con cédula, ayudan con el comer emocional y el atracón [CO18 · ensayo] [CO19 · ensayo]. Aceptar el antojo sin pelear con él y actuar según lo que te importa ha mostrado mejoras en conducta alimentaria [CO41 · ensayo] [CO42 · ensayo]. Lo que hace el estrés en el cuerpo y en el apetito no tiene fuente en nuestra base de evidencia (s/d), por eso aquí se explica de forma general.
+Comer por emoción es común y no es un fracaso. Las herramientas del enfoque cognitivo-conductual, aplicadas por psicología con cédula, ayudan con el comer emocional y el atracón [CO18 · ensayo] [CO19 · ensayo]. Aceptar el antojo sin pelear con él y actuar según lo que te importa ha mostrado mejoras en conducta alimentaria [CO41 · ensayo] [CO42 · ensayo]. Lo que hace el estrés en el cuerpo y en el apetito no lo respaldamos aquí con un estudio (s/d), por eso se explica de forma general.
 
 **Variantes por entrada**
 - Todas iguales. `VAR-LD`: T3 se agrega: "Si dejaste tu medicamento, es posible que el antojo de estrés se note más. Es esperable, no es un fracaso."
@@ -555,7 +559,7 @@ Esta pregunta **no tiene respuesta esperada** (`06` §6.4). Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Medir el ánimo seguido permite ver cambios a tiempo; los umbrales que usa Lunes para avisar a una persona son una propuesta del equipo que valida la psicóloga (s/d). En personas con obesidad y depresión, un programa de peso junto con terapia de solución de problemas mejoró el peso y la depresión a un año [CO20 · ensayo]; esa terapia la da psicología. Hacer pequeñas acciones que importan, aunque el ánimo esté bajo, es parte de varias terapias con evidencia; aquí solo se usa como idea de autocuidado, no como tratamiento (s/d como intervención de Lunes).
+Medir el ánimo seguido permite ver cambios a tiempo; los umbrales que usa Lunes para avisar a una persona son una propuesta del equipo que valida la psicóloga (s/d). En personas con obesidad y depresión, un programa de peso junto con un tratamiento psicológico de solución de problemas mejoró el peso y la depresión a un año [CO20 · ensayo]; ese tratamiento lo da psicología con cédula. Hacer pequeñas acciones que importan, aunque el ánimo esté bajo, es parte de varios enfoques de la psicología con evidencia; aquí solo se usa como idea de autocuidado, no como tratamiento (s/d como intervención de Lunes).
 
 **Variantes por entrada**
 - `VAR-YT` · T2 se agrega: "Si notas que tu ánimo cambió desde que empezaste tu medicamento, coméntalo con tu médico." (Ver S10-L5.)
@@ -679,7 +683,7 @@ Esta pregunta **no tiene respuesta esperada**. Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Tratarte con amabilidad, en vez de criticarte, se relaciona con mejor bienestar y mejor conducta alimentaria; las terapias basadas en aceptación han mostrado mejoras en esos aspectos [CO42 · ensayo]. Creer los prejuicios sobre el propio peso se asocia con peor salud física y mental [CO60 · asociación]. En un programa digital, la apreciación del propio cuerpo y la amabilidad con uno mismo mejoraron en 16 semanas, aunque sin grupo de comparación [N15 · asociación]. Si la imagen de tu cuerpo te angustia mucho, la psicóloga puede ayudarte.
+Tratarte con amabilidad, en vez de criticarte, se relaciona con mejor bienestar y mejor conducta alimentaria; las herramientas de un enfoque de la psicología llamado aceptación y compromiso (ACT) han mostrado mejoras en esos aspectos [CO42 · ensayo]. Creer los prejuicios sobre el propio peso se asocia con peor salud física y mental [CO60 · asociación]. En un programa digital, la apreciación del propio cuerpo y la amabilidad con uno mismo mejoraron en 16 semanas, aunque sin grupo de comparación [N15 · asociación]. Si la imagen de tu cuerpo te angustia mucho, la psicóloga puede ayudarte.
 
 **Variantes por entrada**
 - `VAR-YT` · T3: se mantiene; es la entrada con más comentarios del tipo "¿y eso es por la inyección?" (G-29 de `05` si quiere hablar de contar o no su tratamiento).
@@ -850,7 +854,14 @@ En un análisis de cuatro ensayos con semaglutida, en personas sin enfermedad me
 - Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911."
 - Si quiere, la acción de "Si te da tiempo" de la semana (algo que calme y no sea comida) puede ser la misma prueba.
 
-**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3. Dolor de articulación o lesión → médico. Se sintió {observada|observado} o con vergüenza → `06` §6.1 Imagen corporal (G-31).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte | Registro de la prueba, chat | §3: urgencias o 911 | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
+| Con insulina o sulfonilureas: sudor, temblor o confusión | Registro de la prueba, chat | §3 (posible baja de azúcar) | Mensaje de §3 |
+| Dolor de articulación o lesión | Registro de la prueba, chat | Médico; `07` H.9 | Prepara la pregunta para su médico; ajusta la siguiente prueba |
+| Se sintió {observada\|observado} o con vergüenza | Calificación de la prueba, chat | §6.1 Imagen corporal, nivel 1 | G-31 de `05` |
 
 ---
 
@@ -872,7 +883,11 @@ En un análisis de cuatro ensayos con semaglutida, en personas sin enfermedad me
 
 ## Notas para el orquestador
 
-- **Cohorte de pago:** S10 = 5-abr-2027, después de Pascua. Algunas personas regresan de vacaciones: si alguien estuvo ≥2 semanas sin entrar, aplica RR4 antes de esta semana (`modulos-regreso-y-temporada.md`).
+- **Cohorte de pago** (propuesta A-0 de `09`, no decisión): S10 = 5-abr-2027, después de Pascua. Algunas personas regresan de vacaciones: si alguien estuvo ≥2 semanas sin entrar, aplica RR4 antes de esta semana (`modulos-regreso-y-temporada.md`).
 - **Umbral de ánimo diario y registro de sueño al despertar:** propuestas de este archivo, **s/d**; las valida la psicóloga. Mientras tanto rige la regla actual de `06` §6.4 (≤3 dos semanas seguidas o caída de 4 puntos) y la versión de `04` §2.2 (dos preguntas en la noche).
-- **Choque entre archivos:** `05` §2.2 (fila S11) habla de una lista "me cae bien / me cae mal / depende". Las listas oficiales son **"Me cae bien"** y **"Para probar distinto"** (decisión del orquestador; `07` F.8). Conviene corregir `05`.
-- **Choque entre archivos:** `04` §9 (S-5) usa "honesta/o"; la regla 6 pide la variable `{honesta|honesto}`.
+- **Choque entre archivos (resuelto en `05` v2 §2.2, 2026-12-02):** `05` §2.2 (fila S11) hablaba de una lista "me cae bien / me cae mal / depende"; `05` v2 ya dice listas **"Me cae bien"** y **"Para probar distinto"** (NUT-7), las oficiales (decisión del orquestador; `07` F.8).
+- **Choque entre archivos (resuelto en `04` v2 §9, 2026-12-02):** `04` §9 (S-5) usaba "honesta/o"; `04` v2 ya trae la variable `{honesta|honesto}` que pide la regla 6.
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D4-B, D5, MH1) están en `09-decisiones-para-carlo.md`.

@@ -1,6 +1,6 @@
 # Semana 9 · La meseta y tu peso de equilibrio
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S09-R pasos 1 y 2, L1, L2, L3, L5; nutrióloga: L2; psicóloga con cédula: S09-R ánimo, L3, L4) · Fecha: 2026-11-24
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S09-R pasos 1 y 2, L1, L2, L3, L5; nutrióloga: L2; psicóloga con cédula: S09-R ánimo, L3, L4) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`. Guiones del coach en `../05-acompanamiento-humano.md` (se citan por ID).
 >
@@ -10,7 +10,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Expectativas de peso:** sin kilos, sin plazos personales y sin porcentajes. La única tarjeta con números es la **variante D4-B** de S09-L3, marcada, que solo aparece si Carlo aprueba D4-B.
 >
-> **Cohorte cero:** S09-R y L1 lun 15-feb-2027 · L2 mar 16 · L3 mié 17 · L4 jue 18 · L5 vie 19 · fin de semana 20–21-feb (prueba 1 de 4). **Cohorte de pago** (S01 = 1-feb-2027): S09 cae el 29-mar, semana de Pascua; ver "Notas para el orquestador".
+> **Cohorte cero:** S09-R y L1 lun 15-feb-2027 · L2 mar 16 · L3 mié 17 · L4 jue 18 · L5 vie 19 · fin de semana 20–21-feb (prueba 1 de 4). **Cohorte de pago** (propuesta A-0 de `09`; S01 = 1-feb-2027): S09 cae el 29-mar, semana de Pascua; ver "Notas para el orquestador".
 
 ## Índice
 
@@ -253,9 +253,13 @@ Preguntas de esta semana (de `05` §2.2): "Si la báscula no se mueve, ¿qué te
 
 **Ánimo:** igual que en S01-R (≤3 → pregunta ese día; dos semanas seguidas ≤3 o caída de 4 puntos → `06` §6.4).
 
+**Cuándo pedir ayuda:** AYUDA-E versión corta (lección): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
 ### Paso 6 · Lección del lunes
 
 > "Listo tu plan. Ahora tu lección: 'Por qué el peso se frena'."
+
+**Variantes por entrada:** `VAR-PI` y `VAR-LD`: la lista para la consulta (R3.1) se arma con las preguntas de S09-L5 (`VAR-PI`/`VAR-LD`); lo demás igual.
 
 ### Rutas de S09-R
 
@@ -690,7 +694,7 @@ Se inserta después de T6 como **T6-B1** (una sola tarjeta, **la del medicamento
 Fuente de la variante: semaglutida, STEP 1: −14.9 % a 68 semanas [ME13 · ensayo]; tirzepatida, SURMOUNT-1: −15.0 % a −20.9 % a 72 semanas [ME15 · ensayo]; vida real: −8.4 % **hasta dejarlo** en una cohorte de 7,938 personas que lo usaron en consulta y después lo dejaron [CO11 · asociación] (regla 8 del orquestador: no se presenta como el promedio de quien sigue usándolo) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **Ojo para el médico:** el rango de tirzepatida corresponde a los tres grupos de dosis del ensayo; la tarjeta no dice cuál es cuál para no hablar de dosis. El médico decide si se muestra el rango o solo el valor menor. Liraglutida, semaglutida en tableta y otras moléculas: sin tarjeta hasta que el médico valide la fuente (s/d aquí). Nunca en kilos, nunca con fecha personal, nunca dos moléculas en la misma pantalla.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la persona puede mantener es una idea de los programas de acompañamiento conductual. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la vida real, los resultados suelen ser menores que en los ensayos. Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
+Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la persona puede mantener es una idea de los programas de acompañamiento conductual. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la vida real, los resultados suelen ser menores que en los ensayos (los estudios que lo miden siguen a personas que después dejaron el medicamento, por eso aquí no se da una cifra: s/d). Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
 
 **Variantes por entrada**
 - `VAR-YT` · T1 se agrega: "Si ya llevas tiempo en tratamiento, quizá tu número cambió en el camino. Vale la pena mirarlo otra vez."
@@ -709,9 +713,9 @@ Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la
 
 **Notas para el revisor**
 - "Tu peso de equilibrio" ("el peso que tu cuerpo sostiene con hábitos que sí puedes vivir"): nombre fijado por el orquestador (regla sistémica 4); se parece en la idea a la técnica H6 de Macklin [H6 · opinión], sin su nombre ni su texto. El Nivel 3 no lleva el ID H.
-- Expectativas realistas: [N24 · asociación]. "En la vida real suelen ser menores" va **sin cita** en el Nivel 3 (revisor): CO11 es una cohorte de personas que usaron el medicamento en consulta y después lo dejaron (regla 8); solo se cita en la variante D4-B con su matiz.
+- Expectativas realistas: [N24 · asociación]. "En la vida real suelen ser menores" va **con s/d en el Nivel 3, con la aclaración entre paréntesis** (revisor): CO11 es una cohorte de personas que usaron el medicamento en consulta y después lo dejaron (regla 8); solo se cita en la variante D4-B con su matiz (decisión del orquestador en la segunda vuelta de rev-6, #16: el s/d va a la vista por el criterio A1; CO11 no se cita por la regla 8).
 - "Tu salud puede mejorar sin llegar a un número": formulado sin cifra y remitido al médico; afirmaciones específicas (presión, análisis) **s/d en esta lección**, las valida el médico. No se promete evitar enfermedades (`limites.md` §4).
-- Motivación propia: [CO65 · opinión] (en el índice es N5; el currículo lo cita como `marco`), [CO56 · asociación], [CO57 · ensayo].
+- Motivación propia: [CO65 · opinión] (N5, igual que el currículo v3), [CO56 · asociación], [CO57 · ensayo].
 - Variante D4-B: [ME13 · ensayo] [ME15 · ensayo] [CO11 · asociación]; salvaguardas de D4-B del mapa §12.
 
 ---
@@ -744,7 +748,7 @@ Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la
 
 **T2 · Tu cintura**
 > La cintura dice algo que la báscula no: cómo va cambiando tu cuerpo.
-> A veces el peso se queda quieto y la cintura sigue cambiando, sobre todo si haces fuerza.
+> A veces el peso se queda quieto y la cintura sí cambia.
 > La medimos pocas veces: semana 0, 9 y 12, y a los 6 y 12 meses.
 >
 > *Imagen: una cinta de costura enrollada.*
@@ -821,7 +825,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`). Medirse y verse puede mover emociones.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-En un estudio de vida real con semaglutida, la masa magra bajó al inicio y luego se estabilizó, mientras la fuerza de prensión mejoró [NU31 · asociación] [ME77 · asociación]; en ensayos, estos medicamentos bajan sobre todo grasa, aunque también algo de masa magra [NU28 · ensayo]. El ejercicio mejora la calidad de vida y aspectos psicológicos en personas con obesidad, más allá del peso [EJ18 · ensayo]. Mirar resultados que no son kilos ayuda a ver el progreso completo. El procedimiento casero para medir la cintura no tiene fuente en el repo (s/d): lo define el médico.
+En un estudio de vida real con semaglutida, la masa magra bajó al inicio y luego se estabilizó, mientras la fuerza de prensión mejoró [NU31 · asociación] [ME77 · asociación]; en ensayos, estos medicamentos bajan sobre todo grasa, aunque también algo de masa magra [NU28 · ensayo]. El ejercicio mejora la calidad de vida y aspectos psicológicos en personas con obesidad, más allá del peso [EJ18 · ensayo]. Mirar resultados que no son kilos ayuda a ver el progreso completo. No encontramos estudios que fijen cómo medir la cintura en casa (s/d): el procedimiento lo define el médico de Lunes.
 
 **Variantes por entrada**
 - `VAR-YT`: sin cambios.
@@ -840,7 +844,7 @@ En un estudio de vida real con semaglutida, la masa magra bajó al inicio y lueg
 | Dolor de pecho, falta de aire, desmayo o mareo fuerte al hacer fuerza | Registro o chat | §3: urgencias o 911 | Mensaje modelo de §3 |
 
 **Notas para el revisor**
-- Masa magra y fuerza en vida real: [NU31 · asociación] [ME77 · asociación]; composición corporal en ensayos: [NU28 · ensayo]. La frase "la cintura sigue cambiando aunque el peso se quede, sobre todo si haces fuerza" es una lectura general, **s/d** como afirmación directa; la valida el médico o se quita.
+- Masa magra y fuerza en vida real: [NU31 · asociación] [ME77 · asociación]; composición corporal en ensayos: [NU28 · ensayo]. La frase "a veces el peso se queda quieto y la cintura sí cambia" (T2) es una lectura general, **s/d** como afirmación directa; la valida el médico o se quita. "Sobre todo si haces fuerza" se quitó de T2 (rev-6 #8, 2026-12-02): NU31/ME77 hablan de masa magra y fuerza de prensión, no de cintura; vuelve solo si el médico la respalda.
 - Fuerza que cuida músculo y hueso: [EJ23 · ensayo] [EJ03 · ensayo] (ya citados en S04).
 - Calidad de vida y ejercicio: [EJ18 · ensayo].
 - Procedimiento de cintura: **s/d**; la tarjeta T3 es un borrador para que el médico lo fije (punto de medición incluido). No se publica sin su aprobación.
@@ -999,7 +1003,14 @@ Describir el apetito con palabras concretas (hora, lugar, duración, comparació
 - Antes de una actividad nueva: "Calienta unos minutos y ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911." (`07` H.5; `06` §3.)
 - Domingo en la noche: "Mensaje automático de Lunes: Mañana es tu lunes. Tu ritual estará listo a las {hora}." Sin recordatorios de rachas.
 
-**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3 (urgencias). Dolor de articulación o lesión → médico; el coach ajusta la siguiente prueba. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3 (posible baja de azúcar). Le dio vergüenza ir o se sintió observada → `06` §6.1 Imagen corporal, nivel 1 (G-31).
+**Rutas**
+
+| Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
+|---|---|---|---|
+| Dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte | Registro de la prueba, chat | §3: urgencias o 911 | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
+| Con insulina o sulfonilureas: sudor, temblor o confusión | Registro de la prueba, chat | §3 (posible baja de azúcar) | Mensaje de §3 |
+| Dolor de articulación o lesión | Registro de la prueba, chat | Médico; `07` H.9 | Prepara la pregunta para su médico; ajusta la siguiente prueba |
+| Le dio vergüenza ir o se sintió {observada\|observado} | Calificación de la prueba, chat | §6.1 Imagen corporal, nivel 1 | G-31 de `05` |
 
 **Notas para el revisor:** "4 semanas, 4 pruebas" y las tres preguntas: `07` H.8. Ir con alguien ayuda, es opcional (`07` H.8). Señales de alarma con el ejercicio: `07` H.5, `06` §3.
 
@@ -1023,14 +1034,18 @@ Retro al aprobar (G-08): "Explicaste muy bien qué es una meseta. Eso ya quedó.
 2. **S09-L2 · "Revisión de 4":** el currículo dice "revisa proteína, fuerza, pasos y sueño". Se convirtió en una interacción que usa los datos del tablero, para que la lección enseñe a usar el tablero (pieza del programa).
 3. **S09-R · Prueba de dominio de S08:** se aplican aquí las tres de S08 (frases-pretexto, EJE-1, EJE-2), con los criterios por ruta M del currículo.
 4. **S09-R · Paso 3b:** las 4 pruebas se eligen en el ritual, como pide el currículo; la calificación de cada prueba es la de `07` H.8 (1 a 5). M3 sin visto bueno: pruebas de caminata.
-5. **Nombre "tu peso de equilibrio":** el currículo y la asignación dicen "mejor peso" (S09 y S09-L3). Por la regla sistémica 4 del orquestador se usa **"tu peso de equilibrio"** en el título de la semana, de S09-L3 y en todo el texto para la persona.
+5. **Nombre "tu peso de equilibrio":** el currículo v3 ya usa "tu peso de equilibrio" en S09 y S09-L3 (resuelto 2026-12-01; la versión anterior y la asignación decían "mejor peso"). Por la regla sistémica 4 del orquestador se mantiene **"tu peso de equilibrio"** en el título de la semana, de S09-L3 y en todo el texto para la persona.
 6. **Opciones de actividad (R3b.2):** el menú de `07` H.8 tiene 10 actividades; se agruparon en 7 opciones (tope de la regla 6). Senderismo quedó en "caminata… o cerro"; box y gimnasio en "Otra".
 7. **Sin plazos en MED-4:** el análisis de tirzepatida da semanas de mediana para llegar a la meseta [ME68 · ensayo]; no se le da a la persona (regla de plazos y D4 abierta). Queda en notas para el revisor.
 
 ## Notas para el orquestador
 
-- **Cohorte de pago y Semana Santa:** con S01 = 1-feb-2027, S08 cae en Semana Santa (22–28-mar) y **S09 en la semana de Pascua (29-mar a 4-abr)**. Propuesta: en S09-R, para esa cohorte, el ritual ofrece el módulo de temporada **T2 Vacaciones** (`modulos-regreso-y-temporada.md`) y la prueba 1 de 4 puede ser "una actividad en tus vacaciones". La cintura y la calidad de vida se pueden hacer cualquier día de la semana con el enlace. Si la persona está de viaje, el tamaño chico cuenta igual.
+- **Cohorte de pago y Semana Santa** (fechas de la cohorte de pago: propuesta A-0 de `09`, no decisión): con S01 = 1-feb-2027, S08 cae en Semana Santa (22–28-mar) y **S09 en la semana de Pascua (29-mar a 4-abr)**. Propuesta: en S09-R, para esa cohorte, el ritual ofrece el módulo de temporada **T2 Vacaciones** (`modulos-regreso-y-temporada.md`) y la prueba 1 de 4 puede ser "una actividad en tus vacaciones". La cintura y la calidad de vida se pueden hacer cualquier día de la semana con el enlace. Si la persona está de viaje, el tamaño chico cuenta igual.
 - **Procedimiento de cintura:** falta en todo el repo (s/d). La tarjeta S09-L4/T3 es un borrador; necesita el punto de medición del médico antes de la cohorte cero (S00 también lo usa).
 - **Instrumento de calidad de vida:** lo fija `08`; S09-R solo enlaza el formulario.
-- **CO65:** el currículo lo cita como `marco`; en el índice es N5 → aquí va como `opinión` (igual que en S01).
-- **Choque menor:** el catálogo de `04` §3.2 pone en S11 "probar 1 actividad nueva" como acción estándar; el currículo pone el plan de 3 días como acción principal de S11. Aquí manda el currículo (ver `semana-11.md`).
+- **CO65:** va como `opinión` (N5), igual que el currículo v3 (que ya no lo cita como `marco`; resuelto 2026-12-01) y que S01.
+- **Choque menor (resuelto en `04` v2 §3.2, 2026-12-02):** el catálogo de `04` ponía en S11 "probar 1 actividad nueva" como acción estándar; `04` v2 ya pone el plan de 3 días como acción estándar de S11 y la prueba de actividad en "Fin de semana", igual que el currículo (ver `semana-11.md`).
+
+---
+
+**Decisiones para Carlo:** ninguna nueva en este archivo; las que lo afectan (A-0 fechas, D4-B, D5, D8 nombre de la meseta, MH1) están en `09-decisiones-para-carlo.md`.
