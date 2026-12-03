@@ -1,6 +1,6 @@
 # Evaluación del programa Lunes
 
-Estado: `listo para revisión de Carlo` · instrumentos `pendiente de revisión profesional` · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24) · Entregable 8 de `00-empieza-aqui/encargo.md`
+Estado: `listo para revisión de Carlo` · instrumentos `pendiente de revisión profesional` · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-24) · Entregable 8 de `00-empieza-aqui/encargo.md` · 2026-12-02: alineaciones de coherencia (PC-22)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Los instrumentos de ánimo, sueño, calidad de vida, automaticidad, fuerza y composición corporal los elige el médico responsable o la psicóloga. Aquí solo se dice qué se quiere medir, cuándo y quién lo recoge. Ningún instrumento se llama "validado" si el repo no trae su validación en español de México.
 >
@@ -350,7 +350,7 @@ Semanas del núcleo **de cada persona**. Fechas para la cohorte cero (S00 = 14-d
 | Meses 7–11 | jun–nov 2027 | ago 2027–ene 2028 | Ritual mensual · tamizaje otra vez si cambia el tratamiento (currículo) | C, Sis |
 | **M12 (12 meses)** | ~13-dic-2027 | ~24-ene-2028 | **SPA-52** · peso, cintura, calidad de vida, fuerza, composición · automaticidad · conducta ancla · cambios del fármaco · apoyos externos · entrevista corta | Ev, P, Prof |
 
-**A quién se contacta en S12, S24 y M12:** a **todas** las inscritas, incluidas las que dejaron Lunes, si dieron permiso para el contacto de seguimiento (§8) [informe-programa-noom §7 · opinión]. Máximo 3 intentos por punto (opinión) y luego "D".
+**A quién se contacta en S12, S24 y M12:** se busca medir a **todas** las inscritas, incluidas las que dejaron Lunes, si dieron permiso para el contacto de seguimiento (§8) [informe-programa-noom §7 · opinión], pero cuántas veces se les escribe depende de su estado (alineado con `04` RE-6b, PC-22): quien sigue activa o está en pausa avisada (`04` §5.3, incluida la indicada por su médico) recibe hasta 3 intentos por punto de medición (opinión) y luego "D"; quien quedó inactiva (silencio sin pausa avisada, con la escalera de `04` §5.4 agotada) recibe **una sola** invitación opcional a la medición de 6 meses, etiquetada "Evaluación de Lunes", solo si dio el consentimiento de evaluación, que nunca se repite ni se manda si pidió "ALTO" o "baja" (`04` RE-6b; `05` §5.3); si no contestó, no se le escribe en M12 y queda como "D" en los dos puntos.
 
 ---
 

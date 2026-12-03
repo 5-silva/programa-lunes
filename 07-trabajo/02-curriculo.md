@@ -1,6 +1,6 @@
 # Currículo del programa Lunes
 
-Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-01 (versión 3, con cambios de la revisión de la segunda corrida)
+Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-12-01 (versión 3, con cambios de la revisión de la segunda corrida) · 2026-12-02: alineaciones de coherencia (PC-11, PC-23, incluida la pregunta RS-10 de S06-R)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Cada semana dice quién la revisa. Nada de esto es contenido final para pacientes: son el propósito, los títulos y la idea central de cada lección. Los guiones van en `03-lecciones/`.
 >
@@ -266,13 +266,13 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 - **Fase / verbos:** Construir · Entender, Hacer, Volver.
 - **Propósito:** distinguir el hambre física del antojo o hambre emocional. Con el medicamento bajan el hambre y los antojos [NU11 · ensayo]; aun así, los hábitos aprendidos regresan con el contexto [CO37 · opinión] [CO38 · opinión]; vivencia de pacientes: [CO14 · asociación].
 - **Objetivos:** E: NUT-1, TRA-2. C: NUT-1.
-- **S06-R "Tu lunes":** armar el **mapa de antojos** de la semana (a qué horas le pregunta el sistema por WhatsApp). Frase si-entonces: *"Si me da el antojo en la tarde, entonces me pregunto si es mi cuerpo o el momento"*.
+- **S06-R "Tu lunes":** una pregunta más, solo este lunes: "Registrar todo lo que comiste 3 días, ¿cómo te hizo sentir?" (RS-10 de `04` §2.6; si marca angustia, culpa o "como muy poco", abre ruta y se pausa el registro detallado, `05` §6.1); después, armar el **mapa de antojos** de la semana (a qué horas le pregunta el sistema por WhatsApp). Frase si-entonces: *"Si me da el antojo en la tarde, entonces me pregunto si es mi cuerpo o el momento"*.
 
 | ID | Título | Idea central |
 |---|---|---|
 | S06-L1 | Dos hambres distintas | El hambre del cuerpo crece poco a poco y casi cualquier comida la calma; el antojo llega de golpe, pide algo específico y aparece en ciertos lugares, horas o emociones. [CO18 · ensayo]; la descripción de las dos hambres es s/d: revisar con psicóloga |
 | S06-L2 | Tu mapa de antojos | Cuándo, dónde, con quién y haciendo qué aparece el antojo, y desde cuándo te pasa: el café con pan de la tarde, la tiendita de camino a casa, la noche frente a la tele. [CO38 · opinión] [CO37 · opinión] |
-| S06-L3 | El antojo sube y baja | Sube, llega arriba y baja; primero aprendes a nombrarlo ("esto es antojo"); después, a veces, a esperar a que baje; no tienes que ganar siempre. [CO41 · ensayo] [CO42 · ensayo] |
+| S06-L3 | El antojo sube y baja | Sube, llega arriba y baja; primero aprendes a nombrarlo con tus palabras ("ahí está mi antojo de las seis"); después, a veces, a esperar a que baje; no tienes que ganar siempre. [CO41 · ensayo] [CO42 · ensayo] |
 | S06-L4 | Tu pausa de tres preguntas | "¿Es mi cuerpo o es el momento?", "¿Esto es lo que quiero para mí hoy?", "¿Qué más me haría sentir mejor ahora?" (preguntas propias de Lunes, con tarjeta fija en WhatsApp). [CO41 · ensayo] |
 | S06-L5 | Comer por emoción no es fracasar | Todos comemos por emoción a veces y sentir culpa por tener hambre no ayuda; si sientes que pierdes el control, comes a escondidas o mucho de golpe, eso merece ayuda de una psicóloga. *(cierra con ayuda)* [CO18 · ensayo] [CO19 · ensayo] |
 
@@ -281,7 +281,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 - **Fin de semana:** incluir un día de fin de semana en el mapa.
 - **Tiempo estimado:** ~45 min (lecciones 25 + ritual 10 + mapa 8).
 - **Habilidad que deja:** reconoce sus momentos de riesgo y nombra un antojo sin obedecerlo en automático.
-- **Prueba de dominio (NUT-1, práctica):** *"Elige 2 momentos de tu mapa. ¿Fue hambre del cuerpo o antojo? ¿En qué te fijaste?"* **Aprobado:** clasifica los dos con una señal concreta (hora, lugar, tipo de comida, emoción) y sin juzgarse.
+- **Prueba de dominio (NUT-1, práctica):** *"Elige 2 momentos de tu mapa. ¿Fue hambre del cuerpo o antojo? ¿En qué te fijaste?"* **Aprobado:** clasifica los dos con una señal concreta (hora, lugar, tipo de comida, emoción o su número del termómetro) y sin juzgarse.
 - **Variantes por entrada:** *por iniciar*: el mapa suele salir "lleno" y se guarda para compararlo después; *ya en tratamiento*: el mapa puede salir casi vacío, y eso también es información; se repite en consolidación; *lo dejé*: si el mapa "se vuelve a llenar" es lo esperado, no un fracaso; el coach lo revisa con la persona.
 - **Señales → persona (ver 06):** atracones (mucha comida en poco tiempo con pérdida de control), comer a escondidas, vómito provocado o compensar; "creo que necesito terapia", "como compulsivamente", "no creo en mí" → psicóloga.
 - **Revisión:** psicóloga (toda la semana).
@@ -486,7 +486,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 | C2 | S17–S20 | Cuando la vida cambia | Viajes y vacaciones (Semana Santa, verano), cambio de trabajo u horario, enfermedad, cambio de presentación o pausa indicada por su médico; volver tras semanas difíciles | S20: plan "si algo cambia" actualizado |
 | C3 | S21–S24 | Tu sistema propio | Medición a 6 meses (ver 08); revisión del plan de comida con la nutrióloga; plan de mantenimiento; repaso de focos rojos | S24: rúbrica de 4 escenarios (los mismos de S04, mismo texto y criterio) + tablero a 6 meses |
 
-**Señales → persona:** las mismas del núcleo (ver 06); además, la inactividad de 2 semanas o más activa el reenganche del coach (ver 05). Tamizaje breve cada vez que cambie el tratamiento (06 §2.1).
+**Señales → persona:** las mismas del núcleo (ver 06); además, el reenganche sigue la regla por fase de `05` §5.3 (propuesta D-7b de `09`: en S13–S16 igual que el núcleo; en S17–S24 cualquier contacto cuenta; en mantenimiento, a los 7 días del ritual mensual no hecho). Tamizaje breve cada vez que cambie el tratamiento (06 §2.1).
 
 ---
 
@@ -510,7 +510,7 @@ Piezas cortas (3–5 lecciones) que se activan cuando hacen falta, no por calend
 | RR1 | Meseta | El peso no cambia por varias semanas y a la persona le preocupa | S09-L1, L2, L5 | Coach; médico si hay dudas del medicamento |
 | RR2 | Costo o abasto | Teme no poder pagar o conseguir la siguiente pluma | S04-L5, S12-L2, L3; nunca dónde conseguir ni alternativas | Coach y "platícalo con tu médico" |
 | RR3 | Cambio o pausa indicado por el médico | Su médico cambió de presentación, de medicamento o lo pausó | S12-L1, L2; mapa de antojos de nuevo; tamizaje breve (06 §2.1) | Coach; nutrióloga si cambia el apetito |
-| RR4 | Volver después de un tiempo | 2 semanas o más sin entrar | S08-L5; se ofrece **Mi plan de regreso**; resumen de dónde se quedó y elegir desde dónde sigue | Coach |
+| RR4 | Volver después de un tiempo | Al día 14 de la escalera de reenganche (R-3 de `05` §5.3), o al volver después de ese tiempo (`04` §5.4) | S08-L5; se ofrece **Mi plan de regreso**; resumen de dónde se quedó y elegir desde dónde sigue | Coach |
 | T1 | Temporada Guadalupe-Reyes | Diciembre–enero | S08-L1 a L3 en versión corta; recalentado, posadas, rosca | Coach |
 | T2 | Vacaciones | Semana Santa, verano | S12-L3; movimiento en vacaciones; viajar con el medicamento según el instructivo | Coach |
 | T3 | Fiestas patrias y fiestas familiares | Septiembre; bodas, XV años | S08 en versión corta | Coach |

@@ -1,6 +1,6 @@
 # Motor de hábitos de Lunes
 
-Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico responsable: síntomas, medicamento, movimiento y umbrales · nutrióloga con cédula: proteína, agua y registro detallado · psicóloga con cédula: ánimo, conducta alimentaria, "Mi plan de regreso" y mensajes de regreso) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-23) · Entregable 4 de `00-empieza-aqui/encargo.md`
+Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico responsable: síntomas, medicamento, movimiento y umbrales · nutrióloga con cédula: proteína, agua y registro detallado · psicóloga con cédula: ánimo, conducta alimentaria, "Mi plan de regreso" y mensajes de regreso) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-23) · Entregable 4 de `00-empieza-aqui/encargo.md` · 2026-12-02: alineaciones de coherencia (PC-15, PC-20, PC-21)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Nada de este archivo se usa con pacientes hasta que lo validen. Los mensajes literales son propuesta de texto: se puede ajustar el tono, no el contenido clínico.
 >
@@ -74,7 +74,7 @@ Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` 
 | **Registro base diario** (RB) | Todas las personas | Una vez al día, a la hora que eligió | <1 min (meta; **el tiempo real se mide en la cohorte cero**) | Proteína, agua, pasos o minutos, molestias con comida, 2 preguntas nocturnas, fuerza los días que toca |
 | **Registro semanal** (RS) | Todas las personas | Dentro de "Tu lunes" | ~3 min de los ~10 del ritual | Peso, cintura cuando toca, ánimo, sueño, fuerza de la semana, medicamento según el plan de su médico, conducta alimentaria |
 | **Registro detallado temporal** (RD) | Todas una vez, si su tamizaje lo permite | S05 (3 días) y S11 (1 día); después opcional | ~5 min por día | Aprender a llevar el control de macros y kcal (NUT-4) |
-| **A demanda** | Cuando la persona quiera | Cualquier momento | segundos | "Molestia", "Antojo", "Hice fuerza", "REGRESO", "Pausa" |
+| **A demanda** | Cuando la persona quiera | Cualquier momento | segundos | "Molestia", "Antojo", "Hice fuerza", "REGRESO", "Pausa", "salir del módulo" (deja el módulo en curso; propuesta de `03-lecciones/modulos-regreso-y-temporada.md`) |
 
 ### 2.2 Qué se enciende cada semana (encendido gradual)
 
@@ -106,8 +106,8 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 | RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Algo urgente. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos; si "Algo urgente": el mensaje de `06` §3 que toca, en ese momento | S02, **todo el programa** (pregunta diaria de un toque; así no se pierden S-2 ni S-3). El registro detallado "qué comí → cómo me cayó" (`07` F.8) va aparte: 4 días completos en S02; en S03, cuando haya molestia; después, a demanda con la palabra "molestia" | Listas "Me cae bien / Para probar distinto" (`07` F.8); rutas de `06` §3–§4 |
 | RB-5 Ejercicio de fuerza, solo los días que planeó | Hoy tocaba tu rutina de fuerza. ¿Cómo te fue? | Botones: La hice completa · Hice la versión chica · Hoy no | S04 | Reglas de fuerza (§4.3) |
 | RB-6 Pregunta nocturna 1 | Hoy, ¿hiciste algo por tu para qué? | Botones: Sí · Un poquito · Hoy no | S01 | Constancia (§5), señales de recaída (§6) |
-| RB-7 Pregunta nocturna 2 | ¿Cómo te trataste hoy? | Botones: Con paciencia · Normal · Muy {dura|duro} conmigo | S01 | Señales de ánimo y autocrítica (§9) |
-| RB-8 (opcional, **no diario**) | ¿Algo que quieras contarle a tu coach? | Texto o audio, o "Así está bien" | S01, solo una noche por semana (la que elija) y después de "Hoy fue un día difícil" o de "Muy {dura|duro} conmigo" | Lo lee el coach |
+| RB-7 Pregunta nocturna 2 | ¿Cómo te trataste hoy? | Botones: Con paciencia · Normal · Muy {dura\|duro} conmigo | S01 | Señales de ánimo y autocrítica (§9) |
+| RB-8 (opcional, **no diario**) | ¿Algo que quieras contarle a tu coach? | Texto o audio, o "Así está bien" | S01, solo una noche por semana (la que elija) y después de "Hoy fue un día difícil" o de "Muy {dura\|duro} conmigo" | Lo lee el coach |
 
 **Opciones de RB-1 (lista, una sola elección):**
 
@@ -161,7 +161,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: N
 
 > Si "Algo urgente" → **M-RB-05u** (lista): "Mensaje automático de Lunes: ¿Qué te está pasando?" Cada opción manda **en ese momento** el mensaje de `06` §3, se detiene el registro y se crea alerta al coach:
 > - **Dolor u opresión en el pecho, o falta de aire** → "Mensaje automático de Lunes: ve a urgencias o llama al 911 ahora."
-> - **Me desmayé** → "Mensaje automático de Lunes: si te desmayaste, ve a urgencias o llama al 911 ahora. Que alguien te acompañe." (Igual que el bloque "Cuándo pedir ayuda" de `06` §9.3, que es lo que la persona ya leyó; `06` §3 se alinea en PC-05. Si fue haciendo ejercicio, además R-FUE-8b.)
+> - **Me desmayé** → "Mensaje automático de Lunes: si te desmayaste, ve a urgencias o llama al 911 ahora. Que alguien te acompañe." (Igual que `06` §3 y §9.3, bloque "Cuándo pedir ayuda", que es lo que la persona ya leyó. Si fue haciendo ejercicio, además R-FUE-8b.)
 > - **Hinchazón de cara o garganta** → "Mensaje automático de Lunes: puede ser una alergia grave. Llama al 911 o ve a urgencias ahora."
 > - **Perdí la vista de repente** → "Mensaje automático de Lunes: perder la vista de repente es una urgencia. Ve a urgencias o con un oftalmólogo de urgencia ahora."
 > - **Me siento {confundida|confundido}** → "Mensaje automático de Lunes: esto puede ser una urgencia. Ve a urgencias o llama al 911 ahora. Que alguien te acompañe."
@@ -247,8 +247,9 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 | RS-6 Medicamento | "Esta semana, ¿te aplicaste o tomaste tu medicamento según el plan de tu médico?" | Lista: **Sí, como me indicó** · **Hubo un cambio que indicó mi médico** · **No pude** · **Estoy en pausa por indicación de mi médico** · **Todavía no empiezo** | Cada semana desde S01 | **Nunca se pregunta la dosis, la presentación ni la cantidad** (`06` §10.2) |
 | RS-6a Si "No pude" | "Gracias por contarnos. ¿Qué pasó?" | Lista: **Se me olvidó** · **No lo encontré en la farmacia** · **No me alcanzó para comprarlo** · **Me sentí mal con las molestias** · **Decidí dejarlo** · **Otra razón** | — | Rutas abajo |
 | RS-7 Conducta alimentaria | "Esta semana, ¿hubo algún momento en que comiste sin poder parar, o dejaste de comer por miedo a subir?" | Botones: **No** · **Sí** · **Prefiero platicarlo** | Cada semana | Pregunta de `06` §6.4. "Sí" o "Prefiero platicarlo" → nivel 2 (§9) |
-| RS-8 Carga del registro | "Del 0 al 10, ¿cuánto trabajo te cuesta llevar tu registro? 0 es nada, 10 es muchísimo." | Número 0–10 | S02, S04, S08, S12 | >3 → se achica el registro (§2.7) |
+| RS-8 Carga del registro | "Del 0 al 10, ¿cuánto trabajo te cuesta llevar tu registro? 0 es nada, 10 es muchísimo." | Número 0–10 | S02, S04, S08, S12, S24 | >3 → se achica el registro (§2.7) |
 | RS-9 Lo que salió bien | "¿Qué salió bien esta semana? Aunque sea algo chiquito." | Texto o audio | Cada semana | Mapa §3.2, paso 1 |
+| RS-10 Cómo te sentiste registrando (solo S06-R, R1.3) | "Registrar todo lo que comiste 3 días, ¿cómo te hizo sentir?" | Opción: **Bien, aprendí algo** · **Me dio flojera, pero sirvió** · **Me costó mucho trabajo** · **Me dio angustia o culpa** · **Me di cuenta de que como muy poco** | S06 | Angustia o culpa → mapa §10 y `06` §6.1, nivel 1–2, se pausa el registro detallado; "como muy poco" → nutrióloga (`05` §6.1), mismo día si hay mareo o debilidad. Pregunta de `03-lecciones/semana-06.md` R1.3 (señal de `05` §2.2, fila S05) |
 
 **Rutas de RS-6 (medicamento), según `06` §5.2:**
 
@@ -383,7 +384,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | Molestias de la semana | Tipo, intensidad, comida, si toleró líquidos | Patrones y rutas |
 | "Casi no comí" | Días en la semana y si fueron seguidos | Señal S-4 |
 | Ánimo y sueño | Número de esta semana y cambio frente a la anterior | Señal S-5 |
-| Preguntas nocturnas | Cuántos "Hoy no" y cuántos "Muy {dura|duro} conmigo" | Señales S-6 y de recaída (§6.4) |
+| Preguntas nocturnas | Cuántos "Hoy no" y cuántos "Muy {dura\|duro} conmigo" | Señales S-6 y de recaída (§6.4) |
 | Medicamento (RS-6) | Respuesta de la semana; "no pude" y su razón | Rutas de costo, abasto, molestias |
 | Conducta alimentaria (RS-7) | Respuesta | Señal S-7 |
 | Barrera COM-B | La que se anotó la última vez (C / O / M) y qué se cambió | Mapa §8 |
@@ -419,8 +420,8 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | **S04** | 2 sesiones de fuerza nivel 1; meta de pasos o minutos ≥5 días | 1 sesión con 3 ejercicios × 1 serie; o 3 "snacks de ejercicio" en el día (`07` H.6; en M2 solo la versión suave) | Nivel 2 (2–3 sesiones) si ya entrenaba y su tamizaje lo permite. **En ruta M3:** sin fuerza ni snacks vigorosos; la acción es seguir caminando como ya lo hace y llevar a su consulta la pregunta del visto bueno (§4.0) | Una caminata con alguien (parque, mercado, plaza) | RB-3, RB-5 |
 | **S05** | 3 días de registro detallado; 2 sesiones de fuerza (nivel 1; 3 solo si ya pasó a nivel 2, R-FUE-4) | 1 día de registro detallado solo con fotos; 1 sesión de fuerza | Leer su propio registro antes de que lo devuelva la nutrióloga; subir un escalón de fuerza (§4.3) | El tercer día de registro detallado | RD, RB-5 |
 | **S06** | Mapa de antojos 4 días; nombrar el antojo cuando sube ("El antojo sube y baja"), al menos una vez | Mapa 2 días | Esperar a que el antojo baje una vez, si quiere (nunca como primer paso; H3) | Incluir un día de fin de semana en el mapa | Mapa completo (§7) |
-| **S07** | Armar la despensa y comprar con lista; leer 3 etiquetas de cosas que sí compra; registrar el ejercicio de la semana | Lista con 5 cosas; 1 etiqueta; registrar 1 sesión | Preparar 2 cosas por adelantado (frijoles de olla, pollo cocido); comparar 3 pares de productos | Cocinar una receta del plan base, sola o con la familia | Registro de ejercicio (§2.10) |
-| **S08** | Escribir una frase si-entonces para la siguiente reunión; atrapar y reescribir 2 frases-pretexto propias | 1 frase-pretexto | Plan para 2 reuniones; practicar en voz alta su respuesta a "sírvete más" | Vivir la reunión familiar con su plan y contarlo el lunes | Texto en Tu lunes |
+| **S07** | Armar la despensa y comprar con lista; comparar 2 etiquetas de algo que sí compra (una tercera si le da tiempo); registrar el ejercicio de la semana | Lista con 5 cosas; 1 etiqueta; registrar 1 sesión | Preparar 2 cosas por adelantado (frijoles de olla, pollo cocido); comparar 3 pares de productos | Cocinar una receta del plan base, sola o con la familia | Registro de ejercicio (§2.10) |
+| **S08** | Escribir una frase si-entonces para la siguiente reunión o fiesta; atrapar y reescribir una frase-pretexto propia (un segundo pensamiento si le da tiempo) | 1 frase-pretexto | Plan para 2 reuniones; practicar en voz alta su respuesta a "sírvete más" | Vivir la reunión familiar con su plan y contarlo el lunes | Texto en Tu lunes |
 | **S09** | Medir su cintura; escribir 3 preguntas y la descripción de su apetito para su consulta (sin dosis) | 1 pregunta para la consulta | Llevar su tablero o su mapa de antojos a la consulta | Anotar 3 cambios que no son kilos | RS-2, plantilla de consulta |
 | **S10** | Misma hora de dormir 5 noches; registro de sueño y ánimo 7 días | 3 noches; solo el ánimo semanal | Dejar el celular fuera del cuarto 30 min antes de dormir | Una actividad que la calme y no sea comida, con alguien | Sueño y ánimo diarios |
 | **S11** | Escribir su plan de comida de 3 días (lo revisa la nutrióloga) | Plan de 1 día | Plan de 7 días; repaso de 1 día de registro detallado (opcional) | La prueba de actividad de la semana (de "4 semanas, 4 pruebas"), con alguien | RD (1 día, opcional), registro de ejercicio |
@@ -498,8 +499,9 @@ El tamizaje de S00 da a cada persona una **ruta de movimiento** (independiente d
 |---|---|---|
 | R-MIN-0 Línea base | Es S00 o S01 y su métrica es minutos | Se anotan los minutos que ya camina, sin cambiar nada. |
 | R-MIN-1 Inicio | Empieza **S02** y su métrica es minutos | **Como acción chica en S02–S03:** 10 min/día (pueden ser 2 ratos de 5), igual que `07` H.4. No sube en esas semanas. |
-| R-MIN-2 Subir | **Desde S04** (lección de caminata), cumplió ≥5 de 7 días | **+5 min/día** la semana siguiente. |
+| R-MIN-2 Subir | **Desde S04** (lección de caminata), cumplió ≥5 de 7 días | **+5 min/día** la semana siguiente (la primera subida posible es en S05-R, por la semana S04). |
 | R-MIN-3 Meta del núcleo | Llega a **30 min/día, 5 días** (150 min/semana) | Se mantiene hasta S12 [EJ13 · ensayo (guía OMS)]. |
+| R-MIN-3b Prueba final de EJE-2 (S12-R R2.2) · **propuesta, decisión C-13 de `09`** | Es S12-R y se calcula el promedio de las últimas 4 semanas | Se cumple si el promedio de las últimas 4 semanas está en su meta vigente o hasta 5 min/día (o 300 pasos/día) por debajo; en M2, la meta adaptada; en M3 sin visto bueno, el criterio alterno del currículo (tiene cita y camina como ya lo hacía). s/d: margen operativo, igual al escalón de R-MIN-2 (+5 min) y R-PAS-3 (+300 pasos). |
 | R-MIN-4 Meta de mantenimiento | Ya está en consolidación y mantiene 30 min | Sigue subiendo +5 por semana cumplida hasta **40 min/día** (~280 min/semana), la cifra que escribió Carlo. Más de 250 min/semana se asocia con mejor mantenimiento [EJ11 · opinión (consenso)]. |
 | R-MIN-5 Mantener / revisar / achicar / congelar | Igual que pasos (R-PAS-4 a R-PAS-7) | Igual que pasos. |
 | R-MIN-6 Qué cuenta | Baile, bici, natación, la clase del parque | Cualquier aeróbico moderado cuenta ("puedes hablar pero no cantar"; regla práctica, s/d de fuente) (`07` H.4). |
@@ -646,7 +648,7 @@ Toda pausa por síntomas recuerda: "Si los síntomas no te dejan comer o beber, 
 | Regla | Se dispara si… | Qué pasa | Quién · cuándo (propuesta, s/d) | Se detiene si… |
 |---|---|---|---|---|
 | **RE-1 Silencio de 3 días** | 3 días sin registro ni mensaje, sin pausa | Tarjeta de regreso automática (etiquetada) + R-1 del coach | Coach ≤24 h hábiles | Contesta o pide pausa |
-| **RE-2 Silencio después de una señal** | Deja de contestar después de: molestia "fuerte", "No" en líquidos, ánimo ≤3, rama "me sentí mal de ánimo", 3 o más "Muy {dura|duro} conmigo", o un mensaje negativo en el chat | **No se espera a los 3 días:** el coach escribe al día hábil siguiente y pregunta cómo está; si la señal era de salud, pregunta directo si ya la vio su médico | Coach ≤24 h hábiles (≤4 h si la señal fue de nivel 2) | Contesta; o el caso pasa a `06` |
+| **RE-2 Silencio después de una señal** | Deja de contestar después de: molestia "fuerte", "No" en líquidos, ánimo ≤3, rama "me sentí mal de ánimo", 3 o más "Muy {dura\|duro} conmigo", o un mensaje negativo en el chat | **No se espera a los 3 días:** el coach escribe al día hábil siguiente y pregunta cómo está; si la señal era de salud, pregunta directo si ya la vio su médico | Coach ≤24 h hábiles (≤4 h si la señal fue de nivel 2) | Contesta; o el caso pasa a `06` |
 | **RE-3 Alerta temprana (S01–S02)** | En S01 o S02: **≤3 días con registro en la semana**, o **2 días seguidos sin registro** | Mensaje personal del coach + oferta de llamada de 10 min; COM-B; se ofrece el registro "cortito" | Coach ≤24 h hábiles | Vuelve a registrar ≥4 días |
 | **RE-4 Silencio de 7 días** | 7 días | Mensaje personal del coach (R-2 de `05`) | Coach en su siguiente día hábil | Contesta, pausa o "ALTO" |
 | **RE-5 Silencio de 14 días** | 14 días | R-3 de `05`: opciones (retomar, brincar con resumen, pausa, salir); si tenía ruta Amarillo o una señal previa, aviso a supervisión | Coach; supervisión semanal (`06` §8.4) | Contesta, pausa o "ALTO" |
@@ -840,8 +842,8 @@ En 19 revisiones sistemáticas, el uso sostenido de apps de salud se relacionó 
 | S-2 | Molestia **fuerte** (sin foco rojo) | RB-4 | Una vez | "Gracias por avisar. Si no puedes tomar líquidos, habla hoy con tu médico. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." | §4 · nivel 1–2 | Coach ≤4 h hábiles |
 | S-3 | La **misma molestia** varios días o empeorando | RB-4 | 3 días o más en la semana | Plantilla "Mi pregunta para mi consulta" | §4 · nivel 1; nutrióloga ajusta comida; médico en próxima consulta | Coach en Tu lunes; nutrióloga ≤72 h hábiles |
 | S-4 | **Comer casi nada** | RB-1 opción 9, o "En ninguna" con "casi no comí" en el chat | 2 días seguidos o 3 en la semana (`07` F.1: 2–3 días) | "Nos preocupa que estos días hayas comido muy poco. ¿Cómo te sientes? ¿Mareo o debilidad?" | §4 "poco apetito" · nutrióloga; **médico** si hay mareo, debilidad o baja muy rápida; **psicología** si es por miedo a subir; **urgencias** si hay confusión | Coach ≤24 h hábiles; nutrióloga ≤24 h |
-| S-5 | **Ánimo bajo varios días** | RS-3; en S10, ánimo diario | ≤3/10 dos semanas seguidas, o caída de 4 puntos (`06` §6.4) | "Gracias por ser {honesta|honesto} con tu ánimo. ¿Quieres platicar con tu coach esta semana?" + bloque "Cuándo pedir ayuda" | §6 · nivel 1–2 | Coach ≤24 h hábiles; psicóloga si se repite |
-| S-6 | **Autocrítica que se repite** | RB-7 "Muy {dura|duro} conmigo" | 4 noches o más de 7, o 2 semanas | Coach escribe con estilo de entrevista motivacional | §6.1 "autoestima" · nivel 1 (2 si viene con desesperanza) | Coach ≤24 h hábiles |
+| S-5 | **Ánimo bajo varios días** | RS-3; en S10, ánimo diario | ≤3/10 dos semanas seguidas, o caída de 4 puntos (`06` §6.4) | "Gracias por ser {honesta\|honesto} con tu ánimo. ¿Quieres platicar con tu coach esta semana?" + bloque "Cuándo pedir ayuda" | §6 · nivel 1–2 | Coach ≤24 h hábiles; psicóloga si se repite |
+| S-6 | **Autocrítica que se repite** | RB-7 "Muy {dura\|duro} conmigo" | 4 noches o más de 7, o 2 semanas | Coach escribe con estilo de entrevista motivacional | §6.1 "autoestima" · nivel 1 (2 si viene con desesperanza) | Coach ≤24 h hábiles |
 | S-7 | **Atracón o restricción por miedo** | RS-7; mapa de antojos; chat | Una vez | "Gracias por contarlo. Le pasa a mucha gente y tiene tratamiento. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + "Cuándo pedir ayuda" | §6 · nivel 2 | Coach ≤4 h hábiles; psicóloga ≤72 h (≤24 h si hay compensación o restricción severa) |
 | S-8 | **Angustia al registrar o pesarse** | Lo dice la persona; RS-8 alto con malestar; varios pesos en un día; usa el registro detallado para comer cada vez menos | Una vez | "Gracias por decirlo. Tu registro es para ayudarte, no para que la pases mal. Por ahora quitamos [el peso / el registro detallado] y lo platicamos con [la psicóloga / la nutrióloga]." | Mapa §10; `02` S04 y S05 · nivel 1–2 | Coach ≤24 h hábiles; psicóloga o nutrióloga |
 | S-9 | **Peso que baja muy rápido** | RS-1 | **Umbral: s/d en el repo; lo define el médico responsable.** Mientras tanto, solo si la persona dice que le asusta o viene con debilidad o mareo | No se celebra. "¿Cómo te has sentido de energía? ¿Estás comiendo y tomando suficiente?" | §4 "poco apetito"; nutrióloga y médico | Coach ≤24 h hábiles |

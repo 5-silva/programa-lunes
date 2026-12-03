@@ -1,6 +1,6 @@
 # Semana 1 · Es una enfermedad, y tienes un para qué
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S01-L2, L3, L4; psicóloga con cédula: S01-R, L1, L5 y tarjetas de temporada; nutrióloga: tarjetas de temporada) · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida)
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S01-L2, L3, L4; psicóloga con cédula: S01-R, L1, L5 y tarjetas de temporada; nutrióloga: tarjetas de temporada) · Fecha: 2026-12-01 (versión 2, con cambios de la revisión de la segunda corrida) · 2026-12-02: PC-25 (umbral de autocrítica igual a `04` §9 S-6)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato y convenciones en `README.md`. Rutas en `../06-seguridad-clinica.md`.
 >
@@ -266,7 +266,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 | "Me sentí mal" en COM-B con síntomas | R-COMB | §3 si es foco rojo; §4 si es esperado | Mensaje modelo de §3 si aplica; si no, plantilla "Mi pregunta para mi consulta" |
 | "Me encierro y no quiero hablar con nadie" | R3b.2 | §6.1, nivel 1 | Escribe ese día; explora ánimo |
 | RS-6 "No pude" o "Decidí dejarlo" | R1.4b | `04` §2.6 y `06` §5.2 (costo, abasto, olvido, molestias, dejarlo) | Según la tabla de `04` §2.6; nunca dónde conseguirlo ni dosis |
-| "{Muy dura\|Muy duro} conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
+| "{Muy dura\|Muy duro} conmigo" 4 o más noches de 7 (o 2 semanas seguidas) | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 (2 si viene con desesperanza) | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
 | Texto libre con frases de §6.1 (p. ej. "no sirvo para nada") | Cualquier paso | Nivel de la frase | Sigue §6.2; nivel 3 → §7 |
 | Pregunta de dosis en el check-in | Paso 5 | §5.1–5.2 | Guion de 3 pasos |
 

@@ -1,6 +1,6 @@
 # Nutrición y movimiento dentro del método Lunes
 
-Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-23) · Entregable 7 de `00-empieza-aqui/encargo.md`
+Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-12-02 (versión 2, con los cambios de la revisión de la segunda corrida; versión 1: 2026-11-23) · Entregable 7 de `00-empieza-aqui/encargo.md` · 2026-12-02: alineaciones de coherencia (PC-19)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula).** Todo lo de este archivo es **PROPUESTA**. Ningún plan, porción, menú ni receta se entrega a una persona hasta que lo valide la nutrióloga con cédula; ninguna rutina ni meta de movimiento, hasta que la valide el médico. Si la persona ya tiene nutrióloga o médico, **su indicación manda** y Lunes se adapta.
 
@@ -287,9 +287,9 @@ Propuesta de **8 microlecciones + 1 repaso** (3–5 tarjetas cada una, una idea 
 
 > ¿En qué pieza va la tortilla de maíz?
 > a) Proteína · b) Rendidor · c) Concentrado
-> Si responde (a) o (c): "Casi. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana. Si está frita, como en tostada dorada, ahí sí sube a Concentrado." Si responde (b): "¡Exacto! Rendidor. Y sí va en tu plato."
+> Si responde (a) o (c): "Tiene sentido dudar. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana. Si está frita, como en tostada dorada, ahí sí sube a Concentrado." Si responde (b): "¡Exacto! Rendidor. Y sí va en tu plato."
 
-**Prueba de dominio (teach-back, S05 y repaso en S11):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Proteína y al menos 3 de las 4 piezas sin ayuda; este umbral es **opinión** (propuesta propia). El teach-back como método tiene respaldo [CO62 · asociación (revisión sistemática)].
+**Práctica (no es la prueba de dominio):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Proteína y al menos 3 de las 4 piezas sin ayuda; este umbral es **opinión** (propuesta propia). El teach-back como método tiene respaldo [CO62 · asociación (revisión sistemática)]. La prueba de dominio de S05 es la del currículo v3: la persona lee su registro, acierta 5 de 6 en su pieza y propone un cambio propio.
 
 ---
 
@@ -512,7 +512,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 |---|---|---|
 | Almuerzo tardío | 2–3 tacos de barbacoa (maciza, escurrida) con cebolla, cilantro y salsa; consomé en taza chica | 1 taco de maciza; el consomé en sorbos o se omite |
 | Comida familiar | **Pozole:** tazón mediano con pollo o maciza, "cargado" de lechuga y rábano, 1 tostada horneada. **O mole:** 1 pieza de pollo sin piel, mole "bañado", 1 puño de arroz, ensalada | Pide plato chico desde el principio ("sírveme poquito, porfa"); primero la carne; maíz o arroz si cabe |
-| "Sírvete más" | Frase lista: "Estuvo buenísimo, ya quedé a gusto. ¿Me das tantito para llevar?" | La misma frase; nadie tiene que saber de tu tratamiento si no quieres |
+| "Sírvete más" | Frase lista: "Ahorita no, gracias, estuvo riquísimo. ¿Me regalas un taquito para llevar?" | La misma frase; nadie tiene que saber de tu tratamiento si no quieres |
 | Cena | Muy ligera: fruta + 1 rebanada de panela, o té | Té; si en todo el día comiste muy poco, medio licuado que sostiene |
 
 ### E.2 Diez recetas propias
@@ -767,7 +767,7 @@ La lista es una guía práctica, no un diagnóstico (opinión; s/d de validació
 - **Qué es:** cuánta energía trae cada bocado. Agua y fibra la bajan; grasa, azúcar y lo seco la suben.
 - **Cómo se enseña:** microlecciones P4-1 a P4-6 (B.8). Comparaciones visuales: "un plato hondo de nopales con panela" frente a "media concha" (cuánto llena vs cuánta energía, sin decir cuál es "mejor"); "uvas frescas" frente a "pasas".
 - **Cómo se practica:** 3 días: en cada comida, la persona dice qué pieza era cada cosa. El coach responde con una sola observación.
-- **Prueba de dominio:** clasifica 10 alimentos de su propia cocina con ≥8 aciertos y desarma un platillo combinado.
+- **Práctica (no es la prueba de dominio):** clasifica 10 alimentos de su propia cocina con ≥8 aciertos y desarma un platillo combinado. La prueba de dominio de S05 es la del currículo v3: la persona lee su registro, acierta 5 de 6 en su pieza y propone un cambio propio.
 
 ### G.3 Planear comidas según sus gustos y necesidades
 
@@ -789,7 +789,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 | **Práctica de 3 días** (todos, una vez) | Todos, en S05 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
 | **Opcional detallado** | Quien lo pida y **no** tenga señales de conducta alimentaria alterada | Proteína en gramos y kcal aproximadas, con tabla que valide la nutrióloga | Cuando quiera |
 
-- **Cómo se enseña:** "Tu mano es tu báscula" (D.1). Luego, la nutrióloga o el coach toma los 3 días, los traduce con el SMAE y le devuelve a la persona **3 datos**: cuánta proteína comió en promedio y en qué comidas, cuánta fibra aproximada, y qué cambio pequeño haría la diferencia. Las kcal se muestran como **rango aproximado**, nunca como calificación.
+- **Cómo se enseña:** "Tu mano es tu báscula" (D.1). Luego, la nutrióloga o el coach toma los 3 días, los traduce con el SMAE y le devuelve a la persona **3 datos**: cuánta proteína comió en promedio y en qué comidas, lo que más energía le dio, y qué cambio pequeño haría la diferencia. Las kcal se muestran como **rango aproximado**, nunca como calificación.
 - **Cómo se practica:** con la retroalimentación de los 3 días, la persona estima con la mano sus comidas de una semana y compara con lo que le dijo la nutrióloga.
 - **Prueba de dominio:** estima en palmas la proteína de un día y explica en qué comida le falta.
 - **Ruta:** si contar le genera ansiedad, obsesión o culpa → se suspende el nivel detallado y se habla con psicología (06). Registrar con foto es una forma reconocida de monitoreo [NU01 · opinión (consenso)].
@@ -924,7 +924,7 @@ Carlo escribió "caminar por al menos X min todos los días (40 min, por definir
 - Movimiento lento y controlado. Si sientes un dolor fuerte en una articulación → **para** y avísale a tu coach.
 - **Si sientes dolor u opresión en el pecho o falta de aire que no se quita al parar, si te desmayas, o si tienes un mareo fuerte que no se quita al parar: para y llama al 911 o ve a urgencias.** Después avisa a tu coach (`06-seguridad-clinica.md` §3). Fuera del ejercicio, el mareo se maneja como dice `06-seguridad-clinica.md` §4.
 - Esfuerzo: termina cada serie sintiendo que podrías hacer 2–3 repeticiones más.
-- Descanso de 1 minuto entre series; al menos 1 día de descanso entre sesiones de los mismos músculos [NU04 · opinión (buena práctica de guía GRADE)].
+- Descanso de 1 minuto entre series; al menos 1 día de descanso entre sesiones de los mismos músculos [NU04 · opinión (buena práctica de guía GRADE)] (cita por confirmar por el médico: la síntesis de PubMed no trae el día de descanso; rev-6 S09–S11 #15).
 - **No entrenar fuerte** el día que hubo vómito o diarrea, ni justo después de comer si hay náusea [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 - **Regla para subir:** cuando completes el número más alto de repeticiones en todas las series, con buena técnica, **2 sesiones seguidas**, sube una cosa: más repeticiones, más carga, más lento o el siguiente nivel.
 
@@ -1122,3 +1122,4 @@ Para el orquestador (registrar en `preguntas-y-decisiones.md`):
 7. **Tensión NU16 / NU01 sobre carbohidratos refinados:** NU16 recomienda pasta, pan y galletas no integrales en la cena; NU01 aconseja limitar carbohidratos refinados en general. Para la nutrióloga (F.2).
 8. **NOM-051 y SMAE:** ninguno está en el repo. Se mencionan como referencia "a verificar" y sin detalles numéricos.
 9. **Tabla de precios y apoyos sociales:** no hay datos de precios de alimentos en México ni directorio de apoyos alimentarios en el repo (s/d).
+10. **NU04 y el día de descanso (H.5):** la cita de "al menos 1 día de descanso entre sesiones de los mismos músculos" queda por confirmar por el médico: la síntesis de PubMed no trae el día de descanso (rev-6 S09–S11 #15; PC-19 e).
