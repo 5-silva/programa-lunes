@@ -123,3 +123,22 @@ Transversal: dos anchos (texto 760 px, bloque 1000 px); `--grey` a #6f6f6f (5.1:
 Lighthouse final (servidor local, 2026-12-02): móvil 96 / 100 / 100 / 100; escritorio 100 / 100 / 100 / 100. `prefers-reduced-motion: reduce` comprobado: 0 animaciones en curso, scroll sin suavizado, los pasos siguen cambiando.
 
 Pendiente que no se tocó (decisión de Carlo): "terapia cognitivo conductual" (límites §2), "ya lograste realmente bajar de peso" (límites §4), "Bienvenido" en masculino, URLs de Iniciar/Regresar.
+
+## 4. Versión final (2026-12-05): auditoría end-to-end y rediseño
+
+Equipo: orquestador (decide y reparte), tres builders con alcances disjuntos y un revisor que aprueba solo contra límites. Instrumento del revisor: `lunes-qa.js` (Playwright) recorre 10 viewports de 320×568 a 1920×1080 y cada momento de la página (secciones y pasos de las escenas fijas) midiendo scroll horizontal, solapes entre bloques de texto e imágenes, texto < 12px y texto cortado dentro de escenas fijas.
+
+### Obligatorios y cómo se cumplieron
+1. **Móvil sin solapes ni scroll horizontal.** Estado inicial: 6 momentos con fallos (cerebro en 320×568; semanas del templo en 320–375). Final: 139 momentos, 0 fallos. Las dimensiones se fijan por breakpoint (≤480, ≤760, 761–1024, ≥1025, y `max-height: 560px` para teléfonos en horizontal). Las escenas pasan a **modo flujo** (sin sticky, todo visible) cuando su contenido no cabe: `data-flow` en cada escena (`#obesidad`: teléfonos en horizontal; `#etapas`: ≤760px o alto < 640px).
+2. **"Nosotros vamos más allá…" como momento más fuerte tras el hero.** La escena del cerebro pasa de 3 a 4 pasos; el cuarto vacía la pantalla, pone el escenario en negro y deja la frase sola, en blanco, al tamaño del `h1` (`--fs-display`, 88px en 1440). Ningún otro bloque fuera del hero usa ese tamaño salvo el título del cierre (sobre blanco).
+3. **Titular del hero:** "Es difícil bajar de peso" (h1, `<title>`, `meta description`). Se eliminó el trazo de marcador porque la palabra que subrayaba ya no existe.
+4. **"Arranca, construye y mantiene" escaneable en < 10 s.** Riel superior con las tres etapas en ancho proporcional a su duración (12 / 12 / 24 semanas) y sus rangos ("Semanas 1–12", "13–24", "25–48"), clicable; las 12 semanas se agrupan en las tres fases del currículo (`07-trabajo/02-curriculo.md`: S01–S04, S05–S08, S09–S12) con los tres verbos del título como encabezados (Arranca, Construye, Mantiene); filas con código y título a 13/15px separadas por hairlines, sin tarjetas. En móvil la sección fluye: eyebrow con el rango de semanas, título, lead, la lista de fases y el templo completo al final.
+
+### Qué se eliminó por no ganarse su lugar
+Indicador de puntos de las escenas; trazo de marcador en el hero; flecha grande del hero (ahora un chevron de 2px bajo el texto); tarjetas con borde de las tres frases "No es…" (ahora tipografía con hairline); tiles y paneles de Formato, Herramientas y Bienvenida (ahora listas tipográficas con hairlines); círculos numerados (ahora "01"–"06" generados por CSS); fondos `--surface`; alias de compatibilidad en `:root`; toda clase CSS sin uso.
+
+### Sistema
+Tokens Apple-like: texto `#1d1d1f`, secundario `#6e6e73`, hairline `rgba(0,0,0,.1)`; escala `--fs-display` 44–88px, `--fs-h2` 32–52px, `--fs-lead` 18–24px, body 17px, mínimo 12px; pesos 600 en títulos; tracking negativo en display y h2. Dos anchos: texto 760px, bloque 1000px. Ritmo vertical: un solo `--space-section` entre cualquier par de bloques, también cuando una escena está en flujo.
+
+### Verificación final del revisor
+O1–O4 y L1–L6 aprobados: QA 0 fallos; 844×390 sin scroll horizontal ni cortes; texto nuevo limitado a los rótulos permitidos; `limites.md` respetado; sin dependencias ni recursos externos; consola limpia; Lighthouse móvil 100/100/100/100 y escritorio 100/100/100/100; `prefers-reduced-motion` respetado (0 animaciones, pasos siguen cambiando).
