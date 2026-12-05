@@ -56,7 +56,7 @@ Cada escena declara en `data-flow` una media query; mientras se cumple, `main.js
 
 ## Vista previa pública (para feedback)
 
-Publicada el 2026-12-02 en GitHub Pages, desde el repo público `5-silva/lunes-landing` (cuenta personal de Diego; solo contiene los archivos del sitio, sin README ni auditoría):
+Publicada en GitHub Pages (versión final del 2026-12-05), desde el repo público `5-silva/lunes-landing` (cuenta personal de Diego; solo contiene los archivos del sitio, sin README ni auditoría):
 
 <https://5-silva.github.io/lunes-landing/>
 
