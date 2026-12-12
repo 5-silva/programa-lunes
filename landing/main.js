@@ -4,8 +4,11 @@
       (atributo data-step) y en --progress (0..1) para el CSS. Sin dependencias.
    3) Flujo: una escena con data-flow="<media query>" deja de ser fija mientras la consulta se cumple
       (clase is-flow; el CSS muestra todos sus pasos apilados y el cálculo de pasos la ignora).
-   4) Riel: los botones [data-rail-step] de una escena llevan la ventana al centro del paso que indican
-      y aria-current="step" sigue al paso activo. */
+   4) Mapa de fases (#etapas): el segmento de la fase que cruza la franja de lectura se marca (is-active y
+      aria-current="step"); los enlaces son anclas normales (#fase-n), sin JS propio.
+   5) Nav: la píldora de vidrio fija pasa a .glass--dark mientras el fondo en tinta del paso 4 de #obesidad
+      ("Nosotros vamos más allá…") está debajo de ella.
+   6) Formulario de #dudas: vista previa; un envío válido no sale de la página y muestra un aviso en línea. */
 (function () {
   'use strict';
 
@@ -59,6 +62,8 @@
     for (i = 0; i < scenes.length; i++) {
       scenes[i].rect = scenes[i].el.getBoundingClientRect();
     }
+    var navMid = nav ? nav.getBoundingClientRect().top + nav.offsetHeight / 2 : 0;
+    var beyondRect = brain && brain.flow && beyondEl ? beyondEl.getBoundingClientRect() : null;
     for (i = 0; i < scenes.length; i++) {
       scene = scenes[i];
       if (scene.flow) continue;                    // en flujo no hay pasos: data-step queda sin uso
@@ -70,38 +75,87 @@
       if (step !== scene.step) {
         scene.step = step;
         scene.el.setAttribute('data-step', String(step));
-        syncRail(scene);
       }
       scene.el.style.setProperty('--progress', progress.toFixed(4));
     }
+    syncNav(navMid, beyondRect);
   }
 
-  /* ---- 4. Riel ---- */
-  // Al pulsar un segmento, la ventana va al centro del paso k: el mismo punto que usa update() para decidir el paso.
-  // El desplazamiento es suave por scroll-behavior del documento (que ya respeta prefers-reduced-motion).
-  for (var s = 0; s < scenes.length; s++) bindRail(scenes[s]);
+  /* ---- 5. Nav sobre el momento oscuro ---- */
+  // La nav fija pasa a vidrio oscuro mientras el fondo en tinta de "Nosotros vamos más allá…" está debajo de ella:
+  // con la escena fija, cuando #obesidad está en el paso 4 y su escenario cubre la línea media de la nav;
+  // con la escena en flujo, cuando el bloque .beyond (que lleva el fondo en tinta) la cubre.
+  var nav = document.querySelector('[data-nav]');
+  var brain = null;
+  for (var n = 0; n < scenes.length; n++) if (scenes[n].el.id === 'obesidad') brain = scenes[n];
+  var beyondEl = brain ? brain.el.querySelector('.beyond') : null;
+  var navDark = false;
 
-  function bindRail(scene) {
-    var buttons = scene.el.querySelectorAll('[data-rail-step]');
-    if (!buttons.length) return;
-    scene.rail = buttons;
-    for (var b = 0; b < buttons.length; b++) {
-      buttons[b].addEventListener('click', function (ev) {
-        var k = parseInt(ev.currentTarget.getAttribute('data-rail-step'), 10) - 1;
-        var top = scene.el.getBoundingClientRect().top + window.pageYOffset;
-        var distance = scene.el.offsetHeight - window.innerHeight;
-        window.scrollTo(0, Math.round(top + distance * ((k + 0.5) / scene.steps)));
+  // mid: línea media de la nav; b: caja de .beyond (solo en flujo). Ambas se leen en la fase de lectura de update().
+  function syncNav(mid, b) {
+    if (!nav || !brain) return;
+    var dark;
+    if (brain.flow) {
+      dark = !!b && b.top <= mid && b.bottom >= mid;
+    } else {
+      dark = brain.step === brain.steps && brain.rect.top <= mid && brain.rect.bottom >= mid;
+    }
+    if (dark !== navDark) {
+      navDark = dark;
+      nav.classList.toggle('glass--dark', dark);
+    }
+  }
+
+  /* ---- 4. Mapa de fases ---- */
+  // Una franja fina al 40 % de la altura de la ventana decide la fase visible: la del bloque [data-phase-block] que la
+  // cruza. Los bloques son contiguos (el aire entre fases es padding del bloque), así que dentro del camino siempre hay
+  // uno; por encima de la Fase 1 no se marca ninguno (el mapa se ve completo) y tras la Fase 5 se queda la 5.
+  var phasemap = document.querySelector('[data-phasemap]');
+  var phaseBlocks = document.querySelectorAll('[data-phase-block]');
+  if (phasemap && phaseBlocks.length && 'IntersectionObserver' in window) {
+    var phaseEls = phasemap.querySelectorAll('[data-phase]');
+    var inBand = {};
+    var activePhase = -1;
+    var lastBlock = phaseBlocks[phaseBlocks.length - 1];
+    var setPhase = function (p) {
+      if (p === activePhase) return;
+      activePhase = p;
+      phasemap.classList.toggle('has-active', p > 0);
+      for (var i = 0; i < phaseEls.length; i++) {
+        var on = parseInt(phaseEls[i].getAttribute('data-phase'), 10) === p;
+        phaseEls[i].classList.toggle('is-active', on);
+        if (phaseEls[i].tagName === 'A') {
+          if (on) phaseEls[i].setAttribute('aria-current', 'step');
+          else phaseEls[i].removeAttribute('aria-current');
+        }
+      }
+    };
+    var pio = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) inBand[entries[i].target.getAttribute('data-phase-block')] = entries[i].isIntersecting;
+      var p = 0;
+      for (var k in inBand) if (inBand[k] && +k > p) p = +k;
+      if (!p && lastBlock.getBoundingClientRect().bottom < window.innerHeight * 0.4) p = +lastBlock.getAttribute('data-phase-block');
+      setPhase(p);
+    }, { rootMargin: '-40% 0px -59% 0px' });
+    for (var pb = 0; pb < phaseBlocks.length; pb++) pio.observe(phaseBlocks[pb]);
+    setPhase(0);
+  }
+
+  /* ---- 6. Formulario de dudas (vista previa) ---- */
+  // Sin envío real: el navegador valida (sin novalidate, el evento submit solo llega si todo es válido); aquí se cancela
+  // el envío, no se manda nada a ningún lado, se conservan los datos y se avisa en línea (role="status").
+  // TODO-FORM: conectar el destino de los envíos.
+  var askForm = document.querySelector('[data-ask]');
+  var askStatus = askForm ? askForm.querySelector('[data-ask-status]') : null;
+  if (askForm && askStatus) {
+    askForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      askStatus.textContent = '';
+      // se vacía y se vuelve a escribir en el siguiente frame para que el lector de pantalla repita el aviso
+      window.requestAnimationFrame(function () {
+        askStatus.textContent = 'Vista previa: el envío todavía no está activo.';
       });
-    }
-  }
-
-  // aria-current="step" en el segmento del paso activo (el color lo pone el CSS a partir de data-step)
-  function syncRail(scene) {
-    if (!scene.rail) return;
-    for (var i = 0; i < scene.rail.length; i++) {
-      if (parseInt(scene.rail[i].getAttribute('data-rail-step'), 10) === scene.step) scene.rail[i].setAttribute('aria-current', 'step');
-      else scene.rail[i].removeAttribute('aria-current');
-    }
+    });
   }
 
   var scheduled = false;
