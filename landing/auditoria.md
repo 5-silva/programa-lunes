@@ -142,3 +142,21 @@ Tokens Apple-like: texto `#1d1d1f`, secundario `#6e6e73`, hairline `rgba(0,0,0,.
 
 ### Verificación final del revisor
 O1–O4 y L1–L6 aprobados: QA 0 fallos; 844×390 sin scroll horizontal ni cortes; texto nuevo limitado a los rótulos permitidos; `limites.md` respetado; sin dependencias ni recursos externos; consola limpia; Lighthouse móvil 100/100/100/100 y escritorio 100/100/100/100; `prefers-reduced-motion` respetado (0 animaciones, pasos siguen cambiando).
+
+## 5. v3 (2026-12-12): propuesta de Canva (`borrador-landing-lunes.pdf`, 18 láminas)
+
+Especificación completa en `diseno-v3.md`. Mismo equipo (orquestador, tres builders, revisores contra límites) y mismo instrumento, ampliado: 11 viewports (se suma 844×390), texto de lectura < 16px en móvil, objetivos táctiles < 44px y contraste AA.
+
+### Qué cambió
+- **Sistema.** Fondo `#F7FAFC` (propuesta de los fundadores); tinta `#0F1729`; rojo reservado al problema; rampa de seis colores por fase (F5 violeta en lugar del rojo del PDF para no confundirla con el problema). Inter 600 en títulos e interfaz, Garet Book en texto de lectura, Garet Heavy solo en los numerales de semana. Liquid Glass solo en la nav, el mapa de fases, los pozos de iconos, la tarjeta del formulario y el botón secundario, con respaldo opaco sin `backdrop-filter` y con `prefers-reduced-transparency`.
+- **Nav fija** en píldora: "Lunes", "Entrar" (antes "Regresar"), "Postularme".
+- **Etapas.** El templo y el riel se sustituyen por "Tu camino en Lunes": mapa de fases proporcional y fijo, Fases 1-3 como recorrido de nodos, F4 como onda amortiguada y F5 como escalera, dibujados con `clip-path`.
+- **Formato y Herramientas** con un solo componente de icono y 13 iconos redibujados (los del PDF no coincidían con sus etiquetas).
+- **Nuevas secciones:** `#dudas` (formulario visual, no envía: `TODO-FORM`) y `#equipo` (firmas tal cual; Maiko solo como "Cofundador", sin profesión).
+- **Bienvenida** sustituida por la propuesta; se quita la lista de 6 pasos.
+- **Límites:** "psicología cognitivo-conductual" (§2) y fuera "ya lograste realmente bajar de peso" (§4).
+- **Intacto:** marcado de `#obesidad`, titular del hero, cita de Aristóteles y tesis.
+- Eliminados `temple.webp` y `temple-480.webp` (sin uso).
+
+### Verificación del revisor
+Primera revisión rechazada con 12 puntos (contraste del mapa, transparencia reducida, pozos de iconos desiguales, fuente de la cita, espaciado y alineación); corregidos todos. Re-revisión aprobada: QA 0 fallos en 214 momentos; Lighthouse móvil 95 / 100 / 100 / 100 y escritorio 100 / 100 / 100 / 100; movimiento y transparencia reducidos correctos; el formulario no envía nada.

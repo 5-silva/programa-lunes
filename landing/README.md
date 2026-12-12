@@ -65,7 +65,7 @@ La escena del cerebro usa `position: sticky`; su alto es `100svh + pasos × 70sv
 
 ## Vista previa pública (para feedback)
 
-Publicada en GitHub Pages (v3, propuesta de Canva, 2026-12-07), desde el repo público `5-silva/lunes-landing` (cuenta personal de Diego; solo contiene los archivos del sitio, sin README ni auditoría):
+Publicada en GitHub Pages (v3, propuesta de Canva, 2026-12-12), desde el repo público `5-silva/lunes-landing` (cuenta personal de Diego; solo contiene los archivos del sitio, sin README ni auditoría):
 
 <https://5-silva.github.io/lunes-landing/>
 
